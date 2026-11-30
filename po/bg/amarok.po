@@ -3,13 +3,13 @@
 #
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2005, 2006, 2007, 2008, 2009.
 # Yasen Pramatarov <yasen@lindeas.com>, 2009, 2011, 2012.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022-2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: amarok\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-01-19 22:26+0100\n"
+"PO-Revision-Date: 2026-11-29 12:25+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2606,7 +2606,7 @@ msgstr "Относителен път за &запис"
 #: covermanager/CoverFoundDialog.cpp:383 MainWindow.cpp:460
 #, kde-format
 msgid "Save As"
-msgstr "Запис като"
+msgstr "Запазване като"
 
 #: browsers/playlistbrowser/PlaylistsInFoldersProxy.cpp:36
 #, kde-format
@@ -2772,7 +2772,7 @@ msgstr "Въведете URL адреса на RSS 1.0/2.0 или Atom емис�
 #: browsers/playlistbrowser/UserPlaylistCategory.cpp:36
 #, kde-format
 msgid "Saved Playlists"
-msgstr "Записани списъци за възпроизвеждане"
+msgstr "Запазени списъци за възпроизвеждане"
 
 #: browsers/playlistbrowser/UserPlaylistCategory.cpp:37
 #, kde-format
@@ -8075,13 +8075,13 @@ msgstr "Списък с фиксирани настройки."
 #: dialogs/EqualizerDialog.ui:57
 #, kde-format
 msgid "Save changes of currently selected preset"
-msgstr "Запис на промените в тази настройка"
+msgstr "Запазване на промените в тази настройка"
 
 #. i18n: ectx: property (text), widget (QPushButton, eqPresetSaveBtn)
 #: dialogs/EqualizerDialog.ui:60
 #, kde-format
 msgid "Save"
-msgstr "Запис"
+msgstr "Запазване"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, eqPresetDeleteBtn)
 #: dialogs/EqualizerDialog.ui:73
@@ -8911,7 +8911,7 @@ msgstr "&За песен"
 #: dialogs/TagDialogBase.ui:1165
 #, kde-format
 msgid "Sa&ve && Close"
-msgstr "&Запис и затваряне"
+msgstr "&Запазване и затваряне"
 
 #: dialogs/TagGuesserDialog.cpp:181
 #, no-c-format, kde-format
@@ -11630,12 +11630,12 @@ msgstr ""
 #: playlist/PlaylistDock.cpp:177
 #, kde-format
 msgid "&Save Current Playlist"
-msgstr "&Запис на текущия списък за възпроизвеждане"
+msgstr "&Запазване на текущия списък за възпроизвеждане"
 
 #: playlist/PlaylistDock.cpp:268
 #, kde-format
 msgid "&Save playlist to \"%1\""
-msgstr "&Запис на списъка за възпроизвеждане в „%1“ "
+msgstr "&Запазване на списъка за възпроизвеждане в „%1“ "
 
 #: playlist/PlaylistInfoWidget.cpp:58
 #, kde-format
@@ -15999,7 +15999,7 @@ msgstr "Добавяне на предварителна настройка"
 #: widgets/FilenameLayoutWidget.cpp:93
 #, kde-format
 msgid "Saves the current scheme/format as new preset."
-msgstr "Записва текущата схема/формат като нова предварителна настройка."
+msgstr "Запазва текущата схема/формат като нова предварителна настройка."
 
 #: widgets/FilenameLayoutWidget.cpp:96
 #, kde-format
