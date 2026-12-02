@@ -83,6 +83,10 @@
   <summary xml:lang="ru">Переоткройте свою музыку</summary>
   <summary xml:lang="sk">Znovuobjavte svoju hudbu</summary>
   <summary xml:lang="sl">Ponovno odkrijte vašo glasbo</summary>
+  <summary xml:lang="sr">Поново откријте своју музику</summary>
+  <summary xml:lang="sr-Latn">Ponovo otkrijte svoju muziku</summary>
+  <summary xml:lang="sr-ijekavian">Поново откријте своју музику</summary>
+  <summary xml:lang="sr-ijekavianlatin">Ponovo otkrijte svoju muziku</summary>
   <summary xml:lang="sv">Återupptäck din musik</summary>
   <summary xml:lang="tr">Müziğinizi yeniden keşfedin</summary>
   <summary xml:lang="ug">نەغمىلىرىڭىزنى قايتا بايقايدۇ</summary>
@@ -123,6 +127,10 @@
     <p xml:lang="ru">Amarok — это бесплатный, кроссплатформенный, многофункциональный и мощный проигрыватель и менеджер музыкальных коллекций с богатыми возможностями.</p>
     <p xml:lang="sk">Amarok je bezplatný, multiplatformový, všestranný, výkonný a funkčne bohatý prehrávač hudby a správca hudobných zbierok.</p>
     <p xml:lang="sl">Amarok je prost program, dostopen na več platformah, vsestranski, močan in s funkcijami nabil predvajalnik glasbe in upravljalnik glasbene zbirke.</p>
+    <p xml:lang="sr">Амарок је слободан, вишеплатформски, свестран и моћан музички плејер и менаџер збирке, богат могућностима.</p>
+    <p xml:lang="sr-Latn">Amarok je slobodan, višeplatformski, svestran i moćan muzički plejer i menadžer zbirke, bogat mogućnostima.</p>
+    <p xml:lang="sr-ijekavian">Амарок је слободан, вишеплатформски, свестран и моћан музички плејер и менаџер збирке, богат могућностима.</p>
+    <p xml:lang="sr-ijekavianlatin">Amarok je slobodan, višeplatformski, svestran i moćan muzički plejer i menadžer zbirke, bogat mogućnostima.</p>
     <p xml:lang="sv">Amarok är en fri, mångsidig, kraftfull och funktionsrik musikspelare och samlingshanterare för flera plattformar.</p>
     <p xml:lang="tr">Amarok; ücretsiz, çapraz platformlu, çok amaçlı, güçlü ve çok özellikli bir müzikçalar ve koleksiyon yöneticisidir.</p>
     <p xml:lang="uk">Amarok — вільна, універсальна, різнобічна та потужна програма для відтворення звукових даних та керування фонотеками.</p>
@@ -251,8 +259,8 @@
       <li xml:lang="sl">Upravljanje zbirk s podporo ocenam</li>
       <li xml:lang="sr">Управљање збирком и подршка за оцењивање.</li>
       <li xml:lang="sr-Latn">Upravljanje zbirkom i podrška za ocenjivanje.</li>
-      <li xml:lang="sr-ijekavian">Управљање збирком и подршка за оцењивање.</li>
-      <li xml:lang="sr-ijekavianlatin">Upravljanje zbirkom i podrška za ocenjivanje.</li>
+      <li xml:lang="sr-ijekavian">Управљање збирком и подршка за оцјењивање.</li>
+      <li xml:lang="sr-ijekavianlatin">Upravljanje zbirkom i podrška za ocjenjivanje.</li>
       <li xml:lang="sv">Samlingshantering med betygsstöd</li>
       <li xml:lang="tr">Derecelendirme desteği ile koleksiyon yönetimi</li>
       <li xml:lang="uk">керування збіркою з підтримкою оцінок;</li>
@@ -327,6 +335,10 @@
       <li xml:lang="ru">Встроенные интернет-службы: last.fm, Magnatune, Ampache и другие;</li>
       <li xml:lang="sk">Integrované internetové služby: last.fm, Magnatune, Jamendo, Ampache, mp3tunes a viac.</li>
       <li xml:lang="sl">Vgrajene internetne storitve: last.fm, Magnatune, Ampache in druge.</li>
+      <li xml:lang="sr">Уклопљени интернет сервиси: ЛастФМ, Магнатјун, Ампач и други.</li>
+      <li xml:lang="sr-Latn">Uklopljeni internet servisi: last.fm, Magnatune, Ampache i drugi.</li>
+      <li xml:lang="sr-ijekavian">Уклопљени интернет сервиси: ЛастФМ, Магнатјун, Ампач и други.</li>
+      <li xml:lang="sr-ijekavianlatin">Uklopljeni internet servisi: last.fm, Magnatune, Ampache i drugi.</li>
       <li xml:lang="sv">Integrerade Internet-tjänster: last.fm, Magnatune, Ampache med flera.</li>
       <li xml:lang="tr">Tümleştirilmiş İnternet hizmetleri: last.fm, Magnatune, Ampache ve daha fazlası</li>
       <li xml:lang="uk">інтеграція з інтернет-службами: last.fm, Magnatune, Ampache тощо;</li>
@@ -495,6 +507,10 @@
       <caption xml:lang="ru">Воспроизведение музыки в Amarok 3.0</caption>
       <caption xml:lang="sk">Prehrávanie hudby cez Amarok</caption>
       <caption xml:lang="sl">Predvajanje glasbe v Amaroku 3.0</caption>
+      <caption xml:lang="sr">Пуштање музике у Амароку 3.0</caption>
+      <caption xml:lang="sr-Latn">Puštanje muzike u Amaroku 3.0</caption>
+      <caption xml:lang="sr-ijekavian">Пуштање музике у Амароку 3.0</caption>
+      <caption xml:lang="sr-ijekavianlatin">Puštanje muzike u Amaroku 3.0</caption>
       <caption xml:lang="sv">Spela musik i Amarok 3.0</caption>
       <caption xml:lang="tr">Amarok 3.0’da müzik çalma</caption>
       <caption xml:lang="uk">Відтворення музики в Amarok 3.0</caption>
@@ -530,6 +546,10 @@
       <caption xml:lang="ru">Окно проигрывателя Amarok 3.1 с изменённой компоновкой</caption>
       <caption xml:lang="sk">Okno prehrávača Amarok 3.1 s prispôsobeným rozložením</caption>
       <caption xml:lang="sl">Okno predvajalnika Amarok 3.1 postavitvijo po meri</caption>
+      <caption xml:lang="sr">Прозор плејера Амарока 3.1 са прилагођеним распоредом</caption>
+      <caption xml:lang="sr-Latn">Prozor plejera Amaroka 3.1 sa prilagođenim rasporedom</caption>
+      <caption xml:lang="sr-ijekavian">Прозор плејера Амарока 3.1 са прилагођеним распоредом</caption>
+      <caption xml:lang="sr-ijekavianlatin">Prozor plejera Amaroka 3.1 sa prilagođenim rasporedom</caption>
       <caption xml:lang="sv">Amarok 3.1 spelarfönster med en egen layout</caption>
       <caption xml:lang="tr">Özelleştirilmiş bir yerleşimle gösterilen Amarok 3.1 müzikçalar</caption>
       <caption xml:lang="uk">Вікно програвача Amarok 3.1 із нетиповим компонуванням</caption>
@@ -563,6 +583,10 @@
       <caption xml:lang="ru">Окно проигрывателя Amarok 3.3</caption>
       <caption xml:lang="sk">Okná Amarok</caption>
       <caption xml:lang="sl">Okno predvajalnika Amarok 3.3</caption>
+      <caption xml:lang="sr">Прозор плејера Амарока 3.3</caption>
+      <caption xml:lang="sr-Latn">Prozor plejera Amaroka 3.3</caption>
+      <caption xml:lang="sr-ijekavian">Прозор плејера Амарока 3.3</caption>
+      <caption xml:lang="sr-ijekavianlatin">Prozor plejera Amaroka 3.3</caption>
       <caption xml:lang="sv">Amarok 3.3 spelarfönster</caption>
       <caption xml:lang="tr">Amarok 3.3 çalar penceresi</caption>
       <caption xml:lang="uk">Вікно програвача Amarok 3.3</caption>
