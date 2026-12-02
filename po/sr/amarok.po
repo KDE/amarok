@@ -1,15 +1,16 @@
 # Translation of amarok.po into Serbian.
-# Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
 # Slobodan Simic <slsimic@gmail.com>, 2005, 2008.
 # Slobodan Terzić <githzerai06@gmail.com>, 2009, 2010, 2011.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: amarok\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2017-12-03 23:07+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
@@ -20,20 +21,22 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
-"X-Associated-UI-Catalogs: plasma-workspace.desktop baloo.desktop "
-"kdelibs4support kconfigwidgets5 kwidgetsaddons5_qt kxmlgui5\n"
+"X-Associated-UI-Catalogs: plasma-workspace._desktop_ baloo._desktop_ "
+"kconfigwidgets6 kwidgetsaddons6_qt kxmlgui6\n"
 "X-Generator: Lokalize 1.2\n"
 "X-Wrapping: fine\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Слободан Симић,Часлав Илић,Слободан Терзић"
+msgstr "Слободан Симић,Часлав Илић,Слободан Терзић,Немања Хиршл"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "slsimic@gmail.com,caslav.ilic@gmx.net,githzerai06@gmail.com"
+msgstr ""
+"slsimic@gmail.com,caslav.ilic@gmx.net,githzerai06@gmail.com,nemhirsl@gmail."
+"com"
 
 #. i18n: tag layout attribute name
 #: ../data/DefaultPlaylistLayouts.xml:3
@@ -89,16 +92,13 @@ msgid "About %1"
 msgstr "О %1|/|О $[дат %1]"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:141
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><font size=\"5\">%1</font><br /><b>Version %2</b><br />Using KDE "
-#| "%3</html>"
+#, kde-format
 msgid ""
 "<html><font size=\"5\">%1</font><br /><b>Version %2</b><br />Using KDE "
 "Frameworks %3</html>"
 msgstr ""
-"<html><font size=\"5\">%1</font><br /><b>верзија %2</b><br />под КДЕ‑ом %3</"
-"html>"
+"<html><font size=\"5\">%1</font><br /><b>верзија %2</b><br />над Радним "
+"оквирима КДЕ‑а %3</html>"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:180
 #, kde-format
@@ -111,15 +111,12 @@ msgid "&About"
 msgstr "&О програму"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:211
-#, fuzzy, kde-format
-#| msgid ""
-#| "Please use <a href=\"http://bugs.kde.org\">http://bugs.kde.org</a> to "
-#| "report bugs.\n"
+#, kde-format
 msgid ""
 "Please use <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> to "
 "report bugs.\n"
 msgstr ""
-"Користите <a href=\"http://bugs.kde.org\">http://bugs.kde.org</a> за "
+"Користите <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> за "
 "пријављивање грешака.\n"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:216
@@ -439,13 +436,10 @@ msgstr "Да ли приказивати позадинске слике у ок
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:100
-#, fuzzy, kde-format
-#| msgid ""
-#| "Automatically scroll the playlist to make the currently playing song "
-#| "visible"
+#, kde-format
 msgid ""
 "Automatically scroll the playlist to make the currently playing track visible"
-msgstr "Аутоматски клизај листу нумера тако да текућа нумера буде видљива."
+msgstr "Аутоматски клизај листу нумера тако да текућа нумера буде видљива"
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:104
@@ -484,6 +478,8 @@ msgstr "Уколико је укључено, контекстни аплети 
 msgid ""
 "Show track's artist in Collection Browser if different from album artist"
 msgstr ""
+"Прикажи извођача нумере у прегледачу збирке ако се разликује од извођача "
+"албума"
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:122
@@ -492,6 +488,8 @@ msgid ""
 "Explicitly show artist in Collection Browser for Various Artists albums and "
 "tracks where artist differs from album artist."
 msgstr ""
+"Изричито приказује извођача у прегледачу збирке за албуме и нумере под "
+"„Разни извођачи“ када се извођач разликује од извођача албума."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:129
@@ -761,11 +759,10 @@ msgstr "Када је укључено, еквилајзерски прикљу�
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:230
-#, fuzzy, kde-format
-#| msgid "11 Equalizer gains include pre-amp, range -100..100, 0 is normal."
+#, kde-format
 msgid "11 Equalizer gains including pre-amp, range -100..100, 0 is normal."
 msgstr ""
-"11 појачања еквилајзера укључују претпојачање, опсег је -100 до 100, 0 је "
+"11 појачања еквилајзера, укључујући претпојачање, опсег је -100 до 100, 0 је "
 "нормално."
 
 #. i18n: ectx: label, entry, group (Playback)
@@ -1188,17 +1185,15 @@ msgstr ""
 
 #. i18n: ectx: label, entry, group (Scrobbler)
 #: amarokconfig.kcfg:452
-#, fuzzy, kde-format
-#| msgid "Submit played songs"
+#, kde-format
 msgid "Submit played tracks"
-msgstr "Предај пуштане песме"
+msgstr "Предај пуштане нумере"
 
 #. i18n: ectx: whatsthis, entry, group (Scrobbler)
 #: amarokconfig.kcfg:453
-#, fuzzy, kde-format
-#| msgid "Whether played songs are submitted to Audioscrobbler"
+#, kde-format
 msgid "Whether played tracks are submitted to Audioscrobbler"
-msgstr "Да ли се пуштене песме предају Аудиоскроблеру"
+msgstr "Да ли се пуштене нумере предају Аудиоскроблеру"
 
 #. i18n: ectx: label, entry, group (Scrobbler)
 #: amarokconfig.kcfg:457
@@ -1251,10 +1246,9 @@ msgstr "Добави сличне извођаче"
 
 #. i18n: ectx: whatsthis, entry, group (Scrobbler)
 #: amarokconfig.kcfg:473
-#, fuzzy, kde-format
-#| msgid "Whether similar songs are retrieved from Audioscrobbler"
+#, kde-format
 msgid "Whether similar tracks are retrieved from Audioscrobbler"
-msgstr "Да ли се сличне песме добављају са Аудиоскроблера"
+msgstr "Да ли се сличне нумере добављају са Аудиоскроблера"
 
 #. i18n: ectx: label, entry, group (MediaDevice)
 #: amarokconfig.kcfg:480
@@ -1817,12 +1811,7 @@ msgid "Database Error"
 msgstr "Грешка у бази"
 
 #: App.cpp:521
-#, fuzzy, kde-format
-#| msgid ""
-#| "The amarok database reported the following errors:\n"
-#| "%1\n"
-#| "In most cases you will need to resolve these errors before Amarok will "
-#| "run properly."
+#, kde-format
 msgid ""
 "The Amarok database reported the following errors:\n"
 "%1\n"
@@ -1846,12 +1835,14 @@ msgid ""
 "Invalid Last.fm session key. Please reconnect your Last.fm account in Plugin "
 "Settings."
 msgstr ""
+"Неваљан кључ сесије на ЛастФМ‑у. Поново повежите свој налог на ЛастФМ‑у у "
+"поставкама прикључака."
 
 #: App.cpp:613
 #, kde-format
 msgctxt "Error message box title"
 msgid "Last.fm session key error"
-msgstr ""
+msgstr "Грешка кључа сесије на ЛастФМ‑у"
 
 #: App.cpp:674
 #, kde-format
@@ -1863,25 +1854,23 @@ msgstr ""
 "Желите ли користити њу као фасциклу збирке?"
 
 #: App.cpp:676
-#, fuzzy, kde-format
-#| msgid "Collection Folders"
+#, kde-format
 msgctxt "Select if should use a path as collection folder"
 msgid "Select collection folder"
-msgstr "Фасцикле збирке"
+msgstr "Избор фасцикле збирке"
 
 # >> @item:inlistbox
 #: App.cpp:677
-#, fuzzy, kde-format
-#| msgid "User"
+#, kde-format
 msgctxt "Select if should use a path as collection folder"
 msgid "Use"
-msgstr "корисник"
+msgstr "Употреби"
 
 #: App.cpp:678
 #, kde-format
 msgctxt "Select if should use a path as collection folder"
 msgid "Don't use"
-msgstr ""
+msgstr "Не употребљавај"
 
 #: browsers/BrowserBreadcrumbItem.cpp:68
 #, kde-format
@@ -1942,14 +1931,10 @@ msgid "Added This Month"
 msgstr "додато овог месеца"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:178
-#, fuzzy, kde-format
-#| msgctxt "Track field name"
-#| msgid "First Played"
+#, kde-format
 msgctxt "@item:inlistbox Collection widget filter preset"
 msgid "Never Played"
-msgstr ""
-"прво пуштање|/|$[својства _род с _број ј ген 'првог пуштања' аку 'прво "
-"пуштање']"
+msgstr "никад пуштано"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:197
 #, kde-format
@@ -1986,11 +1971,10 @@ msgid "Show Track Numbers"
 msgstr "бројеви нумера"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:256
-#, fuzzy, kde-format
-#| msgid "Show under Various Artists"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Artist for Various Artists"
-msgstr "Приказуј под „Разни извођачи“"
+msgstr "Прикажи извођача под „Разни извођачи“"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:261
 #, kde-format
@@ -2389,11 +2373,10 @@ msgid "Duplicates"
 msgstr "Дупликати"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:112
-#, fuzzy, kde-format
-#| msgid "Allow duplicate songs in result"
+#, kde-format
 msgctxt "Tooltip for dynamic playlist setting button"
 msgid "Allow duplicate tracks in result"
-msgstr "Дозволи дупликате песама у резултату"
+msgstr "Дозволи дупликате нумера у резултату"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:116
 #, kde-format
@@ -2605,22 +2588,20 @@ msgstr[2] "Уклони %1 нумера из %2"
 msgstr[3] "Уклони нумеру из %2"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:464
-#, fuzzy, kde-format
-#| msgid "&Delete playlist"
+#, kde-format
 msgctxt ""
 "Playlist deletion confirmation dialog. %1 is playlist name, %2 is playlist "
 "provider pretty name"
 msgid "Delete playlist <i>%1</i> from %2?"
-msgstr "&Обриши листу нумера"
+msgstr "Обрисати листу нумера <i>%1</i> (%2)?"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:466
-#, fuzzy, kde-format
-#| msgid "&Delete playlist"
+#, kde-format
 msgctxt ""
 "Playlist deletion confirmation dialog. %1 is the playlist count (always more "
 "than 1), %2 is playlist provider pretty name"
 msgid "Delete %1 playlists from %2?"
-msgstr "&Обриши листу нумера"
+msgstr "Обрисати листе нумера, укупно %1 (%2)?"
 
 # >> @title:window
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:470
@@ -3007,7 +2988,7 @@ msgid ""
 "effect after Amarok is restarted."
 msgstr ""
 "Измене у поставкама базе података ступиће\n"
-"на снагу пошту се Амарок поново покрене."
+"на снагу пошто се Амарок поново покрене."
 
 #: configdialog/dialogs/DatabaseConfig.cpp:138
 #, kde-format
@@ -3422,16 +3403,13 @@ msgstr "Уписуј метаподатке у фајл"
 # rewrite-msgid: /lastplayed/last played/
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_writeBackStatistics)
 #: configdialog/dialogs/MetadataConfig.ui:37
-#, fuzzy, kde-format
-#| msgid ""
-#| "Write play-changing statistics (e.g. score, lastplayed, playcount)\n"
-#| "as tags back to the file."
+#, kde-format
 msgid ""
 "Write play-changing statistics (e.g. score, lastplayed, playcount)\n"
 "as tags back to the audio file."
 msgstr ""
 "Уписује статистику пуштања (нпр. резултат, последње пуштање, број пуштања)\n"
-"као ознаке назад у фајл."
+"као ознаке назад у аудио фајл."
 
 # >> @option:check
 #. i18n: ectx: property (text), widget (QCheckBox, m_writeBackStatistics)
@@ -3666,10 +3644,9 @@ msgstr "Користи &системска обавештења"
 
 # >> @info:tooltip
 #: configdialog/dialogs/PlaybackConfig.cpp:36
-#, fuzzy, kde-format
-#| msgid "Current Phonon backend does not support volume fading"
+#, kde-format
 msgid "Current audio backend does not support volume fading"
-msgstr "Тренутна позадина Фонона не подржава утапање звука."
+msgstr "Тренутна аудио позадина не подржава утапање звука"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ResumePlayback)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ResumePlayback)
@@ -3823,19 +3800,15 @@ msgstr "Грешка"
 
 # >! Missing %3?
 #: configdialog/dialogs/ScriptsConfig.cpp:200
-#, fuzzy, kde-format
-#| msgid ""
-#| "Another script with the name %1 already exists\n"
-#| "Existing Script's Version: %1\n"
-#| "Selected Script's Version: %2"
+#, kde-format
 msgid ""
 "Another script with the name %1 already exists\n"
 "Existing Script's Version: %2\n"
 "Selected Script's Version: %3"
 msgstr ""
 "Већ постоји скрипта по имену %1.\n"
-"Верзија постојеће скрипте: %1\n"
-"Верзија изабране скрипте: %2"
+"Верзија постојеће скрипте: %2\n"
+"Верзија изабране скрипте: %3"
 
 #: configdialog/dialogs/ScriptsConfig.cpp:218
 #, kde-format
@@ -3925,49 +3898,47 @@ msgstr "Уреди податке нумере"
 #, kde-format
 msgctxt "The title of the analyzer config dialog"
 msgid "%1 config"
-msgstr ""
+msgstr "Поставке аплета %1"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:64
 #, kde-format
 msgid "Bar width:"
-msgstr ""
+msgstr "Ширина траке:"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:79
 #, kde-format
 msgid "%1 pixel"
 msgid_plural "%1 pixels"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 пиксел"
+msgstr[1] "%1 пиксела"
+msgstr[2] "%1 пиксела"
+msgstr[3] "%1 пиксел"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:91
-#, fuzzy, kde-format
-#| msgid "Show Years"
+#, kde-format
 msgid "Show fadebars:"
-msgstr "године"
+msgstr "Прикажи траке утапања:"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:106
 #, kde-format
 msgid "Bars fall speed:"
-msgstr ""
+msgstr "Брзина пада трака:"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:124
 #, kde-format
 msgid "Frequency range:"
-msgstr ""
+msgstr "Опсег фреквенција:"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:142
 #: context/applets/analyzer/package/contents/ui/main.qml:147
 #, kde-format
 msgid "%1 Hz"
-msgstr ""
+msgstr "%1 Hz"
 
 #: context/applets/analyzer/package/contents/ui/main.qml:158
-#, fuzzy, kde-format
-#| msgid "Sample rate:"
+#, kde-format
 msgid "Sample size:"
-msgstr "Узорковање:"
+msgstr "Величина узорка:"
 
 # >! Contexts.
 #: context/applets/currenttrack/package/contents/ui/StatsItem.qml:33
@@ -3984,10 +3955,9 @@ msgid "Score"
 msgstr "Резултат"
 
 #: context/applets/currenttrack/package/contents/ui/StatsItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Last played:"
+#, kde-format
 msgid "Last played"
-msgstr "Последње пуштање:"
+msgstr "Последње пуштање"
 
 #: context/applets/currenttrack/plugin/CurrentEngine.cpp:200
 #: transcoding/TranscodingSelectConfigWidget.cpp:35
@@ -4248,69 +4218,59 @@ msgid "Remove selected"
 msgstr "Уклони изабрано"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:48
-#, fuzzy, kde-format
-#| msgid "Lyrics"
+#, kde-format
 msgid "Lyrics config"
-msgstr "Стихови"
+msgstr "Поставке стихова"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:59
-#, fuzzy, kde-format
-#| msgid "Font scale:"
+#, kde-format
 msgid "Font size:"
-msgstr "Скалирање фонта:"
+msgstr "Величина фонта:"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:75
-#, fuzzy, kde-format
-#| msgid "Alignment: "
+#, kde-format
 msgid "Text alignment:"
-msgstr "Поравнање: "
+msgstr "Поравнање текста:"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:82
-#, fuzzy, kde-format
-#| msgid "Alignment: "
+#, kde-format
 msgid "Align left"
-msgstr "Поравнање: "
+msgstr "лево"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:82
-#, fuzzy, kde-format
-#| msgid "Align OSD to"
+#, kde-format
 msgid "Align right"
-msgstr "Поравнај ОСД са"
+msgstr "десно"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:82
-#, fuzzy, kde-format
-#| msgid "Alignment: "
+#, kde-format
 msgid "Align center"
-msgstr "Поравнање: "
+msgstr "по средини"
 
 #: context/applets/lyrics/package/contents/ui/ConfigDialog.qml:101
-#, fuzzy, kde-format
-#| msgid "Font: "
+#, kde-format
 msgid "Font:"
-msgstr "Фонт: "
+msgstr "Фонт:"
 
 #: context/applets/lyrics/package/contents/ui/main.qml:57
-#, fuzzy, kde-format
-#| msgid "Toggle Full Screen"
+#, kde-format
 msgid "Toggle auto scroll"
-msgstr "Преко целог екрана"
+msgstr "Укључи/искључи аутоматско клизање"
 
 #: context/applets/lyrics/package/contents/ui/main.qml:67
-#, fuzzy, kde-format
-#| msgid "Reload tabs"
+#, kde-format
 msgid "Reload lyrics"
-msgstr "Поново учитај таблатуре"
+msgstr "Поново учитај стихове"
 
 #: context/applets/lyrics/package/contents/ui/main.qml:111
-#, fuzzy, kde-format
-#| msgid "No Images Found"
+#, kde-format
 msgid "No lyrics found"
-msgstr "Нису нађене слике."
+msgstr "Стихови нису нађени"
 
 #: context/applets/lyrics/package/contents/ui/main.qml:128
 #, kde-format
 msgid "Suggestions: "
-msgstr ""
+msgstr "Предлози: "
 
 #. i18n: ectx: property (text), widget (QLabel, titleLabel)
 #. i18n: ectx: property (text), widget (QLabel, label_21)
@@ -4338,18 +4298,16 @@ msgid "Width"
 msgstr "Ширина"
 
 #: context/applets/similarartists/package/contents/ui/main.qml:40
-#, fuzzy, kde-format
-#| msgctxt "track from source"
-#| msgid "from <b>%1</b>"
+#, kde-format
 msgctxt "%1 is the artist for which similars are currently shown"
 msgid "Similar to <b>%1</b>"
-msgstr " <b>%1</b>"
+msgstr "Слични са <b>%1</b>"
 
 #: context/applets/similarartists/package/contents/ui/main.qml:83
 #, kde-format
 msgctxt "Artist's listener and playcount from Last.fm"
 msgid "%1 listeners<br>%2 plays"
-msgstr ""
+msgstr "<html>Слушалаца: %1<br />Пуштања: %2</html>"
 
 #: context/applets/similarartists/package/contents/ui/main.qml:85
 #, kde-format
@@ -4357,7 +4315,7 @@ msgctxt ""
 "Number of user's own scrobbles of an artist on Last.fm, appended to previous "
 "string if not 0"
 msgid "<br>%1 plays by you"
-msgstr ""
+msgstr "<html><br />Ваших пуштања: %1</html>"
 
 #: context/applets/songkick/SongkickApplet.cpp:41
 #, kde-format
@@ -4496,10 +4454,9 @@ msgstr "таблатуре доставља: "
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:41
 #: context/applets/wikipedia/package/contents/ui/main.qml:153
-#, fuzzy, kde-format
-#| msgid "Previous:"
+#, kde-format
 msgid "Previous"
-msgstr "Претходних:"
+msgstr "Претходно"
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:52
 #: context/applets/wikipedia/package/contents/ui/main.qml:159
@@ -4509,11 +4466,10 @@ msgid "Next"
 msgstr "Следеће"
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:74
-#, fuzzy, kde-format
-#| msgid "Update Magnatune database automatically"
+#, kde-format
 msgctxt "Disable automatic page changes when track changes in Wikipedia applet"
 msgid "Don't change page automatically"
-msgstr "Аутоматски ажурирај Магнатјунову базу"
+msgstr "Не мењај страницу аутоматски"
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:126
 #: core-impl/collections/audiocd/AudioCdCollection.cpp:376
@@ -4523,18 +4479,16 @@ msgid "Track"
 msgstr "Нумера"
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:172
-#, fuzzy, kde-format
-#| msgid "Copy to Clipboard"
+#, kde-format
 msgctxt "Right-click menu option for links in Wikipedia applet"
 msgid "Copy Link to Clipboard"
-msgstr "Копирај у клипборд"
+msgstr "Копирај везу у клипборд"
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:179
-#, fuzzy, kde-format
-#| msgid "Copy to Clipboard"
+#, kde-format
 msgctxt "Right-click menu option for images in Wikipedia applet"
 msgid "Copy Image to Clipboard"
-msgstr "Копирај у клипборд"
+msgstr "Копирај слику у клипборд"
 
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:77
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:141
@@ -4551,20 +4505,16 @@ msgid "No information found..."
 msgstr "Подаци нису нађени..."
 
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:316
-#, fuzzy, kde-format
-#| msgctxt "Search pattern for an artist or band"
-#| msgid ".*\\(.*(artist|band).*\\))"
+#, kde-format
 msgctxt "Search pattern for an artist or band"
 msgid ".*\\(.*(artist|band).*\\)"
-msgstr ".*\\(.*(извођач|група).*\\))"
+msgstr ".*\\(.*(извођач|група).*\\)"
 
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:319
-#, fuzzy, kde-format
-#| msgctxt "Search pattern for a composer"
-#| msgid ".*\\(.*(composer|musician).*\\))"
+#, kde-format
 msgctxt "Search pattern for a composer"
 msgid ".*\\(.*(composer|musician).*\\)"
-msgstr ".*\\(.*(композитор|музичар).*\\))"
+msgstr ".*\\(.*(композитор|музичар).*\\)"
 
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:322
 #, kde-format
@@ -4598,13 +4548,12 @@ msgctxt ""
 "A message (link) shown for clicked non-Wikipedia links in Wikipedia applet. "
 "%1 is the url of the link"
 msgid "Click to open %1 in a web browser"
-msgstr ""
+msgstr "Кликните да отворите %1 у веб прегледачу"
 
 #: context/context_qml_package/contents/ui/toolbar/AppletToolbar.qml:130
-#, fuzzy, kde-format
-#| msgid "Configure Podcasts..."
+#, kde-format
 msgid "Configure Applets..."
-msgstr "Подеси подемисије..."
+msgstr "Подеси аплете..."
 
 #: context/ContextDock.cpp:27
 #, kde-format
@@ -4938,15 +4887,7 @@ msgstr[3] ""
 "дневнику)"
 
 #: core-impl/collections/ipodcollection/IpodPlaylistProvider.cpp:318
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Infrequently displayed message, don't bother with singlar forms. %1 to %3 "
-#| "are numbers, %4 is the 'Failed to process ...' sentence or an empty "
-#| "string."
-#| msgid ""
-#| "Done consolidating iPod files. %1 orphaned tracks matched with stale "
-#| "iTunes database entries, %2 stale database entries removed, %3 orphaned "
-#| "tracks added back to the iTunes database. %4"
+#, kde-format
 msgctxt ""
 "Infrequently displayed message, don't bother with singular forms. %1 to %3 "
 "are numbers, %4 is the 'Failed to process ...' sentence or an empty string."
@@ -5077,10 +5018,13 @@ msgstr[3] ""
 #, kde-format
 msgid "Copy/move/transcode of one file failed.<br>"
 msgid_plural "Copy/move/transcode of %1 files failed.<br>"
-msgstr[0] "Копирање/премештање/транскодирање %1 фајла пропало."
-msgstr[1] "Копирање/премештање/транскодирање %1 фајла пропало."
-msgstr[2] "Копирање/премештање/транскодирање %1 фајлова пропало."
-msgstr[3] "Копирање/премештање/транскодирање фајла пропало."
+msgstr[0] ""
+"<html>Копирање/премештање/транскодирање %1 фајла пропало.<br /></html>"
+msgstr[1] ""
+"<html>Копирање/премештање/транскодирање %1 фајла пропало.<br /></html>"
+msgstr[2] ""
+"<html>Копирање/премештање/транскодирање %1 фајлова пропало.<br /></html>"
+msgstr[3] "<html>Копирање/премештање/транскодирање фајла пропало.<br /></html>"
 
 #: core-impl/collections/ipodcollection/jobs/IpodCopyTracksJob.cpp:416
 #, kde-format
@@ -5626,7 +5570,7 @@ msgstr[0] ""
 "Дошло је до проблема и %1 нумера не може бити уклоњена. Проверите да ли је "
 "фасцикла уписива."
 msgstr[1] ""
-"Дошло је до проблема и %1 нумера не могу бити уклоњене. Проверите да ли је "
+"Дошло је до проблема и %1 нумере не могу бити уклоњене. Проверите да ли је "
 "фасцикла уписива."
 msgstr[2] ""
 "Дошло је до проблема и %1 нумера не може бити уклоњено. Проверите да ли је "
@@ -5657,8 +5601,7 @@ msgid "Remove empty folders?"
 msgstr "Уклонити празне фасцикле?"
 
 #: core-impl/collections/support/CollectionLocationDelegateImpl.cpp:97
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Select if empty folders should be removed"
 msgid "Remove"
 msgstr "Уклони"
@@ -5667,7 +5610,7 @@ msgstr "Уклони"
 #, kde-format
 msgctxt "Select if empty folders should be removed"
 msgid "Don't remove"
-msgstr ""
+msgstr "Не уклањај"
 
 #: core-impl/collections/support/CollectionLocationDelegateImpl.cpp:134
 #, kde-format
@@ -5870,7 +5813,7 @@ msgstr "Ток (%1)"
 #: core-impl/meta/timecode/TimecodeMeta.cpp:83
 #, kde-format
 msgid "Url is not a local file"
-msgstr ""
+msgstr "УРЛ није локални фајл"
 
 #: core-impl/playlists/types/file/PlaylistFileLoaderJob.cpp:62
 #, kde-format
@@ -6078,10 +6021,10 @@ msgstr "Подешавање %1"
 msgctxt "Spinbox label"
 msgid "%v item"
 msgid_plural "%v items"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%v ставка"
+msgstr[1] "%v ставке"
+msgstr[2] "%v ставки"
+msgstr[3] "%v ставка"
 
 #: core-impl/podcasts/sql/SqlPodcastMeta.cpp:429
 #: core/podcasts/PodcastMeta.h:385
@@ -6155,17 +6098,14 @@ msgid "Already subscribed to %1."
 msgstr "Већ постоји претплата за %1."
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:604
-#, fuzzy, kde-format
-#| msgctxt "number of minutes for the pretty time"
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgctxt "Spinbox label"
 msgid "every %v minute"
 msgid_plural "every %v minutes"
-msgstr[0] "%1 минут"
-msgstr[1] "%1 минута"
-msgstr[2] "%1 минута"
-msgstr[3] "1 минут"
+msgstr[0] "сваки %v минут"
+msgstr[1] "свака %v минута"
+msgstr[2] "сваких %v минута"
+msgstr[3] "сваки %v минут"
 
 # >> @title:window
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:619
@@ -7025,12 +6965,12 @@ msgctxt "When this track was last played"
 msgid "Unknown"
 msgstr "непознато"
 
+# >> @item
 #: core/support/Amarok.cpp:58
-#, fuzzy, kde-format
-#| msgid "%1%"
+#, kde-format
 msgctxt "monthname year"
 msgid "%1"
-msgstr "%1%"
+msgstr "%1"
 
 # >> @item
 #: core/support/Amarok.cpp:64
@@ -7159,11 +7099,7 @@ msgid "0"
 msgstr "0"
 
 #: core/support/Amarok.cpp:168
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "A saved playlist with the current time (KLocale::Shortdate) added "
-#| "between                           the parentheses"
-#| msgid "Empty Playlist (%1)"
+#, kde-format
 msgctxt ""
 "A saved playlist with the current time (KLocalizedString::Shortdate) added "
 "between                           the parentheses"
@@ -7171,11 +7107,7 @@ msgid "Empty Playlist (%1)"
 msgstr "Празна листа нумера (%1)"
 
 #: core/support/Amarok.cpp:196
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "A saved playlist with the current time (KLocale::Shortdate) added "
-#| "between                           the parentheses"
-#| msgid "Various Tracks (%1)"
+#, kde-format
 msgctxt ""
 "A saved playlist with the current time (KLocalizedString::Shortdate) added "
 "between                           the parentheses"
@@ -7214,6 +7146,13 @@ msgid ""
 "encoder is transparent at 128kbps for most samples tested with artifacts "
 "only appearing in extreme cases."
 msgstr ""
+"<p>Битски проток је мера количине података потребне за представљање једне "
+"секунде аудио нумере.</p><p>Кодер који Амарок користи ради боље са "
+"константним протоком (ЦБР). Променљиви битски проток (ВБР) је "
+"експерименталан и вероватно ће дати лошије резултате него ЦБР.</p><p>Услед "
+"овога, мера протока у овом клизачу прилично је добра процена битског протока "
+"кодиране нумере. Кодер је прозиран при 128 kb/s за већину испробаних "
+"узорака, недостаци се јављају само у екстремним случајевима.</p>"
 
 #: core/transcoding/formats/TranscodingAacFormat.cpp:48
 #: core/transcoding/formats/TranscodingWmaFormat.cpp:59
@@ -7243,20 +7182,11 @@ msgstr "бољи квалитет звука"
 #: core/transcoding/formats/TranscodingAacFormat.cpp:56
 #, kde-format
 msgid "AAC"
-msgstr ""
+msgstr "ААЦ"
 
 # Проширени облик акронима нема именску тежину.
 #: core/transcoding/formats/TranscodingAacFormat.cpp:64
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Feel free to redirect the english Wikipedia link to a local version, if "
-#| "it exists."
-#| msgid ""
-#| "<a href=http://en.wikipedia.org/wiki/Advanced_Audio_Coding>Advanced Audio "
-#| "Coding</a> (AAC) is a patented lossy codec for digital audio.<br>AAC "
-#| "generally achieves better sound quality than MP3 at similar bit rates. It "
-#| "is a reasonable choice for the iPod and some other portable music "
-#| "players. Non-Free implementation."
+#, kde-format
 msgctxt ""
 "Feel free to redirect the english Wikipedia link to a local version, if it "
 "exists."
@@ -7270,7 +7200,7 @@ msgstr ""
 "(„напредни аудио кодек“)</a> је патентирани кодек са губицима за дигитални "
 "звук. ААЦ уопштено постиже бољи квалитет звука у односу на МП3 при сличном "
 "битском протоку. Погодан избор за и‑под и неке друге преносне музичке "
-"плејере. Неслободна имплементација."
+"плејере."
 
 # Проширени облик акронима нема именску тежину.
 # rewrite-msgid: /Apple Lossless/ALAC/
@@ -7779,10 +7709,9 @@ msgid "Download Progress"
 msgstr "Ток преузимања"
 
 #: covermanager/CoverFoundDialog.cpp:541
-#, fuzzy, kde-format
-#| msgid "&Cancel"
+#, kde-format
 msgid "Cancel"
-msgstr "&Одустани"
+msgstr "Одустани"
 
 #: covermanager/CoverFoundDialog.cpp:702
 #, kde-format
@@ -8240,16 +8169,14 @@ msgstr ""
 "%4<br/>&nbsp;&nbsp;у %5"
 
 #: dialogs/DatabaseImporterDialog.cpp:193
-#, fuzzy, kde-format
-#| msgctxt "Track has been matched ambigously, format: Url"
-#| msgid ""
-#| "Multiple ambiguous matches found for <b><font color='red'>%1</font></b>, "
-#| "has been discarded."
+#, kde-format
 msgctxt "Track has been matched ambiguously, format: Url"
 msgid ""
 "Multiple ambiguous matches found for <b><font color='red'>%1</font></b>, has "
 "been discarded."
-msgstr "Двосмислена одбачена <b><font color='red'>%1</font></b>"
+msgstr ""
+"Нађено је више двосмислених поклапања за <b><font color='red'>%1</font></b>, "
+"нумера је одбачена."
 
 #: dialogs/DiagnosticDialog.cpp:54
 #, kde-format
@@ -8275,18 +8202,7 @@ msgid "No"
 msgstr "не"
 
 #: dialogs/DiagnosticDialog.cpp:114
-#, fuzzy, kde-format
-#| msgid ""
-#| "%1 Diagnostics\n"
-#| "\n"
-#| "General Information:\n"
-#| "   %1 Version: %2\n"
-#| "   KDE Version: %3\n"
-#| "   Qt Version: %4\n"
-#| "   Phonon Version: %5\n"
-#| "   Phonon Backend: %6 (%7)\n"
-#| "   PulseAudio: %8\n"
-#| "\n"
+#, kde-format
 msgid ""
 "%1 Diagnostics\n"
 "\n"
@@ -8301,21 +8217,17 @@ msgstr ""
 "\n"
 "Општи подаци:\n"
 "   издање %1: %2\n"
-"   издање КДЕ‑а: %3\n"
+"   издање Радних оквира КДЕ‑а: %3\n"
 "   издање КуТ‑а: %4\n"
-"   издање Фонона: %5\n"
-"   позадина Фонона: %6 (%7)\n"
-"   Пулс‑аудио: %8\n"
+"   Гстример: %5\n"
 "\n"
 "|/|Дијагностика за $[аку %1]\n"
 "\n"
 "Општи подаци:\n"
 "   издање $[ген %1]: %2\n"
-"   издање КДЕ‑а: %3\n"
+"   издање Радних оквира КДЕ‑а: %3\n"
 "   издање КуТ‑а: %4\n"
-"   издање Фонона: %5\n"
-"   позадина Фонона: %6 (%7)\n"
-"   Пулс‑аудио: %8\n"
+"   Гстример: %5\n"
 "\n"
 
 #: dialogs/DiagnosticDialog.cpp:125
@@ -8399,6 +8311,8 @@ msgid ""
 "%1\n"
 "dB"
 msgstr ""
+"%1\n"
+"dB"
 
 #. i18n: ectx: property (text), widget (QCheckBox, activeCheckBox)
 #: dialogs/EqualizerDialog.ui:22
@@ -8516,7 +8430,7 @@ msgid ""
 msgstr ""
 "Узима резултат на врху за сваку неодређену нумеру. Уместо овога можете "
 "кликнути на <i>Изабери најбоља поклапања са овог албума</i> у контекстном "
-"менију неког доброг предлога; то можете бити боља варијанта, јер спречава "
+"менију неког доброг предлога; то може бити боља варијанта, јер спречава "
 "мешање различитих издања албума."
 
 #: dialogs/MusicBrainzTagger.cpp:92
@@ -9061,10 +8975,9 @@ msgstr "Последње пуштање:"
 
 #. i18n: ectx: property (text), widget (QLabel, addedToCollectionLabel)
 #: dialogs/TagDialogBase.ui:467
-#, fuzzy, kde-format
-#| msgid "added to collection"
+#, kde-format
 msgid "Added to collection:"
-msgstr "додато у збирку"
+msgstr "Додато у збирку:"
 
 #. i18n: ectx: property (text), widget (QLabel, noteLabel)
 #: dialogs/TagDialogBase.ui:499
@@ -10131,33 +10044,21 @@ msgid "No information available for this track"
 msgstr "Подаци за ову нумеру нису доступни"
 
 #: main.cpp:57
-#, fuzzy, kde-format
-#| msgid "The audio player for KDE"
+#, kde-format
 msgid "The audio player by KDE"
-msgstr "Аудио плејер за КДЕ"
+msgstr "Аудио плејер из КДЕ‑а"
 
 #: main.cpp:59
-#, fuzzy, kde-format
-#| msgid ""
-#| "(C) 2002-2003, Mark Kretschmann\n"
-#| "(C) 2003-2013, The Amarok Development Squad"
+#, kde-format
 msgid ""
 "(C) 2002-2003, Mark Kretschmann\n"
 "(C) 2003-2025, The Amarok Development Squad"
 msgstr ""
 "© 2002–2003, Марк Кречман\n"
-"© 2003–2013, Амароков развојни одред"
+"© 2003–2025, Амароков развојни одред"
 
 #: main.cpp:60
-#, fuzzy, kde-format
-#| msgid ""
-#| "IRC:\n"
-#| "irc.freenode.net - #amarok, #amarok.de, #amarok.es, #amarok.fr\n"
-#| "\n"
-#| "Feedback:\n"
-#| "amarok@kde.org\n"
-#| "\n"
-#| "(Build Date: %1)"
+#, kde-format
 msgid ""
 "IRC:\n"
 "irc.libera.chat - #amarok\n"
@@ -10168,7 +10069,7 @@ msgid ""
 "(Build Date: %1)"
 msgstr ""
 "ИРЦ:\n"
-"irc.freenode.net - #amarok #amarok.de #amarok.es #amarok.fr\n"
+"irc.libera.chat - #amarok\n"
 "\n"
 "Пишите на:\n"
 "amarok@kde.org\n"
@@ -11171,8 +11072,7 @@ msgid "Edit Details of Currently Selected Track"
 msgstr "Уреди детаље тренутно изабране нумере"
 
 #: MainWindow.cpp:822 MainWindow.cpp:829 MainWindow.cpp:837
-#, fuzzy, kde-format
-#| msgid "Seek Forward by %1"
+#, kde-format
 msgctxt ""
 "Keyboard shortcut setting. A localized fitting unit (seconds or minutes) is "
 "automatically included in %1."
@@ -11180,8 +11080,7 @@ msgid "Seek Forward by %1"
 msgstr "Тражи унапред %1"
 
 #: MainWindow.cpp:845 MainWindow.cpp:852 MainWindow.cpp:860
-#, fuzzy, kde-format
-#| msgid "Seek Backward by %1"
+#, kde-format
 msgctxt ""
 "Keyboard shortcut setting. A localized fitting unit (seconds or minutes) is "
 "automatically included in %1."
@@ -11495,26 +11394,24 @@ msgid ""
 "%1\n"
 "Hz"
 msgstr ""
+"%1\n"
+"Hz"
 
 #: playback/EqualizerController.cpp:84
-#, fuzzy, kde-format
-#| msgid ""
-#| "%0\n"
-#| "kHz"
+#, kde-format
 msgctxt "label for equalizer band frequency"
 msgid ""
 "%1\n"
 "kHz"
 msgstr ""
-"%0\n"
+"%1\n"
 "kHz"
 
 #: playback/PowerManager.cpp:99
-#, fuzzy, kde-format
-#| msgid "Scanning music"
+#, kde-format
 msgctxt "Reason for sleep block, shown in power and battery applet"
 msgid "Playing music"
-msgstr "Претражујем музику"
+msgstr "Пуштам музику"
 
 #: playlist/layouts/LayoutConfigAction.cpp:40
 #, kde-format
@@ -12308,11 +12205,10 @@ msgid "Tracks have been hidden due to the active search."
 msgstr "Нумере су скривене због активне претраге."
 
 #: playlist/view/listview/PrettyListView.cpp:700
-#, fuzzy, kde-format
-#| msgid "Add some songs here by dragging them from all around."
+#, kde-format
 msgctxt "Placeholder message in empty playlist view"
 msgid "Add some tracks here by dragging them from all around."
-msgstr "Додајте овде песме превлачењем са разних страна."
+msgstr "Додајте овде нумере превлачењем са разних страна."
 
 #: playlist/view/listview/SourceSelectionPopup.cpp:34
 #, kde-format
@@ -12492,17 +12388,13 @@ msgstr "Позиција:"
 
 #. i18n: ectx: property (whatsThis), widget (QTimeEdit, timeEdit_Position)
 #: playlistgenerator/constraints/CheckpointEditWidget.ui:69
-#, fuzzy, kde-format
-#| msgid ""
-#| "The desired position of the song in the playlist, in hours, minutes, and "
-#| "seconds.  Note: because of Qt limitations, the maximum position that you "
-#| "can specify is 24 hours."
+#, kde-format
 msgid ""
 "The desired position of the track in the playlist, in hours, minutes, and "
 "seconds.  Note: because of Qt limitations, the maximum position that you can "
 "specify is 24 hours."
 msgstr ""
-"Пожељна позиција песме у листи, изражена у сатима, минутима и секундама. "
+"Пожељна позиција нумере у листи, изражена у сатима, минутима и секундама. "
 "Имајте у виду да је, услед ограничења КуТ‑а, најкаснија могућа позиција 24 "
 "сата."
 
@@ -13431,12 +13323,10 @@ msgid "composer"
 msgstr "композитор"
 
 #: playlistgenerator/constraints/TagMatchSupport.cpp:93
-#, fuzzy, kde-format
-#| msgid "year"
-#| msgid_plural "years"
+#, kde-format
 msgctxt "Field name"
 msgid "year"
-msgstr " година"
+msgstr "година"
 
 #: playlistgenerator/constraints/TagMatchSupport.cpp:94
 #, kde-format
@@ -13573,10 +13463,9 @@ msgid "Import preset"
 msgstr "Увоз претподешавања"
 
 #: playlistgenerator/PresetModel.cpp:153
-#, fuzzy, kde-format
-#| msgid "Preset files (*.xml)"
+#, kde-format
 msgid "Preset files"
-msgstr "Фајлови претподешавања (*.xml)"
+msgstr "Фајлови претподешавања"
 
 #: playlistgenerator/PresetModel.cpp:212
 #, kde-format
@@ -13738,10 +13627,9 @@ msgstr ""
 "Проверите инсталацију КДЕ‑а. Напуштам конзолу."
 
 #: scripting/scriptconsole/ScriptConsole.cpp:76
-#, fuzzy, kde-format
-#| msgid "PIN Code:"
+#, kde-format
 msgid "Code"
-msgstr " ПИН ко̂д:"
+msgstr "Ко̂д"
 
 # >> @title
 #: scripting/scriptconsole/ScriptConsole.cpp:77
@@ -13751,10 +13639,9 @@ msgstr "Конзола"
 
 # >> @title
 #: scripting/scriptconsole/ScriptConsole.cpp:78
-#, fuzzy, kde-format
-#| msgid "Debug Output"
+#, kde-format
 msgid "Output"
-msgstr "Исправљачки излаз"
+msgstr "Излаз"
 
 #: scripting/scriptconsole/ScriptConsole.cpp:102
 #, kde-format
@@ -13815,8 +13702,7 @@ msgid "Remove Script"
 msgstr "Уклањање скрипте"
 
 #: scripting/scriptconsole/ScriptConsole.cpp:469
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Confirm if script file should be removed"
 msgid "Remove"
 msgstr "Уклони"
@@ -13825,7 +13711,7 @@ msgstr "Уклони"
 #, kde-format
 msgctxt "Confirm if script file should be removed"
 msgid "Don't remove"
-msgstr ""
+msgstr "Не уклањај"
 
 #: scripting/scriptconsole/ScriptConsole.cpp:500
 #, kde-format
@@ -13836,23 +13722,19 @@ msgstr "Јесте ли потпуно сигурни?"
 #: scripting/scriptengine/AmarokScript.cpp:72
 #: scripting/scriptengine/AmarokScript.cpp:76
 #: scripting/scriptengine/AmarokScript.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "Usage"
-#| msgid "Yes"
+#, kde-format
 msgctxt "Generic script dialog answer button"
 msgid "Yes"
-msgstr "да"
+msgstr "Да"
 
 #: scripting/scriptengine/AmarokScript.cpp:69
 #: scripting/scriptengine/AmarokScript.cpp:73
 #: scripting/scriptengine/AmarokScript.cpp:77
 #: scripting/scriptengine/AmarokScript.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "Usage"
-#| msgid "No"
+#, kde-format
 msgctxt "Generic script dialog answer button"
 msgid "No"
-msgstr "не"
+msgstr "Не"
 
 #: scripting/scriptmanager/ScriptItem.cpp:92
 #, kde-format
@@ -13865,14 +13747,7 @@ msgid "Script %1 has been evaluating for over 5 seconds now, terminate?"
 msgstr "Скрипта %1 се извршава већ више од 5 секунди, обуставити је?"
 
 #: scripting/scriptmanager/ScriptItem.cpp:340
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "%1 is the name of the offending script, %2 the name of the script author, "
-#| "and %3 the author's email"
-#| msgid ""
-#| "The script %1 uses deprecated scripting API calls. Please contact the "
-#| "script author, %2 at %3, and ask him to upgrade it before the next Amarok "
-#| "release."
+#, kde-format
 msgctxt ""
 "%1 is the name of the offending script, %2 the script authors and their "
 "emails"
@@ -13880,8 +13755,9 @@ msgid ""
 "The script %1 uses deprecated scripting API calls. Please contact the script "
 "authors, %2, and ask them to upgrade it before the next Amarok release."
 msgstr ""
-"Скрипта %1 користи превазиђене АПИ позиве. Питајте аутора скрипте, %2 на %3, "
-"да ли може да ажурира скрипту до наредног издања Амарока."
+"Скрипта %1 користи превазиђене АПИ позиве за скриптовање. Обратите се "
+"ауторима скрипте, %2, и замолите их да је ажурирају пре следећег издања "
+"Амарока."
 
 #: scripting/scriptmanager/ScriptManager.cpp:276
 #, kde-format
@@ -13959,10 +13835,9 @@ msgid "Ampache Server %1"
 msgstr "Ампачев сервер %1"
 
 #: services/ampache/LastfmInfoParser.cpp:66
-#, fuzzy, kde-format
-#| msgid "Update"
+#, kde-format
 msgid "Updated: %1"
-msgstr "Ажурирај"
+msgstr "Ажурирано: %1"
 
 #: services/ampache/LastfmInfoParser.cpp:68
 #, kde-format
@@ -14147,8 +14022,7 @@ msgid "A site where artists can freely share their music"
 msgstr "Сајт где извођачи слободно деле своју музику"
 
 #: services/jamendo/JamendoService.cpp:77
-#, fuzzy, kde-format
-#| msgid "A archive of free, Creative Commons licensed music"
+#, kde-format
 msgid "An archive of free, Creative Commons licensed music"
 msgstr "Архива бесплатне музике, под Криејтив комонсовим лиценцама"
 
@@ -14329,9 +14203,7 @@ msgstr "Профил на ЛастФМ‑у"
 
 #. i18n: ectx: property (text), widget (QLabel, labelUsername)
 #: services/lastfm/LastFmConfigWidget.ui:54
-#, fuzzy, kde-format
-#| msgctxt "Username for logins to Magnatune"
-#| msgid "Username:"
+#, kde-format
 msgid "Username:"
 msgstr "Корисничко име:"
 
@@ -14339,33 +14211,28 @@ msgstr "Корисничко име:"
 #: services/lastfm/LastFmConfigWidget.ui:64
 #: services/lastfm/LastFmServiceSettings.cpp:226
 #: services/lastfm/LastFmServiceSettings.cpp:250
-#, fuzzy, kde-format
-#| msgid "Connection failure"
+#, kde-format
 msgid "Connect to account"
-msgstr "Неуспешно повезивање"
+msgstr "Повежи се са налогом"
 
 #. i18n: ectx: property (text), widget (QLabel, kcfg_ScrobblerUsername)
 #: services/lastfm/LastFmConfigWidget.ui:71
 #: services/lastfm/LastFmServiceSettings.cpp:278
-#, fuzzy, kde-format
-#| msgctxt "In a dialog: Some file: Not needed"
-#| msgid "Not needed"
+#, kde-format
 msgid "Not connected"
-msgstr "није потребан"
+msgstr "Није повезано"
 
 #. i18n: ectx: property (text), widget (QLabel, kActiveLabel1)
 #: services/lastfm/LastFmConfigWidget.ui:84
-#, fuzzy, kde-format
-#| msgid "<a href=\"http://www.last.fm:80/signup.php\">Sign up to Last.fm</a>"
+#, kde-format
 msgid "<a href=\"https://www.last.fm/join\">Sign up to Last.fm</a>"
-msgstr "<a href=\"http://www.last.fm:80/signup.php\">Учланите се на ЛастФМ</a>"
+msgstr "<a href=\"https://www.last.fm/join\">Учланите се на ЛастФМ</a>"
 
 #. i18n: ectx: property (text), widget (QPushButton, disconnectAccount)
 #: services/lastfm/LastFmConfigWidget.ui:97
-#, fuzzy, kde-format
-#| msgid "&Disconnect Device"
+#, kde-format
 msgid "Disconnect account"
-msgstr "Прекини везу са &уређајем"
+msgstr "Прекини везу са налогом"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: services/lastfm/LastFmConfigWidget.ui:107
@@ -14451,14 +14318,7 @@ msgid "Last.fm: The social music revolution"
 msgstr "ЛастФМ: друштвена музичка револуција"
 
 #: services/lastfm/LastFmService.cpp:102
-#, fuzzy, kde-format
-#| msgid ""
-#| "Last.fm is a popular online service that provides personal radio stations "
-#| "and music recommendations. A personal listening station is tailored based "
-#| "on your listening habits and provides you with recommendations for new "
-#| "music. It is also possible to play stations with music that is similar to "
-#| "a particular artist as well as listen to streams from people you have "
-#| "added as friends or that Last.fm considers your musical \"neighbors\""
+#, kde-format
 msgid ""
 "Last.fm is a popular online service that provides personal radio stations "
 "and music recommendations. A personal listening station is tailored based on "
@@ -14471,7 +14331,7 @@ msgstr ""
 "препоруке. Лична станица је саткана на основу ваших слушалачких навика и "
 "доставља вам препоруке за нову музику. Такође је могуће пуштати станице са "
 "музиком сличном одређеном извођачу, као и преслушавати токове особа које сте "
-"навели као пријатеље или које ЛастФМ сматра вашим музичким „комшијама“."
+"навели као пријатеље"
 
 #: services/lastfm/LastFmService.cpp:127 services/lastfm/LoveTrackAction.cpp:24
 #, kde-format
@@ -14528,23 +14388,24 @@ msgid ""
 "Error migrating Last.fm username from KWallet. Please reconnect your Last.fm "
 "account in Plugin Settings."
 msgstr ""
+"Грешка при пресељењу корисничког имена за ЛастФМ из К‑новчаника. Поново "
+"повежите свој налог на ЛастФМ‑у у поставкама прикључака."
 
 #: services/lastfm/LastFmServiceSettings.cpp:91
 #, kde-format
 msgid "Do you want to disconnect Amarok from Last.fm account %1?"
-msgstr ""
+msgstr "Желите ли да прекинете везу између Амарока и налога %1 на ЛастФМ‑у?"
 
 #: services/lastfm/LastFmServiceSettings.cpp:92
 #, kde-format
 msgid "Disconnect Last.fm account?"
-msgstr ""
+msgstr "Прекинути везу са налогом на ЛастФМ‑у?"
 
 #: services/lastfm/LastFmServiceSettings.cpp:92
-#, fuzzy, kde-format
-#| msgid "&Disconnect Device"
+#, kde-format
 msgctxt "Disconnect Last.fm account in settings"
 msgid "Disconnect"
-msgstr "Прекини везу са &уређајем"
+msgstr "Прекини везу"
 
 #: services/lastfm/LastFmServiceSettings.cpp:140
 #: services/lastfm/LastFmServiceSettings.cpp:197
@@ -14555,17 +14416,16 @@ msgid "Failed"
 msgstr "Неуспех"
 
 #: services/lastfm/LastFmServiceSettings.cpp:145
-#, fuzzy, kde-format
-#| msgid "Open Last.fm webpage for this event"
+#, kde-format
 msgctxt "Last.fm authentication process status"
 msgid "Opening Last.fm web page"
-msgstr "Отвори веб страницу на ЛастФМ‑у за овај догађај"
+msgstr "Отварам веб страницу на ЛастФМ‑у"
 
 #: services/lastfm/LastFmServiceSettings.cpp:163
 #, kde-format
 msgctxt "Pushbutton to complete Last.fm authentication process"
 msgid "Finish connecting account"
-msgstr ""
+msgstr "Доврши повезивање налога"
 
 #: services/lastfm/LastFmServiceSettings.cpp:188
 #, kde-format
@@ -14574,6 +14434,9 @@ msgid ""
 "authorized Amarok to connect to your Last.fm account on the Last.fm web page "
 "that was opened and try again."
 msgstr ""
+"Повезивање налога на ЛастФМ‑у није успело. Проверите да ли сте на отвореној "
+"веб страници ЛастФМ‑а овластили Амарок да се повеже са вашим налогом, па "
+"покушајте поново."
 
 #: services/lastfm/LastFmServiceSettings.cpp:249
 #, kde-format
@@ -15310,13 +15173,7 @@ msgid "Updating the local Magnatune database."
 msgstr "Освежавам локалну Магнатјунову базу."
 
 #: services/magnatune/MagnatuneStore.cpp:620
-#, fuzzy, kde-format
-#| msgid ""
-#| "The Magnatune.com service accepts the following messages: \n"
-#| "\n"
-#| "\taddMoodyTracks mood count: Adds a number of random tracks with the "
-#| "specified mood to the playlist. The mood argument must have spaces "
-#| "escaped with %%20"
+#, kde-format
 msgid ""
 "The Magnatune.com service accepts the following messages: \n"
 "\n"
@@ -15324,11 +15181,11 @@ msgid ""
 "specified mood to the playlist. The mood argument must have spaces escaped "
 "with &#37;20"
 msgstr ""
-"Магнатјунов сервис прихвата следећу поруку:\n"
+"Магнатјунов сервис прихвата следеће поруке: \n"
 "\n"
-"addMoodyTracks расположење број: додаје дати број насумичних нумера са "
+"\taddMoodyTracks расположење број: додаје дати број насумичних нумера са "
 "задатим расположењем на листу нумера. Размаци у аргументу расположења морају "
-"бити избегнути са %%20."
+"бити избегнути са &#37;20"
 
 #: services/magnatune/MagnatuneStore.cpp:631
 #, kde-format
@@ -15416,14 +15273,7 @@ msgid "Handles AutoSync for the MP3tunes service in Amarok."
 msgstr "Контролише аутосинхронизацију са МП3‑тјунсовим сервисом у Амароку."
 
 #: services/mp3tunes/harmonydaemon/main.cpp:40
-#, fuzzy, kde-format
-#| msgid ""
-#| "IRC:\n"
-#| "server: irc.freenode.net / channels: #amarok, #amarok.de, #amarok.es, "
-#| "#amarok.fr\n"
-#| "\n"
-#| "Feedback:\n"
-#| "amarok@kde.org"
+#, kde-format
 msgid ""
 "IRC:\n"
 "server: irc.libera.chat / channel: #amarok\n"
@@ -15432,8 +15282,7 @@ msgid ""
 "amarok@kde.org"
 msgstr ""
 "ИРЦ:\n"
-"сервер: irc.freenode.net / канали: #amarok, #amarok.de, #amarok.es, #amarok."
-"fr\n"
+"сервер: irc.libera.chat / канал: #amarok\n"
 "\n"
 "Пишите на:\n"
 "amarok@kde.org"
@@ -15739,8 +15588,7 @@ msgstr ""
 "Ово можете касније изменити у Амароковој постави."
 
 #: statsyncing/Controller.cpp:118
-#, fuzzy, kde-format
-#| msgid "Synchronize"
+#, kde-format
 msgctxt "Select if collection should be synchronized"
 msgid "Keep synchronized"
 msgstr "Синхронизуј"
@@ -15749,7 +15597,7 @@ msgstr "Синхронизуј"
 #, kde-format
 msgctxt "Select if collection should be synchronized"
 msgid "Don't keep synchronized"
-msgstr ""
+msgstr "Не синхронизуј"
 
 #: statsyncing/Controller.cpp:380
 #, kde-format
@@ -16814,765 +16662,3 @@ msgstr "Извођач: %1"
 #, kde-format
 msgid "empty"
 msgstr "празно"
-
-#~ msgid " Item"
-#~ msgid_plural " Items"
-#~ msgstr[0] " ставка"
-#~ msgstr[1] " ставке"
-#~ msgstr[2] " ставки"
-#~ msgstr[3] " ставка"
-
-# >! Dynamic context (number).
-#~ msgctxt "prefix to 'x minutes'"
-#~ msgid "every "
-#~ msgstr "сваких "
-
-# >> @item:inlistbox continuation, e.g. is between 2 and 5 minutes
-#~ msgid " minute"
-#~ msgid_plural " minutes"
-#~ msgstr[0] " минут"
-#~ msgstr[1] " минута"
-#~ msgstr[2] " минута"
-#~ msgstr[3] " минут"
-
-#~ msgid "MusicDNS match ratio: %1%"
-#~ msgstr "МјузикДНС‑ов степен поклапања: %1%"
-
-#~ msgid "Enter an artist name"
-#~ msgstr "Унесите име извођача"
-
-#~ msgid "Enter a tag"
-#~ msgstr "Унесите ознаку"
-
-#~ msgid "Enter a Last.fm user name"
-#~ msgstr "Унесите корисничко име на ЛастФМ‑у"
-
-#~ msgid "Create a Custom Last.fm Station"
-#~ msgstr "Направи посебну ЛастФМ‑ову станицу"
-
-# >> @item:inlistbox
-#~ msgid "Tag"
-#~ msgstr "ознака"
-
-# >> @item:inlistbox
-#~ msgid "User"
-#~ msgstr "корисник"
-
-#~ msgid "Personal Radio"
-#~ msgstr "Лични радио"
-
-#~ msgid "Get data from openDesktop.org to learn more about the team"
-#~ msgstr "Добавите податке са openDesktop.org да сазнате више о тиму."
-
-#~ msgid "Get data from openDesktop.org to learn more about contributors"
-#~ msgstr ""
-#~ "Добавите податке са openDesktop.org да сазнате више о доприносиоцима."
-
-#~ msgid ""
-#~ "Get data from openDesktop.org to learn more about our generous donors"
-#~ msgstr ""
-#~ "Добавите податке са openDesktop.org да сазнате више о нашим великодушним "
-#~ "донаторима."
-
-# skip-rule: t-drive
-# well-spelled: Роктобар, Роктобра
-#~ msgid ""
-#~ "<p>Each year in October the Amarok team organizes a funding drive called "
-#~ "<b>Roktober</b>.</p><p>If you want your name mentioned on this list <a "
-#~ "href=\"http://amarok.kde.org/donations\"> donate during Roktober</a> and "
-#~ "opt-in.</p>"
-#~ msgstr ""
-#~ "<p>Сваке године у октобру, Амароков тим организује прикупљање средстава "
-#~ "по имену <b>Роктобар</b>.</p><p>Ако желите да вам се име нађе на овом "
-#~ "списку, <a href=\"http://amarok.kde.org/donations\">приложите нешто током "
-#~ "Роктобра</a> и наведите то.</p>"
-
-#~ msgid "Internet connection not available"
-#~ msgstr "Интернет веза није доступна"
-
-#~ msgid "Network error"
-#~ msgstr "Грешка мреже"
-
-#~ msgctxt "A person's location: City, Country"
-#~ msgid "%1, %2"
-#~ msgstr "%1, %2"
-
-#~ msgid "IRC channels: "
-#~ msgstr "ИРЦ канали: "
-
-#~ msgid "Favorite music: "
-#~ msgstr "Омиљена музика: "
-
-#~ msgid "Visit %1's openDesktop.org profile"
-#~ msgstr "Посети профил %1 на Отворена површ"
-
-#~ msgid "Visit %1's profile on openDesktop.org"
-#~ msgstr "Посети профил %1 на Отворена површ"
-
-#~ msgid "Visit contributor's blog"
-#~ msgstr "Посети блог доприносиоца"
-
-#~ msgid "Visit contributor's del.icio.us profile"
-#~ msgstr "Посети профил доприносиоца на Делишусу"
-
-#~ msgid "Visit contributor's Digg profile"
-#~ msgstr "Посети профил доприносиоца на Дигу"
-
-#~ msgid "Visit contributor's Facebook profile"
-#~ msgstr "Посети профил доприносиоца на Фејсбуку"
-
-#~ msgid "Visit contributor's Last.fm profile"
-#~ msgstr "Посети профил доприносиоца на ЛастФМ‑у"
-
-#~ msgid "Visit contributor's LinkedIn profile"
-#~ msgstr "Посети профил доприносиоца на Линкедину"
-
-#~ msgid "Visit contributor's MySpace homepage"
-#~ msgstr "Посети домаћу страницу доприносиоца на Мајспејсу"
-
-#~ msgid "Visit contributor's Reddit profile"
-#~ msgstr "Посети профил доприносиоца на Редиту"
-
-#~ msgid "Visit contributor's YouTube profile"
-#~ msgstr "Посети профил доприносиоца на Јутјубу"
-
-#~ msgid "Visit contributor's Twitter feed"
-#~ msgstr "Посети довод доприносиоца са Твитера"
-
-#~ msgid "Visit contributor's Wikipedia profile"
-#~ msgstr "Посети профил доприносиоца на Википедији"
-
-#~ msgid "Visit contributor's Xing profile"
-#~ msgstr "Посети профил доприносиоца на Зингу"
-
-#~ msgid "Visit contributor's identi.ca feed"
-#~ msgstr "Посети довод доприносиоца са Идентике"
-
-#~ msgid "Visit contributor's libre.fm profile"
-#~ msgstr "Посети профил доприносиоца на ЛибреФМ‑у"
-
-#~ msgid "Visit contributor's StackOverflow profile"
-#~ msgstr "Посети профил доприносиоца на Стаковерфлоуу"
-
-#~ msgid "Burn"
-#~ msgstr "Нарежи"
-
-#~ msgid "Current Playlist"
-#~ msgstr "Тренутна листа нумера"
-
-#~ msgid "Selected Tracks"
-#~ msgstr "Изабране нумере"
-
-#~ msgid "Sound System - Amarok"
-#~ msgstr "Звучни систем — Амарок"
-
-#~ msgid "Sound System Configuration"
-#~ msgstr "Подешавање звучног система"
-
-#~ msgid "Phonon is the audio system used by Amarok."
-#~ msgstr "Фонон је звучни систем који Амарок користи."
-
-#~ msgid "Configure Phonon"
-#~ msgstr "Подеси Фонон"
-
-#~ msgid ""
-#~ "You are advised to only uninstall manually installed scripts using this "
-#~ "button."
-#~ msgstr ""
-#~ "Препоручујемо вам да овим дугметом деинсталирате само ручно инсталиране "
-#~ "скрипте."
-
-#~ msgid ""
-#~ "Automatically download and install updates for the built-in scripts from "
-#~ "the Amarok website if available"
-#~ msgstr ""
-#~ "Ако су доступне, аутоматски преузми и инсталирај надоградње за уграђене "
-#~ "скрипте са Амароковог веб сајта"
-
-#~ msgid "Automatically update built-in scripts"
-#~ msgstr "Аутоматски ажурирај уграђене скрипте"
-
-#~ msgid "Browse, install, and uninstall scripts"
-#~ msgstr "Прегледајте, инсталирајте или уклоните скрипте"
-
-#~ msgid "Manage Scripts"
-#~ msgstr "Управљај скриптама"
-
-# >> @info
-#, fuzzy
-#~| msgid "Invalid Script File"
-#~ msgid "Main Script File"
-#~ msgstr "Лош фајл скрипте."
-
-# Проширени облик акронима нема именску тежину.
-# rewrite-msgid: /Apple Lossless/ALAC/
-#, fuzzy
-#~| msgid "Apple Lossless"
-#~ msgid "Applet Icon File"
-#~ msgstr "АЛАЦ"
-
-# |, no-check-spell
-#, fuzzy
-#~| msgctxt ""
-#~| "One word translation used in the collection filter. First played time / "
-#~| "access date"
-#~| msgid "firstplay"
-#~ msgid "Display"
-#~ msgstr "првопуштање"
-
-#~ msgid "Add Last.fm artist station to the Playlist"
-#~ msgstr "Додај извођачеву станицу на ЛастФМ‑овој листи нумера"
-
-#~ msgid "Add top track to the Playlist"
-#~ msgstr "Додај популарне нумере у листу"
-
-#~ msgid "Show Similar Artists to %1"
-#~ msgstr "Прикажи извођаче сличне са „%1“"
-
-#~ msgid "Open Last.fm webpage for this artist"
-#~ msgstr "Отвори веб страницу овог извођача на ЛастФМ‑у"
-
-#~ msgid "Match: %1%"
-#~ msgstr "Поклапање: %1%"
-
-#~ msgid "Unable to fetch the picture: %1"
-#~ msgstr "Не могу да добавим слику: %1"
-
-#~ msgctxt "@info:tooltip Artist biography"
-#~ msgid "Show Biography"
-#~ msgstr "Прикажи биографију"
-
-#~ msgid "No description available."
-#~ msgstr "Опис није доступан."
-
-# >> @title:tab
-#~ msgctxt "@label:textbox"
-#~ msgid "Tags: %1"
-#~ msgstr "Ознаке: %1"
-
-#~ msgid "Top track not found"
-#~ msgstr "Популарна нумера није нађена"
-
-#~ msgid "Top track: %1"
-#~ msgstr "Популарне нумере: %1"
-
-#~ msgid "Similar Artists"
-#~ msgstr "Слични извођачи"
-
-#~ msgid "Forward"
-#~ msgstr "Напред"
-
-#~ msgid "Show Similar Artists for Currently Playing Track"
-#~ msgstr "Прикажи сличне извођаче за текућу нумеру"
-
-#~ msgid "Similar Artists Settings"
-#~ msgstr "Поставке за сличне извођаче"
-
-#~ msgid "Similar Artists to %1"
-#~ msgstr "Слични извођачи за %1"
-
-#~ msgid "Similar Artists: Not Found"
-#~ msgstr "Слични извођачи нису нађени"
-
-#~ msgctxt "@item:intext Artist biography published date"
-#~ msgid "Published: %1"
-#~ msgstr "Објављена: %1"
-
-#~ msgid "Maximum number of artists to show:"
-#~ msgstr "Највише приказаних извођача:"
-
-#~ msgid "Upcoming Events"
-#~ msgstr "Предстојећи догађаји"
-
-#~ msgid "View Events Calendar"
-#~ msgstr "Прикажи календар догађаја"
-
-#~ msgctxt "@title:group"
-#~ msgid "No track is currently playing"
-#~ msgstr "Ништа није пуштено"
-
-#~ msgid "Favorite Venues"
-#~ msgstr "Омиљена места"
-
-#~ msgid "No upcoming events"
-#~ msgstr "Нема предстојећих догађаја"
-
-#~ msgid "%1: No upcoming events"
-#~ msgstr "%1: нема предстојећих догађаја"
-
-#~ msgctxt "@title:group Number of upcoming events"
-#~ msgid "1 event"
-#~ msgid_plural "%1 events"
-#~ msgstr[0] "%1 догађај"
-#~ msgstr[1] "%1 догађаја"
-#~ msgstr[2] "%1 догађаја"
-#~ msgstr[3] "1 догађај"
-
-#~ msgctxt "@title:group Number of upcoming events"
-#~ msgid "%1: 1 event"
-#~ msgid_plural "%1: %2 events"
-#~ msgstr[0] "%1: %2 догађај"
-#~ msgstr[1] "%1: %2 догађаја"
-#~ msgstr[2] "%1: %2 догађаја"
-#~ msgstr[3] "%1: 1 догађај"
-
-#~ msgid "Upcoming Events Settings"
-#~ msgstr "Поставке предстојећих догађаја"
-
-#~ msgctxt "@label:textbox Url label"
-#~ msgid "link"
-#~ msgstr "веза"
-
-#~ msgid "Map View"
-#~ msgstr "Приказ мапе"
-
-#~ msgid "Events Calendar"
-#~ msgstr "Календар догађаја"
-
-#~ msgid "This week"
-#~ msgstr "ове седмице"
-
-#~ msgid "This month"
-#~ msgstr "овог месеца"
-
-#~ msgid "This year"
-#~ msgstr "ове године"
-
-#~ msgctxt "@title:group"
-#~ msgid "Favorite Venues"
-#~ msgstr "Омиљена места"
-
-#~ msgctxt "@info:tooltip Calendar action"
-#~ msgid "Jump to Today"
-#~ msgstr "Скочи на данашње"
-
-#~ msgid "Filter events by date:"
-#~ msgstr "Филтрирај догађаје према датуму:"
-
-#~ msgid "All events"
-#~ msgstr "сви догађаји"
-
-#~ msgid "&Group venue events"
-#~ msgstr "&Групиши месне догађаје"
-
-#~ msgctxt "@label:textbox Title for a canceled upcoming event"
-#~ msgid "<s>%1</s> (Canceled)"
-#~ msgstr "<s>%1</s> (отказан)"
-
-#~ msgid "Show places as links"
-#~ msgstr "Прикажи места у облику веза"
-
-#~ msgid "Maximize"
-#~ msgstr "Максимизуј"
-
-#~ msgid "Expand this widget"
-#~ msgstr "Развиј овај виџет"
-
-#~ msgid "Collapse this widget"
-#~ msgstr "Сажми овај виџет"
-
-#~ msgid "Search Venue"
-#~ msgstr "Претрага места"
-
-#~ msgid "Restrict venues to a specific country"
-#~ msgstr "Ограничи места на назначену земљу"
-
-#~ msgid "Any Country"
-#~ msgstr "било која земља"
-
-#~ msgid "Search Results:"
-#~ msgstr "Резултати претраге:"
-
-#~ msgid "Selected Venues:"
-#~ msgstr "Изабрана места:"
-
-#~ msgid "Photo"
-#~ msgstr "Фотографије"
-
-#~ msgid "City:"
-#~ msgstr "Град:"
-
-#~ msgid "Website:"
-#~ msgstr "Веб сајт:"
-
-#~ msgid "Country:"
-#~ msgstr "Земља:"
-
-#~ msgid "Street:"
-#~ msgstr "Улица:"
-
-#~ msgid "Loading picture..."
-#~ msgstr "Учитавам слику..."
-
-#~ msgid "View map"
-#~ msgstr "Приказ мапе"
-
-# >? Сугестија? Само да извођач не „подржава“ или „гостује“ себе/себи.
-#, fuzzy
-#~| msgctxt "@label:textbox Supporing acts for an event"
-#~| msgid "Supporting:"
-#~ msgctxt "@label:textbox Supporting acts for an event"
-#~ msgid "Supporting:"
-#~ msgstr "Учесници:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Venue:"
-#~ msgstr "Место:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Location:"
-#~ msgstr "Локација:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Date:"
-#~ msgstr "Датум:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Attending:"
-#~ msgstr "Посећеност:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Tags:"
-#~ msgstr "Ознаке:"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "<strong>Tags:</strong><nl/>%1"
-#~ msgstr "<strong>Ознаке:</strong><nl/>%1"
-
-#~ msgctxt "@info:tooltip Supporting artists for an event"
-#~ msgid "<strong>Supporting artists:</strong><nl/>%1"
-#~ msgstr "<strong>Учесници:</strong><nl/>%1"
-
-# >> @item
-#~ msgctxt "@info:tooltip Number of days till an event"
-#~ msgid "Tomorrow"
-#~ msgid_plural "In <strong>%1</strong> days"
-#~ msgstr[0] "за  <strong>%1</strong> дан"
-#~ msgstr[1] "за <strong>%1</strong> дана"
-#~ msgstr[2] "за <strong>%1</strong> дана"
-#~ msgstr[3] "сутра"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "<strong>Location:</strong><nl/>%1"
-#~ msgstr "<strong>Локација:</strong><nl/>%1"
-
-#~ msgid "Update Supported Languages"
-#~ msgstr "Ажурирај подржане језике"
-
-#~ msgid "Get Supported Languages"
-#~ msgstr "Добави подржане језике"
-
-#~ msgid "Wikipedia"
-#~ msgstr "Википедија"
-
-#~ msgid "Wikipedia: %1"
-#~ msgstr "Википедија: %1"
-
-#~ msgid "Wikipedia General Settings"
-#~ msgstr "Опште поставке Википедије"
-
-#~ msgid "Wikipedia Language Settings"
-#~ msgstr "Поставке језика Википедије"
-
-#~ msgid "Amarok Applet Manager"
-#~ msgstr "Менаџер аплета за Амарок"
-
-#~ msgid "(C) 2008, Aaron Seigo, (C) 2009, Leo Franchi"
-#~ msgstr "© 2008, Арон Џ. Сајго, © 2009, Лио Франки"
-
-#~ msgid "Aaron Seigo"
-#~ msgstr "Арон Џ. Сајго"
-
-#~ msgid "Original author"
-#~ msgstr "Првобитни аутор"
-
-#~ msgid "For install or remove, operates on applets installed for all users."
-#~ msgstr ""
-#~ "За инсталирање или уклањање, ради са аплетима доступним свим корисницима."
-
-#~ msgctxt "Do not translate <path>"
-#~ msgid "Install the applet at <path>"
-#~ msgstr "Инсталирај аплет из путање"
-
-#~ msgctxt "Do not translate <path>"
-#~ msgid "Upgrade the applet at <path>"
-#~ msgstr "Ажурирај аплет из путање"
-
-#, fuzzy
-#~| msgid "List installed applets"
-#~ msgid "Most installed applets"
-#~ msgstr "Наброји инсталиране аплете"
-
-#~ msgctxt "Do not translate <name>"
-#~ msgid "Remove the applet named <name>"
-#~ msgstr "Уклони аплет по имену"
-
-#~ msgid ""
-#~ "Absolute path to the package root. If not supplied, then the standard "
-#~ "data directories for this KDE session will be searched instead."
-#~ msgstr ""
-#~ "Апсолутна путања до корена пакета̂. Ако се не наведе, биће претражене "
-#~ "подразумеване фасцикле за ову КДЕ сесију."
-
-#~ msgid "Successfully removed %1"
-#~ msgstr "Уклањање %1 успешно"
-
-#~ msgid "Removal of %1 failed."
-#~ msgstr "Уклањање %1 није успело."
-
-#~ msgid "Plugin %1 is not installed."
-#~ msgstr "Прикључак %1 није инсталиран."
-
-#~ msgid "Successfully installed %1"
-#~ msgstr "Успешно инсталирање %1"
-
-#~ msgid "Installation of %1 failed."
-#~ msgstr "Инсталирање %1 није успело."
-
-# literal-segment: install|remove|upgrade|list
-#~ msgctxt ""
-#~ "No option was given, this is the error message telling the user he needs "
-#~ "at least one, do not translate install, remove, upgrade nor list"
-#~ msgid "One of install, remove, upgrade or list is required."
-#~ msgstr "Захтева се install, remove, upgrade или list."
-
-#~ msgid "Scanning %1"
-#~ msgstr "Претражујем %1"
-
-#~ msgid "UPnP Error: %1"
-#~ msgstr "Грешка УПнП‑а: %1"
-
-#~ msgid "<b>1</b> file selected."
-#~ msgid_plural "<b>%1</b> files selected."
-#~ msgstr[0] "Изабран <b>%1</b> фајл."
-#~ msgstr[1] "Изабрана <b>%1</b> фајла."
-#~ msgstr[2] "Изабрано <b>%1</b> фајлова."
-#~ msgstr[3] "Изабран <b>1</b> фајл."
-
-#~ msgid ""
-#~ "<qt>These items will be <b>permanently deleted</b> from your hard disk.</"
-#~ "qt>"
-#~ msgstr "<qt>Ове ставке ће бити <b>трајно обрисане</b> са диска.</qt>"
-
-#~ msgid "<qt>These items will be moved to the Trash Bin.</qt>"
-#~ msgstr "<qt>Ове ставке ће бити премештене у смеће.</qt>"
-
-#~ msgid "&Send to Trash"
-#~ msgstr "Пошаљи у &смеће"
-
-#~ msgid "About to delete selected files"
-#~ msgstr "Спремам се да обришем изабране фајлове"
-
-#~ msgid "Deleting files"
-#~ msgstr "Бришем фајлове"
-
-#~ msgid "Icon Placeholder, not in GUI"
-#~ msgstr "Местодржач иконице, није у ГУИ‑ју"
-
-#~ msgid "Deletion method placeholder, never shown to user."
-#~ msgstr "Местодржач метода за брисање, никад се не приказује кориснику."
-
-#~ msgid "List of files that are about to be deleted."
-#~ msgstr "Списак фајлова који ће управо бити обрисани."
-
-#~ msgid "This is the list of items that are about to be deleted."
-#~ msgstr "Ово је списак ставки које ће управо бити обрисане."
-
-#~ msgid "Placeholder for number of files, not in GUI"
-#~ msgstr "Местодржач за број фајлова, није у ГУИ‑ју"
-
-#~ msgid "&Delete files instead of moving them to the trash"
-#~ msgstr "&Бриши фајлове уместо премештања у смеће"
-
-#~ msgid ""
-#~ "If checked, files will be permanently removed instead of being placed in "
-#~ "the Trash Bin"
-#~ msgstr ""
-#~ "Ако је попуњено, фајлови ће бити трајно уклањани уместо пребацивања у "
-#~ "смеће."
-
-#~ msgid ""
-#~ "<qt><p>If this box is checked, files will be <b>permanently removed</b> "
-#~ "instead of being placed in the Trash Bin.</p>\n"
-#~ "\n"
-#~ "<p><em>Use this option with caution</em>: Most filesystems are unable to "
-#~ "reliably undelete deleted files.</p></qt>"
-#~ msgstr ""
-#~ "<qt><p>Ако је ова кућица попуњена, фајлови ће бити <b>трајно уклањани</b> "
-#~ "уместо да се пребацују у смеће.</p><p><em>Користите ово са опрезом</em>: "
-#~ "на већини фајл система, обрисане фајлове није могуће поуздано повратити.</"
-#~ "p></qt>"
-
-# >> @title:window
-#~ msgid "Select Plugin for %1"
-#~ msgstr "Избор прикључка за %1"
-
-# >> @title:window
-#~ msgid "Configure Media Device"
-#~ msgstr "Подешавање мултимедијалног уређаја"
-
-#~ msgid "Pre-&connect command:"
-#~ msgstr "Наредба &пре повезивања:"
-
-#~ msgid "Example: mount %d"
-#~ msgstr "Пример: mount %d"
-
-#~ msgid ""
-#~ "Set a command to be run before connecting to your device (e.g. a mount "
-#~ "command) here.\n"
-#~ "%d is replaced by the device node, %m by the mount point.\n"
-#~ "Empty commands are not executed."
-#~ msgstr ""
-#~ "Поставите овде наредбу која ће се извршити пре повезивања са уређајем "
-#~ "(нпр. за монтирање).\n"
-#~ "%d ће бити замењено чвором уређаја, а %m тачком монтирања.\n"
-#~ "Празне наредбе неће бити извршене."
-
-#~ msgid "Post-&disconnect command:"
-#~ msgstr "Наредба после прекидања &везе:"
-
-#~ msgid "Example: eject %d"
-#~ msgstr "Пример: eject %d"
-
-#~ msgid ""
-#~ "Set a command to be run after disconnecting from your device (e.g. an "
-#~ "eject command) here.\n"
-#~ "%d is replaced by the device node, %m by the mount point.\n"
-#~ "Empty commands are not executed."
-#~ msgstr ""
-#~ "Поставите овде наредбу која ће се извршити после прекидања везе са "
-#~ "уређајем (нпр. за избацивање).\n"
-#~ "%d ће бити замењено чвором уређаја, а %m тачком монтирања.\n"
-#~ "Празне наредбе неће бити извршене."
-
-#~ msgid "&Transcode before transferring to device"
-#~ msgstr "&Транскодирај пре пребацивања на уређај"
-
-#~ msgid "Transcode to preferred format (%1) for device"
-#~ msgstr "Транскодирај у пожељни формат (%1) за уређај"
-
-#~ msgid "Whenever possible"
-#~ msgstr "када је год могуће"
-
-#~ msgid "When necessary"
-#~ msgstr "када је неопходно"
-
-#~ msgid "Remove transcoded files after transfer"
-#~ msgstr "Уклони транскодиране фајлове по преносу"
-
-#~ msgid "For this feature, a script of type \"Transcode\" has to be running"
-#~ msgstr "За ову могућност мора се извршавати скрипта типа „Транскодирање“"
-
-#~ msgid ""
-#~ "%0\n"
-#~ "dB"
-#~ msgstr ""
-#~ "%0\n"
-#~ "dB"
-
-#~ msgid "Transfer Queue to Device"
-#~ msgstr "Ред за пренос на уређај"
-
-#~ msgid "Music Location"
-#~ msgstr "Музичка локација"
-
-#~ msgid ""
-#~ "Your music will be transferred to:\n"
-#~ "%1"
-#~ msgstr ""
-#~ "Ваша музика ће бити пребачена на:\n"
-#~ "%1"
-
-#~ msgid ""
-#~ "You can have your music automatically grouped in\n"
-#~ "a variety of ways. Each grouping will create\n"
-#~ "directories based upon the specified criteria.\n"
-#~ msgstr ""
-#~ "Музику можете аутоматски груписати на више начина.\n"
-#~ "Свако груписање ће створити фасцикле на основу\n"
-#~ "назначених критеријума.\n"
-
-#~ msgid "Groupings"
-#~ msgstr "Груписања"
-
-#~ msgid "Select first grouping:\n"
-#~ msgstr "Изаберите прво груписање:\n"
-
-#~ msgid "Select second grouping:\n"
-#~ msgstr "Изаберите друго груписање:\n"
-
-#~ msgid "Select third grouping:\n"
-#~ msgstr "Изаберите треће груписање:\n"
-
-#~ msgid "Convert spaces to underscores"
-#~ msgstr "Претвори размаке у подвлаке"
-
-#~ msgid ""
-#~ "%0\n"
-#~ "Hz"
-#~ msgstr ""
-#~ "%0\n"
-#~ "Hz"
-
-# >> @title
-#~ msgid "Loaded Scripts"
-#~ msgstr "Учитане скрипте"
-
-# >> @title
-#~ msgid "Breakpoints"
-#~ msgstr "Преломне тачке"
-
-# >> @title
-#~ msgid "Stack"
-#~ msgstr "Стек"
-
-# >> @title
-#~ msgid "Locals"
-#~ msgstr "Локалне"
-
-#~ msgid ""
-#~ "Syntax error at line %1, continue anyway?\n"
-#~ "Error: %2"
-#~ msgstr ""
-#~ "Синтаксна грешка у реду %1, свеједно наставити?\n"
-#~ "Грешка: %2"
-
-#~ msgid "Syntax Error"
-#~ msgstr "Синтаксна грешка"
-
-#~ msgctxt "do not translate 'DataDownloader' or 'qt.core'"
-#~ msgid "qt.core must be loaded to use DataDownloader"
-#~ msgstr "qt.core мора бити учитана за употребу DataDownloader"
-
-#~ msgid "&Retrieve similar artists"
-#~ msgstr "&Добави сличне извођаче"
-
-#~ msgctxt "Last.fm: errorMessage"
-#~ msgid ""
-#~ "Either the username was not recognized, or the password was incorrect."
-#~ msgstr "Или корисничко име није препознато, или лозинка није исправна."
-
-#~ msgctxt "Last.fm: errorMessage"
-#~ msgid ""
-#~ "There was a problem communicating with the Last.fm services. Please try "
-#~ "again later."
-#~ msgstr ""
-#~ "Проблем у комуникацији са ЛастФМ‑овим сервисом. Покушајте мало касније."
-
-#, fuzzy
-#~| msgid ""
-#~| "No running KWallet found. Would you like Amarok to save your Last.fm "
-#~| "credentials in plaintext?"
-#~ msgid "Would you like Amarok to save your Last.fm credentials in plaintext?"
-#~ msgstr ""
-#~ "Нема К‑новчаника у погону. Желите ли да Амарок сачува ваше акредитиве на "
-#~ "ЛастФМ‑у у обичном тексту?"
-
-#~ msgid "Test Login"
-#~ msgstr "Проба пријаве"
-
-#~ msgid "Click for more analyzers"
-#~ msgstr "Кликните за још анализатора"
-
-#~ msgid "&Visualizations"
-#~ msgstr "&Визуелизације"
