@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: amarok\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-11-11 22:59+0200\n"
+"PO-Revision-Date: 2026-12-19 10:11+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -122,7 +122,7 @@ msgid ""
 "Please use <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> to "
 "report bugs.\n"
 msgstr ""
-"Cообщайте об ошибках на сайте <a href=\"https://bugs.kde.org\">https://bugs."
+"Сообщайте об ошибках на сайте <a href=\"https://bugs.kde.org\">https://bugs."
 "kde.org</a>.\n"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:216
@@ -471,14 +471,14 @@ msgstr "Проигрывать музыкальную заставку при з
 #: amarokconfig.kcfg:116 configdialog/dialogs/GeneralConfig.ui:61
 #, kde-format
 msgid "Enable context applets collapse animations"
-msgstr "Анимация сворачивания аплетов"
+msgstr "Анимация сворачивания виджетов"
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:117
 #, kde-format
 msgid "If set, context applets will collapse using animations."
 msgstr ""
-"Если включено, при сворачивании контекстных аплетов будет использоваться "
+"Если включено, при сворачивании контекстных виджетов будет использоваться "
 "анимация."
 
 #. i18n: ectx: label, entry, group (General Options)
@@ -1653,7 +1653,7 @@ msgstr "Контекст: %1"
 #: amarokurls/ContextUrlGenerator.cpp:63
 #, kde-format
 msgid "Bookmark Context View Applets"
-msgstr "Запомнить выбор аплетов"
+msgstr "Запомнить выбор виджетов"
 
 #: amarokurls/ContextUrlRunner.cpp:74
 #, kde-format
@@ -3175,7 +3175,7 @@ msgstr "Автоматически загружать обложки"
 #: configdialog/dialogs/GeneralConfig.ui:58
 #, kde-format
 msgid "Check to enable animations when context applets collapse."
-msgstr "Включить анимацию сворачивания аплетов на панели «Контекст»."
+msgstr "Включить анимацию сворачивания виджетов на панели «Контекст»."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowBrowserBackgroundImage)
 #: configdialog/dialogs/GeneralConfig.ui:68
@@ -4061,7 +4061,7 @@ msgstr "Чёрный список:"
 #: context/applets/labels/labelsGeneralSettings.ui:20
 #, kde-format
 msgid "Labels Settings"
-msgstr "Параметры аплета «Метки»"
+msgstr "Параметры виджета «Метки»"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, minAutoAddCountLabel)
@@ -4269,7 +4269,7 @@ msgstr "Исполнитель:"
 #: context/applets/playlistinfo/PlaylistInfo.cpp:155
 #, kde-format
 msgid "Configure Playlist Info Applet"
-msgstr "Настройка аплета списка песен"
+msgstr "Настройка виджета списка песен"
 
 #: context/applets/playlistinfo/PlaylistInfo.cpp:177
 #, kde-format
@@ -4406,7 +4406,7 @@ msgstr "Обновление табулатур"
 #: context/applets/tabs/TabsSettings.ui:26
 #, kde-format
 msgid "Current Track Settings"
-msgstr "Параметры аплета «Текущая дорожка»"
+msgstr "Параметры виджета «Текущая дорожка»"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbFetchTabs)
 #: context/applets/tabs/TabsSettings.ui:38
@@ -4530,7 +4530,7 @@ msgstr "Открыть «%1» в веб-браузере"
 #: context/context_qml_package/contents/ui/toolbar/AppletToolbar.qml:130
 #, kde-format
 msgid "Configure Applets..."
-msgstr "Настройка аплетов..."
+msgstr "Настройка виджетов..."
 
 #: context/ContextDock.cpp:27
 #, kde-format
@@ -10516,7 +10516,7 @@ msgstr "Simon Esneault"
 #: main.cpp:209
 #, kde-format
 msgid "Photos & Videos applets, Context View"
-msgstr "Аплеты видео и фотографий, контекстный просмотр"
+msgstr "Виджеты видео и фотографий, контекстный просмотр"
 
 #: main.cpp:211
 #, kde-format
@@ -10975,7 +10975,7 @@ msgstr "Запомнить настройку списка воспроизве�
 #: MainWindow.cpp:802
 #, kde-format
 msgid "Bookmark Context Applets"
-msgstr "Добавить аплет в закладки"
+msgstr "Добавить виджет в закладки"
 
 #: MainWindow.cpp:810
 #, kde-format
