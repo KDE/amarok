@@ -20,7 +20,7 @@
         "Description[ka]": "Ampache-ის სერვისის მორგება",
         "Description[ko]": "연결할 Ampache 서버 설정",
         "Description[lo]": "ຕັ້ງຄ່າເຊີເວີ Ampache ທີ່ຈະເຊື່ອມຕໍ່ຫາ",
-        "Description[lv]": "Sagatavo „ampache“ serveri(us), lai savienotos ar",
+        "Description[lv]": "Iestata „Ampache“ serveri(-us), ar kuriem savienoties",
         "Description[nl]": "Stelt de ampache-server(s) in waarmee u verbinding wilt maken",
         "Description[pl]": "Ustawia serwer(y) ampache, do których ma się podłączyć",
         "Description[pt_BR]": "Configura o(s) servidor(es) ampache para conectar",
