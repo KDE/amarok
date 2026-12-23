@@ -76,7 +76,7 @@
   <summary xml:lang="ka">თავიდან აღმოაჩინეთ თქვენი მუსიკა</summary>
   <summary xml:lang="ko">음악의 재발견</summary>
   <summary xml:lang="lo">ຄົ້ນພົບເພງຂອງທ່ານອີກຄັ້ງ</summary>
-  <summary xml:lang="lv">Atklāj savu mūziku</summary>
+  <summary xml:lang="lv">Atklājiet savu mūziku no jauna</summary>
   <summary xml:lang="nl">Herontdek uw muziek</summary>
   <summary xml:lang="pl">Odkryj swoją muzykę na nowo</summary>
   <summary xml:lang="pt-BR">Redescubra suas músicas</summary>
@@ -162,7 +162,7 @@
     <p xml:lang="ka">თვისებები:</p>
     <p xml:lang="ko">기능:</p>
     <p xml:lang="lo">ຄຸນສົມບັດ:</p>
-    <p xml:lang="lv">Iespējām:</p>
+    <p xml:lang="lv">Iespējas:</p>
     <p xml:lang="nl">Mogelijkheden:</p>
     <p xml:lang="pa">ਲੱਛਣ:</p>
     <p xml:lang="pl">Możliwości:</p>
@@ -207,7 +207,7 @@
       <li xml:lang="ka">დინამიკური დასაკრავი სიები სხვადასხვა პირობებით</li>
       <li xml:lang="ko">조건에 따른 동적 재생 목록</li>
       <li xml:lang="lo">ລາຍການຫຼິ້ນແບບເຄື່ອນໄຫວທີ່ກົງກັບເງື່ອນໄຂຕ່າງໆ</li>
-      <li xml:lang="lv">Dinamiski repertuāri, ievērojot dažādus kritērijus</li>
+      <li xml:lang="lv">Dinamiski atskaņošanas saraksti, kas atbilst dažādiem kritērijiem</li>
       <li xml:lang="nl">Dynamische afspeellijsten die voldoen aan verschillende criteria</li>
       <li xml:lang="pl">Dynamiczne listy odtwarzania spełniające różne warunki</li>
       <li xml:lang="pt">Listas dinâmicas que correspondem a diferentes critérios</li>
@@ -576,7 +576,7 @@
       <caption xml:lang="ka">Amarok 3.3 დამკვრელის ფანჯარა</caption>
       <caption xml:lang="ko">Amarok 3.3 재생기 창</caption>
       <caption xml:lang="lo">ໜ້າຕ່າງໂປຣແກຣມ Amarok 3.3</caption>
-      <caption xml:lang="lv">„Amarok“ 3.3. atskaņotāja logs</caption>
+      <caption xml:lang="lv">„Amarok 3.3“ atskaņotāja logs</caption>
       <caption xml:lang="nl">Amarok 3.3 spelersvenster</caption>
       <caption xml:lang="pl">Okna odtwarzacza Amarok 3.3</caption>
       <caption xml:lang="pt-BR">Janela do reprodutor do Amarok 3.3</caption>
