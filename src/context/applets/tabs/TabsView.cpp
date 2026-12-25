@@ -235,7 +235,3 @@ TabsView::updateScrollBarVisibility()
         m_scrollBar->show();
     }
 }
-
-
-#include <TabsView.moc>
-
