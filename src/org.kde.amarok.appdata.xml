@@ -249,7 +249,7 @@
       <li xml:lang="ka">კოლექციის მართვა შეფასების მხარდაჭერით</li>
       <li xml:lang="ko">별점 기능이 있는 모음집 관리</li>
       <li xml:lang="lo">ການຈັດການຄັງເພງພ້ອມຮອງຮັບການໃຫ້ຄະແນນ</li>
-      <li xml:lang="lv">Kolekciju pārvaldība ar reitingu atbalstu</li>
+      <li xml:lang="lv">Kolekciju pārvaldība ar vērtējumu atbalstu</li>
       <li xml:lang="nl">Beheer van verzamelingen met ondersteuning van waardering</li>
       <li xml:lang="pl">Zarządzanie zbiorem wraz z obsługą ocen</li>
       <li xml:lang="pt">Gestão da colecção com o suporte para classificações</li>
@@ -414,7 +414,7 @@
       <li xml:lang="ka">ყდის მმართველი</li>
       <li xml:lang="ko">커버 관리자</li>
       <li xml:lang="lo">ໂຕຈັດການຮູບໜ້າປົກ</li>
-      <li xml:lang="lv">Vāciņu pārvaldnieks</li>
+      <li xml:lang="lv">Vāku pārvaldnieks</li>
       <li xml:lang="nl">Hoesbeheerder</li>
       <li xml:lang="pl">Zarządzanie okładkami</li>
       <li xml:lang="pt">Gestor de capas</li>
