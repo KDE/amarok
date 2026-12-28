@@ -11,13 +11,14 @@
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2010.
 # Einars Sprugis <einars8@gmail.com>, 2012, 2013.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: amarok\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2025-02-28 10:10+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -25,21 +26,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr ""
 "Jānis Ancāns,Māris Nartišs,Viesturs Zariņš,Rūdolfs Mazurs,Einārs Sprūģis, "
-"Toms Trasūns"
+"Toms Trasūns, Rihards Priedītis"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
 "jancans@inbox.lv,maris.kde@gmail.com,viesturs.zarins@mi.lu.lv,rudolfs."
-"mazurs@gmail.com,einars8@gmail.com, toms.trasuns@posteo.net"
+"mazurs@gmail.com,einars8@gmail.com, toms.trasuns@posteo.net, "
+"rprieditis@gmail.com"
 
 #. i18n: tag layout attribute name
 #: ../data/DefaultPlaylistLayouts.xml:3
@@ -117,14 +119,14 @@ msgid ""
 "Please use <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> to "
 "report bugs.\n"
 msgstr ""
-"Par kļūdām ziņojiet <a href=\"http://bugs.kde.org\">http://bugs.kde.org</"
+"Par kļūdām ziņojiet <a href=\"https://bugs.kde.org\">https://bugs.kde.org</"
 "a>.\n"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:216
 #: aboutdialog/ExtendedAboutDialog.cpp:222
 #, kde-format
 msgid "Please report bugs to <a href=\"mailto:%1\">%2</a>.\n"
-msgstr "ziņojiet par kļūdām uz e-pastu <a href=\"mailto:%1\">%2</a>.\n"
+msgstr "Ziņojiet par kļūdām uz e-pasta adresi <a href=\"mailto:%1\">%2</a>.\n"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:239
 #, kde-format
@@ -179,7 +181,7 @@ msgstr "Nosaukums"
 #: ActionClasses.cpp:95
 #, kde-format
 msgid "Amarok Menu"
-msgstr "„Amarok- izvēlne"
+msgstr "„Amarok“ izvēlne"
 
 #: ActionClasses.cpp:186
 #, kde-format
@@ -253,7 +255,7 @@ msgstr "Amarok"
 #: amarokconfig.kcfg:13
 #, kde-format
 msgid "Whether to display a second, left time label."
-msgstr "Vai rādīt otru etiķeti — atlikušo laiku."
+msgstr "Vai rādīt otru laika etiķeti kreisajā pusē."
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:14
@@ -269,7 +271,7 @@ msgstr ""
 #: amarokconfig.kcfg:18
 #, kde-format
 msgid "Whether to display remaining track time in the left time label."
-msgstr "Vai laika etiķetē rādīt atlikušo laiku."
+msgstr "Vai kreisajā laika etiķetē rādīt atlikušo celiņa laiku."
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:19
@@ -301,13 +303,13 @@ msgstr ""
 #: amarokconfig.kcfg:34
 #, kde-format
 msgid "How to progress through tracks in the playlist"
-msgstr "Kā virzīties caur celiņiem repertuārā"
+msgstr "Kā virzīties caur celiņiem atskaņošanas sarakstā"
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:35
 #, kde-format
 msgid "Determines how amarok will progress through the tracks in the playlist"
-msgstr "Nosaka, kā „Amarok“ virzīsies caur celiņiem repertuārā"
+msgstr "Nosaka, kā „Amarok“ virzīsies caur celiņiem atskaņošanas sarakstā"
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:48
@@ -322,8 +324,9 @@ msgid ""
 "If set, dynamic mode will be on, and tracks will be added according to the "
 "dynamic playlist specified."
 msgstr ""
-"Ja ieslēgts, darbojas dinamiskais režīms, proti, repertuāram programma "
-"automātiski pievienos celiņus no norādītā dinamiskā repertuāra."
+"Ja ieslēgts, darbojas dinamiskais režīms, proti, atskaņošanas sarakstam "
+"lietotne automātiski pievienos celiņus no norādītā dinamiskā atskaņošanas "
+"saraksta."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:53
@@ -349,7 +352,7 @@ msgstr "Iepriekšējo celiņu skaits"
 #: amarokconfig.kcfg:59
 #, kde-format
 msgid "Number of tracks to leave in the playlist before the active track."
-msgstr "Iepriekšējo celiņu skaits, ko paturēt repertuārā."
+msgstr "Iepriekšējo celiņu skaits, ko paturēt atskaņošanas sarakstā."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:63
@@ -361,7 +364,7 @@ msgstr "Jauno celiņu skaits."
 #: amarokconfig.kcfg:64
 #, kde-format
 msgid "Number of tracks to load into the playlist after the active track."
-msgstr "Jauno celiņu skaits, ko parādīt repertuārā pēc aktīvā."
+msgstr "Jauno celiņu skaits, ko parādīt atskaņošanas sarakstā pēc aktīvā."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:68
@@ -391,19 +394,19 @@ msgstr "Ieslēdz/izslēdz „Amarok“ konteksta skatu."
 #: amarokconfig.kcfg:78
 #, kde-format
 msgid "Number of undo levels in playlist"
-msgstr "Atsaukšanas soļu skaits repertuārā"
+msgstr "Atsaukšanas soļu skaits atskaņošanas sarakstā"
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:79
 #, kde-format
 msgid "The number of undo levels in the playlist."
-msgstr "Repertuāra darbību atsaukšanas soļu skaits."
+msgstr "Atskaņošanas saraksta darbību atsaukšanas soļu skaits."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:83
 #, kde-format
 msgid "Whether playlists store relative path"
-msgstr "Vai repertuāri glabā relatīvo ceļu"
+msgstr "Vai atskaņošanas saraksti glabā relatīvo ceļu"
 
 #. i18n: ectx: whatsthis, entry, group (General Options)
 #: amarokconfig.kcfg:84
@@ -412,8 +415,8 @@ msgid ""
 "If set, Amarok's manually saved playlists will contain a relative path to "
 "each track, not an absolute path."
 msgstr ""
-"Ja ieslēgts, pašrocīgi saglabātie repertuāri saturēs relatīvu, nevis "
-"absolūtu ceļu uz katru celiņu."
+"Ja ieslēgts, pašrocīgi saglabātie atskaņošanas saraksti saturēs relatīvu, "
+"nevis absolūtu ceļu uz katru celiņu."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:88
@@ -425,7 +428,7 @@ msgstr "„Amarok“ lietotā ārējā tīmekļa pārlūka izpilddatne."
 #: amarokconfig.kcfg:92
 #, kde-format
 msgid "Whether to automatically attempt to fetch cover art as needed"
-msgstr "Vai mēģināt automātiski ielādēt vāciņu attēlus."
+msgstr "Vai mēģināt automātiski ielādēt vāku attēlus."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:96
@@ -438,13 +441,15 @@ msgstr "Vai pārlūka rūtī rādīt fona attēlus"
 #, kde-format
 msgid ""
 "Automatically scroll the playlist to make the currently playing track visible"
-msgstr "Automātiski ritināt repertuāru, lai būtu redzams atskaņotais celiņš"
+msgstr ""
+"Automātiski ritināt atskaņošanas sarakstu, lai būtu redzams atskaņotais "
+"celiņš"
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:104
 #, kde-format
 msgid "Show Album art in the Collection Browser"
-msgstr "Kolekciju pārlūkā rādīt albumu vāciņus"
+msgstr "Kolekciju pārlūkā rādīt albumu vākus"
 
 #. i18n: ectx: label, entry, group (General Options)
 #: amarokconfig.kcfg:108
@@ -487,7 +492,7 @@ msgid ""
 "Explicitly show artist in Collection Browser for Various Artists albums and "
 "tracks where artist differs from album artist."
 msgstr ""
-"Kolekciju pārlūkā īpaši rādīt izpildītājus dažādu izpildītāju albumiem un "
+"Kolekciju pārlūkā tieši rādīt izpildītājus dažādu izpildītāju albumiem un "
 "celiņiem, kuros izpildītāji atšķiras no albuma izpildītājiem."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
@@ -527,8 +532,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "Whether organize files will replace spaces in filenames with underscores."
-msgstr ""
-"Vai „Organizēt datnes“ datņu nosaukumos atstarpes aizvietos ar pasvītru."
+msgstr "Vai „Organizēt datnes“ datņu nosaukumos atstarpes aizstās ar pasvītru."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:140
@@ -536,32 +540,32 @@ msgstr ""
 msgid ""
 "If set, Organize files will replace spaces in filenames with underscores."
 msgstr ""
-"Ja ieslēgts, „Organizēt datnes“ aizvietos atstarpes datņu nosaukumos ar "
+"Ja ieslēgts, „Organizēt datnes“ aizstās atstarpes datņu nosaukumos ar "
 "pasvītru."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:144
 #, kde-format
 msgid "Whether organize files will use cover art as folder icons."
-msgstr "Vai „Organizēt datnes“ izmantot vāciņu attēlus mapju ikonām."
+msgstr "Vai „Organizēt datnes“ izmantos vāku attēlus mapju ikonām."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:145
 #, kde-format
 msgid "If set, Organize files will use cover art as folder icons."
-msgstr "Ja ieslēgts, „Organizēt datnes“ mapju ikonām izmantos vāciņu attēlus."
+msgstr "Ja ieslēgts, „Organizēt datnes“ mapju ikonām izmantos vāku attēlus."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:149
 #, kde-format
 msgid "Collection folder path destination for Organize files."
-msgstr "Kolekciju mapes ceļa mērķis „Organizēt datnes“ darbībai."
+msgstr "Kolekcijas mapes ceļš — galamērķis darbībai „Organizēt datnes“."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:150
 #, kde-format
 msgid "The path of the collection folder destination for Organize files."
-msgstr "Ceļš kolekciju mapes mērķim „Organizēt datnes“ darbībai."
+msgstr "Kolekcijas mapes ceļš, kas ir galamērķis darbībai „Organizēt datnes“."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:154
@@ -580,7 +584,7 @@ msgid ""
 "If set, Organize files will replace characters that are not compatible with "
 "vfat filesystems (such as ':', '*' and '?')."
 msgstr ""
-"Ja ieslēgts, „Organizēt datnes“ aizvietos rakstzīmes, kas nav saderīgas ar "
+"Ja ieslēgts, „Organizēt datnes“ aizstās rakstzīmes, kas nav saderīgas ar "
 "VFAT datņu sistēmām (piemēram: ':', '*' un '?')."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
@@ -590,7 +594,7 @@ msgid ""
 "Whether organize files will rename files such that they only contain 7-bit "
 "ASCII characters."
 msgstr ""
-"Vai „Organizēt datnes“ pārdēvēt datnes, lai tie satur tikai 7 bitu ASCII "
+"Vai „Organizēt datnes“ pārdēvēt datnes, lai tās saturētu tikai 7 bitu ASCII "
 "rakstzīmes."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
@@ -600,8 +604,8 @@ msgid ""
 "If set, Organize files will replace characters that are not compatible with "
 "the 7-bit ASCII character set."
 msgstr ""
-"Ja ieslēgts, „Organizēt datnes“ pārdēvēs datnes, lai tie satur tikai 7 bitu "
-"ASCII rakstzīmes."
+"Ja ieslēgts, „Organizēt datnes“ aizstās rakstzīmes, kas nav saderīgas ar 7 "
+"bitu ASCII rakstzīmju kopu."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:164
@@ -615,7 +619,7 @@ msgstr "Vai „Organizēt datnes“ izmantos pielāgotu datņu nosaukumu shēmu.
 msgid ""
 "If set, Organize files will rename files according to a custom format string."
 msgstr ""
-"Ja ieslēgts, „Organizēt datnes“ pārdēvēs datnes pēc pielāgotas formatēšanas "
+"Ja ieslēgts, „Organizēt datnes“ pārdēvēs datnes pēc pielāgotas formāta "
 "virknes."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
@@ -623,7 +627,7 @@ msgstr ""
 #, kde-format
 msgid "Format string for Organize files, if a custom naming scheme is used."
 msgstr ""
-"Formatēšanas virkne „Organizēt datnes“ vajadzībām, ja ieslēgta pielāgota "
+"Formāta virkne „Organizēt datnes“ vajadzībām, ja ieslēgta pielāgota "
 "nosaukumu shēma."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
@@ -634,13 +638,13 @@ msgid ""
 "files according to this format string."
 msgstr ""
 "Ja ieslēgta pielāgota nosaukumu shēma, „Organizēt datnes“ pārdēvēs datnes "
-"pēc šīs formatēšanas virknes."
+"pēc šīs formāta virknes."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:174
 #, kde-format
 msgid "Regular expression that is to be replaced."
-msgstr "Aizvietojamā regulārā izteiksme."
+msgstr "Aizstājamā regulārā izteiksme."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:175
@@ -648,26 +652,26 @@ msgstr "Aizvietojamā regulārā izteiksme."
 msgid ""
 "Organize files will replace substrings matching this regular expression."
 msgstr ""
-"Datņu organizēšana aizvietos apakšvirknes, kas atbilst šai regulārai "
+"Datņu organizēšana aizstās apakšvirknes, kas atbilst šai regulārai "
 "izteiksmei."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:179
 #, kde-format
 msgid "Replacing string."
-msgstr "Aizvieto tekstu."
+msgstr "Aizstāšanas virkne."
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:180
 #, kde-format
 msgid "Organize files will replace matching substrings with this string."
-msgstr "Datņu organizēšana aizvietos atbilstošās apakšvirknes ar šo tekstu."
+msgstr "Datņu organizēšana aizstās atbilstošās apakšvirknes ar šo tekstu."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:184
 #, kde-format
 msgid "Basic or Advanced Mode"
-msgstr "Pamata vai paplašinātais režīms"
+msgstr "Pamata vai papildu režīms"
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:185
@@ -677,20 +681,20 @@ msgid ""
 "scheme, in advanced mode the images are replaced with text."
 msgstr ""
 "Pamata režīmā datņu nosaukumu shēmas izveidošanai tiek lietoti grafiskie "
-"nešanas/nomešanas elementi, bet paplašinātajā režīmā attēli tiek aizvietoti "
-"ar tekstu."
+"nešanas/nomešanas elementi, bet papildu režīmā attēli tiek aizstāti ar "
+"tekstu."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:189
 #, kde-format
 msgid "Format Presets"
-msgstr "Formāta priekšiestatījumi"
+msgstr "Formāta sagataves"
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:190
 #, kde-format
 msgid "A list of preset formats (token schemas)."
-msgstr "Priekšiestatījumu formātu saraksts (elementu shēmas)."
+msgstr "Formātu sagatavju saraksts (elementu shēmas)."
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:197
@@ -708,7 +712,7 @@ msgstr "„Amarok“ pamata skaļums — vērtība no 0 līdz 100."
 #: amarokconfig.kcfg:204
 #, kde-format
 msgid "Mute state"
-msgstr "Apklusināts stāvoklis"
+msgstr "Apklusināšanas stāvoklis"
 
 #. i18n: ectx: whatsthis, entry, group (Playback)
 #: amarokconfig.kcfg:205
@@ -750,7 +754,7 @@ msgstr "Apklusināšanas ilgums milisekundēs."
 #: amarokconfig.kcfg:225
 #, kde-format
 msgid "Equalizer mode - 0 = off, 1 to n = preset no"
-msgstr "Ekvalaizera režīms — 0 = izslēgts, 1 līdz n = priekšiestatījuma nr."
+msgstr "Ekvalaizera režīms — 0 = izslēgts, 1 līdz n = sagataves nr."
 
 #. i18n: ectx: whatsthis, entry, group (Playback)
 #: amarokconfig.kcfg:226
@@ -770,13 +774,13 @@ msgstr ""
 #: amarokconfig.kcfg:234
 #, kde-format
 msgid "List with user equalizer preset names"
-msgstr "Saraksts ar lietotāja ekvalaizera regulējuma nosaukumiem"
+msgstr "Saraksts ar lietotāja ekvalaizera sagatavju nosaukumiem"
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:237
 #, kde-format
 msgid "List with user presets values"
-msgstr "Saraksts ar lietotāja priekšiestatījumu vērtībām"
+msgstr "Saraksts ar lietotāja sagatavju vērtībām"
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:241
@@ -816,19 +820,19 @@ msgstr "Visi albumi vienā skaļumā"
 #: amarokconfig.kcfg:257
 #, kde-format
 msgid "The length of a short seek, in seconds."
-msgstr "Īsās pārlēkšanas ilgums sekundēs."
+msgstr "Īsās pārtīšanas ilgums sekundēs."
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:262
 #, kde-format
 msgid "The length of a medium seek, in seconds."
-msgstr "Vidējās pārlēkšanas ilgums sekundēs."
+msgstr "Vidējās pārtīšanas ilgums sekundēs."
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:267
 #, kde-format
 msgid "The length of a long seek, in seconds."
-msgstr "Garās pārlēkšanas ilgums sekundēs."
+msgstr "Garās pārtīšanas ilgums sekundēs."
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:272
@@ -856,19 +860,19 @@ msgid ""
 "nothing else is playing)."
 msgstr ""
 "Vai „Amarok“ jāsāk atskaņot celiņš, kad to pievienojat atskaņošanas "
-"repertuāram (ja nekas cits netiek atskaņots)."
+"sarakstam (ja nekas cits netiek atskaņots)."
 
 #. i18n: ectx: label, entry, group (Cover Manager)
 #: amarokconfig.kcfg:287
 #, kde-format
 msgid "Amazon locale for cover retrieval"
-msgstr "„Amazon“ lokāle vāciņu ielādei"
+msgstr "„Amazon“ lokāle vāku ielādei"
 
 #. i18n: ectx: whatsthis, entry, group (Cover Manager)
 #: amarokconfig.kcfg:288
 #, kde-format
 msgid "Determines which Amazon server cover images should be retrieved from."
-msgstr "Nosaka, no kura „Amazon“ servera ielādēt vāciņu attēlus."
+msgstr "Nosaka, no kura „Amazon“ servera ielādēt vāku attēlus."
 
 #. i18n: ectx: label, entry, group (Wikipedia)
 #: amarokconfig.kcfg:295
@@ -917,7 +921,7 @@ msgstr "Ieslēdz/izslēdz „Growl“ lietošanu paziņojumiem."
 #: amarokconfig.kcfg:320
 #, kde-format
 msgid "Translucency Toggle"
-msgstr "Caurspīdības slēdzis"
+msgstr "Caurspīdības pārslēgs"
 
 #. i18n: ectx: whatsthis, entry, group (OSD)
 #: amarokconfig.kcfg:321
@@ -966,8 +970,8 @@ msgid ""
 "The scaling multiplier for the OSD font, in percent-of-normal. 100 is &#8220;"
 "normal size&#8221;."
 msgstr ""
-"Mērogošanas reizinātājs virsekrāna displejam procentuāli no normālā. 100 ir "
-"&#8220; normālais izmērs&#8221;."
+"Mērogošanas reizinātājs virsekrāna displejam procentuāli no parastā. 100 ir "
+"&#8220;parastais izmērs&#8221;."
 
 #. i18n: ectx: label, entry, group (OSD)
 #: amarokconfig.kcfg:342
@@ -983,7 +987,7 @@ msgid ""
 "default value is 5000 ms."
 msgstr ""
 "Laiks milisekundēs, cik ilgi rādīt OSD. „0“ nozīmē rādīt visu laiku. "
-"Noklusētā vērtība ir „5000“ ms."
+"Noklusējuma vērtība ir „5000“ ms."
 
 #. i18n: ectx: label, entry, group (OSD)
 #: amarokconfig.kcfg:348
@@ -1040,7 +1044,7 @@ msgstr ""
 #: amarokconfig.kcfg:371 configdialog/dialogs/NotificationsConfig.ui:264
 #, kde-format
 msgid "Don't show when a fullscreen application is active"
-msgstr "Nerādīt, kad ir ieslēgta pilnekrāna programma"
+msgstr "Nerādīt, kad aktīva ir pilnekrāna lietotne"
 
 #. i18n: ectx: whatsthis, entry, group (OSD)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_OsdHideOnFullscreen)
@@ -1050,7 +1054,7 @@ msgid ""
 "Do not show the On-Screen-Display if another application is focused and "
 "running in fullscreen mode."
 msgstr ""
-"Nerādīt pilnekrāna displeju, ja kāda cita lietotne ir fokusēta un atrodas "
+"Nerādīt virsekrāna displeju, ja kāda cita lietotne ir fokusēta un darbojas "
 "pilnekrāna režīmā."
 
 #. i18n: ectx: label, entry, group (Session)
@@ -1064,20 +1068,20 @@ msgstr "Sākot darbu, atsākt atskaņot pēdējo atskaņoto celiņu."
 #, kde-format
 msgid "If set, Amarok resumes playback of the last played track on startup."
 msgstr ""
-"Ja, ieslēgts, pēc palaišanas „Amarok“ atsāk atskaņošanu no pēdējā atskaņotā "
+"Ja ieslēgts, pēc palaišanas „Amarok“ atsāk atskaņošanu no pēdējā atskaņotā "
 "celiņa."
 
 #. i18n: ectx: label, entry, group (Session)
 #: amarokconfig.kcfg:385
 #, kde-format
 msgid "Track URL to resume upon startup"
-msgstr "Atsākamā celiņa URL, palaižot programmu"
+msgstr "Atsākamā celiņa URL, palaižot lietotni"
 
 #. i18n: ectx: whatsthis, entry, group (Session)
 #: amarokconfig.kcfg:386
 #, kde-format
 msgid "Internal: URL of the track to resume on startup."
-msgstr "Iekšējs: atsākamā celiņa URL, palaižot programmu"
+msgstr "Iekšējs: atsākamā celiņa URL, palaižot lietotni"
 
 #. i18n: ectx: label, entry, group (Session)
 #: amarokconfig.kcfg:389
@@ -1148,13 +1152,13 @@ msgstr "Vai izmaiņas celiņa statistikā tiek ierakstītas atpakaļ"
 #: amarokconfig.kcfg:426
 #, kde-format
 msgid "Whether changes to the album cover are written back"
-msgstr "Vai izmaiņas albuma vāciņā tiek ierakstītas atpakaļ"
+msgstr "Vai izmaiņas albuma vākā tiek ierakstītas atpakaļ"
 
 #. i18n: ectx: label, entry, group (Collection)
 #: amarokconfig.kcfg:430
 #, kde-format
 msgid "Maximum embedded cover dimensions"
-msgstr "Maksimālais iegulstamā vāciņa izmērs"
+msgstr "Maksimālais iegulstamā vāka izmērs"
 
 #. i18n: ectx: label, entry, group (Collection)
 #: amarokconfig.kcfg:434
@@ -1207,7 +1211,7 @@ msgstr "Lietotājvārds"
 #: amarokconfig.kcfg:458
 #, kde-format
 msgid "The username to use for connecting to Audioscrobbler"
-msgstr "Lietotājvārds, kuru izmantojat, lai ierakstītos „Audioscrobbler“"
+msgstr "Lietotājvārds, ar kuru pierakstīties „Audioscrobbler“"
 
 #. i18n: ectx: label, entry, group (Scrobbler)
 #. i18n: ectx: property (text), widget (QTableWidget, serverList)
@@ -1225,7 +1229,7 @@ msgstr "Parole"
 #: amarokconfig.kcfg:463
 #, kde-format
 msgid "The password to use for connecting to Audioscrobbler"
-msgstr "Parole, kuru izmantot, lai ierakstītos „Audioscrobbler“"
+msgstr "Parole, ar kuru pierakstīties „Audioscrobbler“"
 
 #. i18n: ectx: label, entry, group (Scrobbler)
 #: amarokconfig.kcfg:467
@@ -1267,19 +1271,19 @@ msgstr "Multivides ierīces tips."
 #: amarokconfig.kcfg:484
 #, kde-format
 msgid "Mount point"
-msgstr "Montēšanas punkts"
+msgstr "Piemontēšanas punkts"
 
 #. i18n: ectx: whatsthis, entry, group (MediaDevice)
 #: amarokconfig.kcfg:485
 #, kde-format
 msgid "The mount point used for the media device connection."
-msgstr "Montēšanas punkts, ko izmantot multivides ierīcei."
+msgstr "Piemontēšanas punkts, ko izmantot multivides ierīcei."
 
 #. i18n: ectx: label, entry, group (MediaDevice)
 #: amarokconfig.kcfg:488
 #, kde-format
 msgid "Mount command"
-msgstr "Montēšanas komanda"
+msgstr "Piemontēšanas komanda"
 
 #. i18n: ectx: whatsthis, entry, group (MediaDevice)
 #: amarokconfig.kcfg:489
@@ -1312,8 +1316,8 @@ msgid ""
 "Whether podcast shows already played are automatically deleted when media "
 "device is connected."
 msgstr ""
-"Vai jau atskaņotās raidierakstes datnes izdzēst automātiski pēc multivides "
-"ierīces pievienošanas."
+"Vai pēc multivides ierīces pievienošanas automātiski dzēst jau atskaņotās "
+"raidierakstu epizodes."
 
 #. i18n: ectx: label, entry, group (MediaDevice)
 #: amarokconfig.kcfg:500
@@ -1341,7 +1345,7 @@ msgstr "Manuāli pievienoti serveri"
 #: amarokconfig.kcfg:508
 #, kde-format
 msgid "Music Sharing servers added by the user."
-msgstr "Lietotāja pievienoti mūzikas apmaiņas serveri."
+msgstr "Lietotāja pievienoti mūzikas koplietošanas serveri."
 
 #. i18n: ectx: label, entry, group (Daap)
 #: amarokconfig.kcfg:511
@@ -1395,7 +1399,7 @@ msgstr "Iekļaut meklēšanā gadus"
 #: amarokconfig.kcfg:549
 #, kde-format
 msgid "The name of the layout that will be loaded on startup"
-msgstr "Izkārtojuma nosaukums, ko ielādēt, palaižot programmu"
+msgstr "Izkārtojuma nosaukums, ko ielādēt, palaižot lietotni"
 
 #. i18n: ectx: label, entry, group (MySQL)
 #: amarokconfig.kcfg:556
@@ -1403,7 +1407,7 @@ msgstr "Izkārtojuma nosaukums, ko ielādēt, palaižot programmu"
 msgid ""
 "Whether Amarok uses its own internal database, as opposed to an external "
 "engine."
-msgstr "Vai „Amarok“ izmantot iekšējo datubāzi vai ārēju."
+msgstr "Vai „Amarok“ izmanto savu iekšējo datubāzi, nevis ārēju dzinēju."
 
 #. i18n: ectx: label, entry, group (MySQL)
 #: amarokconfig.kcfg:560
@@ -1443,7 +1447,7 @@ msgstr "Ārējās datubāzes lietotāja parole."
 #: amarokconfig.kcfg:580
 #, kde-format
 msgid "Keeps a running count to know when run a CHECK."
-msgstr "Saglabā palaišanu skaitu, lai zinātu, kad ir palaist CHECK."
+msgstr "Uztur palaišanas reižu skaitītāju, lai zinātu, kad palaist CHECK."
 
 #. i18n: ectx: label, entry, group (ScriptManager)
 #: amarokconfig.kcfg:587
@@ -1455,13 +1459,13 @@ msgstr "Vai ieslēgt „Amarok“ skriptēšanas moduli."
 #: amarokconfig.kcfg:588
 #, kde-format
 msgid "Enable/Disable Amarok's scripting module."
-msgstr "Ieslēdz-izslēdz „Amarok“ skriptēšanas moduli."
+msgstr "Ieslēdz/izslēdz „Amarok“ skriptēšanas moduli."
 
 #. i18n: ectx: label, entry, group (ScriptManager)
 #: amarokconfig.kcfg:592
 #, kde-format
 msgid "Whether to automatically update built-in scripts"
-msgstr "Vai vāciņu attēlus mēģināt ielādēt automātiski"
+msgstr "Vai automātiski atjaunināt iebūvētos skriptus"
 
 #. i18n: ectx: whatsthis, entry, group (ScriptManager)
 #: amarokconfig.kcfg:593
@@ -1514,7 +1518,7 @@ msgstr "Stils, ko izmantot noskaņu joslas zīmēšanai"
 #: amarokconfig.kcfg:630
 #, kde-format
 msgid "Quality factor for Automated Playlist Generator"
-msgstr "Automatizētā repertuāru ģeneratora kvalitātes faktors"
+msgstr "Automatizētā atskaņošanas sarakstu ģeneratora kvalitātes faktors"
 
 #. i18n: ectx: whatsthis, entry, group (PlaylistGenerator)
 #: amarokconfig.kcfg:631
@@ -1523,8 +1527,8 @@ msgid ""
 "A value between 0 and 10 that controls whether the Automated Playlist "
 "Generator tries to optimize for speed (0) or accuracy (10)."
 msgstr ""
-"Vērtība starp 0 un 10, kas nosaka, vai automātiskais repertuāru ģenerators "
-"mēģina optimizēt ātrumam (0) vai precizitātei (10)."
+"Vērtība starp 0 un 10, kas nosaka, vai automātiskais atskaņošanas sarakstu "
+"ģenerators mēģina optimizēt ātrumam (0) vai precizitātei (10)."
 
 #: amarokurls/AmarokUrlHandler.cpp:224
 #, kde-format
@@ -1570,7 +1574,7 @@ msgstr "Pielikt grāmatzīmi šim izpildītājam"
 #: amarokurls/BookmarkMetaActions.cpp:61
 #, kde-format
 msgid "Add Position Marker"
-msgstr "Pielienot pozīcijas marķieri"
+msgstr "Pievienot pozīcijas marķieri"
 
 #: amarokurls/BookmarkModel.cpp:85
 #: browsers/playlistbrowser/PlaylistBrowserModel.cpp:398
@@ -1721,12 +1725,12 @@ msgstr "Nekavējoties atskaņot audio disku"
 #: App.cpp:365
 #, kde-format
 msgid "Skip backwards in playlist"
-msgstr "Pārlēkt atpakaļ repertuārā"
+msgstr "Pārlēkt atpakaļ atskaņošanas sarakstā"
 
 #: App.cpp:366
 #, kde-format
 msgid "Start playing current playlist"
-msgstr "Sākt atskaņot aktīvo repertuāru"
+msgstr "Sākt atskaņot aktīvo atskaņošanas sarakstu"
 
 #: App.cpp:367
 #, kde-format
@@ -1746,7 +1750,7 @@ msgstr "Apturēt atskaņošanu"
 #: App.cpp:370
 #, kde-format
 msgid "Skip forwards in playlist"
-msgstr "Pārlēkt uz priekšu repertuārā"
+msgstr "Pārlēkt uz priekšu atskaņošanas sarakstā"
 
 #: App.cpp:372
 #, kde-format
@@ -1756,7 +1760,7 @@ msgstr "Papildu iespējas:"
 #: App.cpp:373
 #, kde-format
 msgid "Append files/URLs to playlist"
-msgstr "Pievienot repertuāram datnes/URL"
+msgstr "Pievienot atskaņošanas sarakstam datnes/URL"
 
 #: App.cpp:374
 #, kde-format
@@ -1766,7 +1770,7 @@ msgstr "Ielādējot URL, ierindot to aiz šobrīd atskaņotā celiņa"
 #: App.cpp:375
 #, kde-format
 msgid "Load URLs, replacing current playlist"
-msgstr "Ielādējot URL, aizstāt esošo repertuāru"
+msgstr "Ielādējot URL, aizstāt esošo atskaņošanas sarakstu"
 
 #: App.cpp:376 App.cpp:378
 #, kde-format
@@ -1806,10 +1810,9 @@ msgid ""
 "In most cases you will need to resolve these errors before Amarok will run "
 "properly."
 msgstr ""
-"„Amarok“ datubāze ziņoja par sekojošām kļūdām:\n"
+"„Amarok“ datubāze ziņoja par šādām kļūdām:\n"
 "%1\n"
-"Vairākumā gadījumu jums būs jānovērš šīs kļūdas, pirms „Amarok“ būs "
-"iespējams palaist."
+"Vairumā gadījumu šīs kļūdas ir jānovērš, lai „Amarok“ darbotos pareizi."
 
 #: App.cpp:588
 #, kde-format
@@ -1838,7 +1841,7 @@ msgid ""
 "A music path, %1, is set in System Settings.\n"
 "Would you like to use that as a collection folder?"
 msgstr ""
-"Sistēmas iestatījumos kā mūzikas ceļš  ir norādīts — %1.\n"
+"Sistēmas iestatījumos kā mūzikas ceļš ir norādīts %1.\n"
 "Vai vēlaties to izmantot kā kolekcijas mapi?"
 
 #: App.cpp:676
@@ -1891,7 +1894,7 @@ msgstr ""
 #: browsers/collectionbrowser/CollectionWidget.cpp:165 MainWindow.cpp:940
 #, kde-format
 msgid "Search collection"
-msgstr "Meklēt kolekciju"
+msgstr "Meklēt kolekcijā"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:170
 #, kde-format
@@ -1966,7 +1969,7 @@ msgstr "Rādīt izpildītājus dažādiem izpildītājiem"
 #: browsers/collectionbrowser/CollectionWidget.cpp:261
 #, kde-format
 msgid "Show Cover Art"
-msgstr "Rādīt vāciņa attēlu"
+msgstr "Rādīt vāka attēlu"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:268
 #: browsers/playlistbrowser/PlaylistBrowserCategory.cpp:85
@@ -1990,7 +1993,7 @@ msgstr "Nav etiķešu"
 #: browsers/CollectionTreeItem.cpp:149
 #, kde-format
 msgid "Counting..."
-msgstr "Skaita..."
+msgstr "Skaita…"
 
 #: browsers/CollectionTreeItem.cpp:176
 #: playlist/proxymodels/GroupingProxy.cpp:189
@@ -2113,14 +2116,14 @@ msgstr "Dzēst celiņus"
 #: browsers/CollectionTreeView.cpp:712 services/lastfm/LastFmTreeView.cpp:157
 #, kde-format
 msgid "More..."
-msgstr "Vairāk..."
+msgstr "Vairāk…"
 
 #: browsers/CollectionTreeView.cpp:1104 browsers/filebrowser/FileView.cpp:378
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:67
 #: context/applets/albums/plugin/AlbumsEngine.cpp:282
 #, kde-format
 msgid "&Add to Playlist"
-msgstr "&Pievienot repertuāram"
+msgstr "&Pievienot atskaņošanas sarakstam"
 
 #: browsers/CollectionTreeView.cpp:1115 browsers/filebrowser/FileView.cpp:389
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:72
@@ -2128,7 +2131,7 @@ msgstr "&Pievienot repertuāram"
 #, kde-format
 msgctxt "Replace the currently loaded tracks with these"
 msgid "&Replace Playlist"
-msgstr "Aizvietot &repertuāru"
+msgstr "Aizstāt atskaņošanas &sarakstu"
 
 #: browsers/CollectionTreeView.cpp:1164
 #, kde-format
@@ -2146,7 +2149,7 @@ msgstr "R&ediģēt celiņa datus"
 #: context/applets/wikipedia/package/contents/ui/main.qml:165
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: browsers/filebrowser/FileBrowser.cpp:78
 #, kde-format
@@ -2160,9 +2163,9 @@ msgid ""
 "of whether these files are part of your local collection. You can then add "
 "these files to the playlist as well as perform basic file operations."
 msgstr ""
-"Datņu pārlūks ļauj pārlūkot datnes jūsu sistēmā neatkarīgi no tā, vai tās ir "
-"vai nav lokālajā kolekcijā. Datnes varat pievienot repertuāram, kā arī ar "
-"tām veikt pamata darbības."
+"Datņu pārlūks ļauj pārlūkot datnes jebkurā jūsu sistēmas vietā neatkarīgi no "
+"tā, vai tās ir lokālajā kolekcijā. Datnes varat pievienot atskaņošanas "
+"sarakstam, kā arī ar tām veikt pamata darbības."
 
 #: browsers/filebrowser/FileView.cpp:398
 #, kde-format
@@ -2207,48 +2210,48 @@ msgstr "Mājas"
 #: browsers/playlistbrowser/APGCategory.cpp:38
 #, kde-format
 msgid "Automated Playlist Generator"
-msgstr "Automatizēts repertuāra ģenerators"
+msgstr "Automatizēts atskaņošanas saraksta ģenerators"
 
 #: browsers/playlistbrowser/APGCategory.cpp:39
 #: browsers/playlistbrowser/APGCategory.cpp:46
 #, kde-format
 msgid "Create playlists by specifying criteria"
-msgstr "Izveidot repertuāru, norādot kritēriju"
+msgstr "Izveidot atskaņošanas sarakstus, norādot kritērijus"
 
 #: browsers/playlistbrowser/APGCategory.cpp:62
 #, kde-format
 msgid "Add new preset"
-msgstr "Pievienot jaunu priekšiestatījumu"
+msgstr "Pievienot jaunu sagatavi"
 
 #: browsers/playlistbrowser/APGCategory.cpp:65
 #, kde-format
 msgid "Edit selected preset"
-msgstr "Rediģēt atlasīto priekšiestatījumu"
+msgstr "Rediģēt atlasīto sagatavi"
 
 #: browsers/playlistbrowser/APGCategory.cpp:70
 #, kde-format
 msgid "Delete selected preset"
-msgstr "Dzēst atlasīto priekšiestatījumu"
+msgstr "Dzēst atlasīto sagatavi"
 
 #: browsers/playlistbrowser/APGCategory.cpp:75
 #, kde-format
 msgid "Import a new preset"
-msgstr "Importēt jaunu priekšiestatījumu"
+msgstr "Importēt jaunu sagatavi"
 
 #: browsers/playlistbrowser/APGCategory.cpp:79
 #, kde-format
 msgid "Export the selected preset"
-msgstr "Eksportēt atlasīto priekšiestatījumu"
+msgstr "Eksportēt atlasīto sagatavi"
 
 #: browsers/playlistbrowser/APGCategory.cpp:86
 #, kde-format
 msgid "Run APG with selected preset"
-msgstr "Palaist APG ar atlasīto priekšiestatījumu"
+msgstr "Palaist APG ar atlasīto sagatavi"
 
 #: browsers/playlistbrowser/APGCategory.cpp:92
 #, kde-format
 msgid "APG Presets"
-msgstr "APG priekšiestatījumi"
+msgstr "APG sagataves"
 
 #: browsers/playlistbrowser/APGCategory.cpp:106
 #, kde-format
@@ -2284,7 +2287,7 @@ msgid ""
 "which is currently not loaded or deactivated.\n"
 "The original bias name was %1."
 msgstr ""
-"Šī nosliece aizvieto citu noslieci,\n"
+"Šī nosliece aizstāj citu noslieci,\n"
 "kura pašreiz nav ielādēta vai ir deaktivizēta.\n"
 "Oriģinālās noslieces nosaukums bija „%1“."
 
@@ -2296,12 +2299,12 @@ msgstr "Šai nosliecei nav iestatījumu."
 #: browsers/playlistbrowser/DynamicCategory.cpp:44
 #, kde-format
 msgid "Dynamic Playlists"
-msgstr "Dinamiskie repertuāri"
+msgstr "Dinamiskie atskaņošanas saraksti"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:45
 #, kde-format
 msgid "Dynamically updating parameter based playlists"
-msgstr "Repertuāri ar dinamiski atjauninātiem parametriem"
+msgstr "Atskaņošanas saraksti ar dinamiski atjauninātiem parametriem"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:48
 #, kde-format
@@ -2309,8 +2312,9 @@ msgid ""
 "With a dynamic playlist, Amarok becomes your own personal dj, automatically "
 "selecting tracks for you, based on a number of parameters that you select."
 msgstr ""
-"Ar dinamisku repertuāru „Amarok“ kļūst par jūsu personisko dīdžeju, "
-"automātiski izvēloties celiņus pēc jūsu ievadītajiem parametriem."
+"Ar dinamisku atskaņošanas sarakstu „Amarok“ kļūst par jūsu personīgo "
+"dīdžeju, kas automātiski izvēlas celiņus pēc vairākiem jūsu izvēlētiem "
+"parametriem."
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:63
 #, kde-format
@@ -2320,7 +2324,7 @@ msgstr "Iepriekšējie:"
 #: browsers/playlistbrowser/DynamicCategory.cpp:68
 #, kde-format
 msgid "Number of previous tracks to remain in the playlist."
-msgstr "Iepriekšējo celiņu skaits, ko paturēt repertuārā."
+msgstr "Iepriekšējo celiņu skaits, ko paturēt atskaņošanas sarakstā."
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:73
 #, kde-format
@@ -2330,7 +2334,7 @@ msgstr "Nākamie:"
 #: browsers/playlistbrowser/DynamicCategory.cpp:79
 #, kde-format
 msgid "Number of upcoming tracks to add to the playlist."
-msgstr "Tuvojošo celiņu skaits, ko pievienot repertuāram."
+msgstr "Nākamo celiņu skaits, ko pievienot atskaņošanas sarakstam."
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:101
 #, kde-format
@@ -2341,7 +2345,7 @@ msgstr "Ieslēgts"
 #: browsers/playlistbrowser/DynamicCategory.cpp:104
 #, kde-format
 msgid "Turn dynamic mode on."
-msgstr "Dinamiskais režīms ir ieslēgts."
+msgstr "Ieslēgt dinamisko režīmu."
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:108
 #, kde-format
@@ -2362,7 +2366,7 @@ msgstr "Jauns"
 #: browsers/playlistbrowser/DynamicCategory.cpp:118
 #, kde-format
 msgid "New playlist"
-msgstr "Jauns repertuārs"
+msgstr "Jauns atskaņošanas saraksts"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:122
 #, kde-format
@@ -2372,7 +2376,7 @@ msgstr "Rediģēt"
 #: browsers/playlistbrowser/DynamicCategory.cpp:124
 #, kde-format
 msgid "Edit the selected playlist or bias"
-msgstr "Rediģēt izvēlēto repertuāru vai noslieci"
+msgstr "Rediģēt izvēlēto atskaņošanas sarakstu vai noslieci"
 
 #. i18n: ectx: property (text), widget (QPushButton, eqPresetDeleteBtn)
 #: browsers/playlistbrowser/DynamicCategory.cpp:128
@@ -2384,7 +2388,7 @@ msgstr "Dzēst"
 #: browsers/playlistbrowser/DynamicCategory.cpp:131
 #, kde-format
 msgid "Delete the selected playlist or bias"
-msgstr "Dzēst atlasīto repertuāru vai noslieci"
+msgstr "Dzēst atlasīto atskaņošanas sarakstu vai noslieci"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:135
 #, kde-format
@@ -2394,12 +2398,12 @@ msgstr "Aizpildīt no jauna"
 #: browsers/playlistbrowser/DynamicCategory.cpp:136
 #, kde-format
 msgid "Replace the upcoming tracks with fresh ones."
-msgstr "Aizvietot ierindotos celiņus ar jauniem"
+msgstr "Aizstāt ierindotos celiņus ar jauniem"
 
 #: browsers/playlistbrowser/DynamicView.cpp:219
 #, kde-format
 msgid "&Rename playlist"
-msgstr "Pā&rdēvēt repertuāru"
+msgstr "Pā&rdēvēt atskaņošanas sarakstu"
 
 #: browsers/playlistbrowser/DynamicView.cpp:223
 #, kde-format
@@ -2409,17 +2413,17 @@ msgstr "Pievienot j&aunu noslieci"
 #: browsers/playlistbrowser/DynamicView.cpp:227
 #, kde-format
 msgid "&Clone Playlist"
-msgstr "&Klonēt repertuāru"
+msgstr "&Klonēt atskaņošanas sarakstu"
 
 #: browsers/playlistbrowser/DynamicView.cpp:231
 #, kde-format
 msgid "&Delete playlist"
-msgstr "&Dzēst repertuāru"
+msgstr "&Dzēst atskaņošanas sarakstu"
 
 #: browsers/playlistbrowser/DynamicView.cpp:245
 #, kde-format
 msgid "&Edit bias..."
-msgstr "&Rediģēt noslieci..."
+msgstr "&Rediģēt noslieci…"
 
 #: browsers/playlistbrowser/DynamicView.cpp:249
 #, kde-format
@@ -2443,9 +2447,10 @@ msgid ""
 "is also where you can specify powerful dynamic playlists and manage your "
 "podcast subscriptions and episodes."
 msgstr ""
-"Repertuāru pārlūks satur sarakstu ar importētajiem vai saglabātajiem "
-"repertuāriem. Tā ir arī vieta, kur izveidot dinamiskos repertuārus un "
-"pārvaldīt raidierakstu abonementus un epizodes."
+"Atskaņošanas sarakstu pārlūks satur sarakstu ar importētajiem vai "
+"saglabātajiem atskaņošanas sarakstiem. Tā ir arī vieta, kur izveidot "
+"dinamiskos atskaņošanas sarakstus un pārvaldīt raidierakstu abonementus un "
+"epizodes."
 
 #: browsers/playlistbrowser/PlaylistBrowserCategory.cpp:75
 #: services/opmldirectory/OpmlDirectoryModel.cpp:42
@@ -2474,24 +2479,24 @@ msgstr "Jauna mape"
 msgctxt "number of playlists from one source"
 msgid "One Playlist"
 msgid_plural "%1 playlists"
-msgstr[0] "%1 repertuārs"
-msgstr[1] "%1 repertuāri"
-msgstr[2] "%1 repertuāru"
+msgstr[0] "%1 atskaņošanas saraksts"
+msgstr[1] "%1 atskaņošanas saraksti"
+msgstr[2] "%1 atskaņošanas sarakstu"
 
 #: browsers/playlistbrowser/PlaylistBrowserModel.cpp:124
 #, kde-format
 msgctxt "normally number of playlists, but they are still loading"
 msgid "Loading..."
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: browsers/playlistbrowser/PlaylistBrowserModel.cpp:171
 #, kde-format
 msgctxt "number of playlists from one source"
 msgid "One playlist"
 msgid_plural "%1 playlists"
-msgstr[0] "%1 repertuārs"
-msgstr[1] "%1 repertuāri"
-msgstr[2] "%1 repertuāru"
+msgstr[0] "%1 atskaņošanas saraksts"
+msgstr[1] "%1 atskaņošanas saraksti"
+msgstr[2] "%1 atskaņošanas sarakstu"
 
 #: browsers/playlistbrowser/PlaylistBrowserModel.cpp:399
 #, kde-format
@@ -2501,7 +2506,7 @@ msgstr "Avots"
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:63
 #, kde-format
 msgid "Create an Empty Playlist"
-msgstr "Izveidot tukšu repertuāru"
+msgstr "Izveidot tukšu atskaņošanas sarakstu"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:77
 #, kde-format
@@ -2512,17 +2517,17 @@ msgstr "Jau&ns"
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:83
 #, kde-format
 msgid "&Rename..."
-msgstr "&Pārdēvēt..."
+msgstr "&Pārdēvēt…"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:90
 #, kde-format
 msgid "&Delete..."
-msgstr "&Dzēst..."
+msgstr "&Dzēst…"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:104
 #, kde-format
 msgid "&Export As..."
-msgstr "&Eksportēt kā..."
+msgstr "&Eksportēt kā…"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:368
 #, kde-format
@@ -2544,9 +2549,9 @@ msgstr "Noņemt %1 no %2"
 msgctxt "Second part of 'Remove %1 From %2'"
 msgid "1 Playlist"
 msgid_plural "%1 Playlists"
-msgstr[0] "%1 repertuāra"
-msgstr[1] "%1 repertuāriem"
-msgstr[2] "%1 repertuāriem"
+msgstr[0] "%1 atskaņošanas saraksta"
+msgstr[1] "%1 atskaņošanas sarakstiem"
+msgstr[2] "%1 atskaņošanas sarakstiem"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:373
 #, kde-format
@@ -2563,7 +2568,7 @@ msgctxt ""
 "Playlist deletion confirmation dialog. %1 is playlist name, %2 is playlist "
 "provider pretty name"
 msgid "Delete playlist <i>%1</i> from %2?"
-msgstr "Vai dzēst repertuāru <i>%1</i> no „%2“?"
+msgstr "Vai dzēst atskaņošanas sarakstu <i>%1</i> no „%2“?"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:466
 #, kde-format
@@ -2571,12 +2576,12 @@ msgctxt ""
 "Playlist deletion confirmation dialog. %1 is the playlist count (always more "
 "than 1), %2 is playlist provider pretty name"
 msgid "Delete %1 playlists from %2?"
-msgstr "Vai dzēst %1 repertuāru no „%2“?"
+msgstr "Vai dzēst %1 atskaņošanas sarakstu no „%2“?"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:470
 #, kde-format
 msgid "Confirm Playlist Deletion"
-msgstr "Apstipriniet repertuāra dzēšanu"
+msgstr "Apstipriniet atskaņošanas saraksta dzēšanu"
 
 #: browsers/playlistbrowser/PlaylistBrowserView.cpp:515 MainWindow.cpp:447
 #, kde-format
@@ -2592,7 +2597,7 @@ msgstr "Saglabāt kā"
 #: browsers/playlistbrowser/PlaylistsInFoldersProxy.cpp:36
 #, kde-format
 msgid "&Rename Folder..."
-msgstr "Pā&rdēvēt mapi..."
+msgstr "Pā&rdēvēt mapi…"
 
 #: browsers/playlistbrowser/PlaylistsInFoldersProxy.cpp:41
 #, kde-format
@@ -2640,24 +2645,24 @@ msgid ""
 "Downloading episodes to the disk is also done here, or you can tell Amarok "
 "to do this automatically."
 msgstr ""
-"Pārvaldīt abonētās raidierakstes un pārlūkot epizodes. Tāpat varat arī "
-"epizodes lejupielādēt diskā vai likt „Amarok“ to darīt automātiski."
+"Pārvaldiet raidierakstu abonementus un pārlūkojiet atsevišķas epizodes. Šeit "
+"var arī lejupielādēt epizodes diskā vai likt „Amarok“ to darīt automātiski."
 
 #: browsers/playlistbrowser/PodcastCategory.cpp:92
 #, kde-format
 msgid "&Add Podcast"
-msgstr "&Pievienot raidieraksti"
+msgstr "&Pievienot raidierakstu"
 
 #: browsers/playlistbrowser/PodcastCategory.cpp:99
 #, kde-format
 msgid "&Update All"
-msgstr "&Atjaunināt visas"
+msgstr "&Atjaunināt visus"
 
 #: browsers/playlistbrowser/PodcastCategory.cpp:107
 #: browsers/playlistbrowser/PodcastCategory.cpp:110
 #, kde-format
 msgid "Import OPML File"
-msgstr "Importētie OPML datni"
+msgstr "Importēt OPML datni"
 
 #: browsers/playlistbrowser/PodcastCategory.cpp:164
 #, kde-format
@@ -2689,19 +2694,19 @@ msgstr "Atslēgvārdi:"
 #: browsers/playlistbrowser/PodcastCategoryBase.ui:24
 #, kde-format
 msgid "Add Podcast..."
-msgstr "Pievienot raidierakstu..."
+msgstr "Pievienot raidierakstu…"
 
 #. i18n: ectx: property (text), widget (QToolButton, addPodcastButton)
 #: browsers/playlistbrowser/PodcastCategoryBase.ui:27
 #, kde-format
 msgid "add podcast..."
-msgstr "pievienot raidierakstu..."
+msgstr "pievienot raidierakstu…"
 
 #. i18n: ectx: property (text), widget (QToolButton, refreshPodcastsButton)
 #: browsers/playlistbrowser/PodcastCategoryBase.ui:50
 #, kde-format
 msgid "Refresh All Podcasts"
-msgstr "Atjaunot visus raidierakstus"
+msgstr "Atsvaidzināt visus raidierakstus"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, configurePodcastsButton)
 #. i18n: ectx: property (text), widget (QToolButton, configurePodcastsButton)
@@ -2709,13 +2714,13 @@ msgstr "Atjaunot visus raidierakstus"
 #: browsers/playlistbrowser/PodcastCategoryBase.ui:76
 #, kde-format
 msgid "Configure Podcasts..."
-msgstr "Konfigurēt raidierakstes..."
+msgstr "Konfigurēt raidierakstus…"
 
 #. i18n: ectx: property (text), widget (QToolButton, podcastsIntervalButton)
 #: browsers/playlistbrowser/PodcastCategoryBase.ui:99
 #, kde-format
 msgid "Scan Interval..."
-msgstr "Atjaunošanas intervāls..."
+msgstr "Atjaunošanas intervāls…"
 
 #: browsers/playlistbrowser/PodcastModel.cpp:216
 #: browsers/playlistbrowser/PodcastModel.cpp:268
@@ -2743,7 +2748,7 @@ msgstr "Kopsavilkums"
 #: browsers/playlistbrowser/PodcastModel.cpp:341
 #, kde-format
 msgid "Add Podcast"
-msgstr "Pievienot raidieraksti"
+msgstr "Pievienot raidierakstu"
 
 #: browsers/playlistbrowser/PodcastModel.cpp:342
 #, kde-format
@@ -2753,12 +2758,12 @@ msgstr "Ierakstiet RSS 1.0/2.0 vai „Atom“ barotnes URL:"
 #: browsers/playlistbrowser/UserPlaylistCategory.cpp:36
 #, kde-format
 msgid "Saved Playlists"
-msgstr "Saglabātie repertuāri"
+msgstr "Saglabātie atskaņošanas saraksti"
 
 #: browsers/playlistbrowser/UserPlaylistCategory.cpp:37
 #, kde-format
 msgid "User generated and imported playlists"
-msgstr "Lietotāja veidoti un importēti repertuāri"
+msgstr "Lietotāja veidoti un importēti atskaņošanas saraksti"
 
 #: browsers/playlistbrowser/UserPlaylistCategory.cpp:40
 #, kde-format
@@ -2767,9 +2772,10 @@ msgid ""
 "playlists found when scanning your collection, and any playlists that you "
 "save are also shown here."
 msgstr ""
-"Izveido, rediģē, organizē un ielādē repertuārus. Skenējot kolekciju, "
-"„Amarok“ automātiski pievieno visus atrastos repertuārus. Šeit redzami visi "
-"jūsu repertuāri."
+"Izveidojiet, rediģējiet, kārtojiet un ielādējiet atskaņošanas sarakstus. "
+"Skenējot kolekciju, „Amarok“ automātiski pievieno visus atrastos "
+"atskaņošanas sarakstus, un šeit redzami arī visi jūsu saglabātie "
+"atskaņošanas saraksti."
 
 #: browsers/servicebrowser/ServiceBrowser.cpp:40
 #, kde-format
@@ -2786,12 +2792,12 @@ msgstr ""
 #, kde-format
 msgctxt "Miscellaneous settings"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: configdialog/ConfigDialog.cpp:59
 #, kde-format
 msgid "Configure General Options"
-msgstr "Konfigurē pamata iestatījumus"
+msgstr "Konfigurēt vispārīgos iestatījumus"
 
 #: configdialog/ConfigDialog.cpp:60
 #: core-impl/collections/db/DatabaseCollection.cpp:54
@@ -2823,7 +2829,7 @@ msgstr "Atskaņošana"
 #: configdialog/ConfigDialog.cpp:62
 #, kde-format
 msgid "Configure Playback"
-msgstr "Konfigurē atskaņošanu"
+msgstr "Konfigurēt atskaņošanu"
 
 #: configdialog/ConfigDialog.cpp:63
 #, kde-format
@@ -2843,7 +2849,7 @@ msgstr "Datubāze"
 #: configdialog/ConfigDialog.cpp:64
 #, kde-format
 msgid "Configure Database"
-msgstr "Konfigurē datubāzi"
+msgstr "Konfigurēt datubāzi"
 
 #: configdialog/ConfigDialog.cpp:65
 #, kde-format
@@ -2887,7 +2893,7 @@ msgid ""
 "selected:"
 msgstr ""
 "Izvēlētajās mapēs tiks meklētas audio un video datnes, ko pievienot "
-"kolekcijai. Varat veikt labo klikšķi uz mapes, lai to pārskanētu atsevišķi, "
+"kolekcijai. Varat veikt labo klikšķi uz mapes, lai to pārskenētu atsevišķi, "
 "ja to iepriekš atlasījāt:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, importingBox)
@@ -2932,9 +2938,9 @@ msgid ""
 "In most cases you will need to resolve these errors before Amarok will run "
 "properly."
 msgstr ""
-"„Amarok“ datubāze ziņoja par kļūdām:\n"
+"„Amarok“ datubāze ziņoja par šādām kļūdām:\n"
 "%1\n"
-"Vairākumā gadījumu pirms „Amarok“ palaišanas jums būs jānovērš šīs kļūdas."
+"Vairumā gadījumu šīs kļūdas ir jānovērš, lai „Amarok“ darbotos pareizi."
 
 #: configdialog/dialogs/DatabaseConfig.cpp:137
 #, kde-format
@@ -2948,7 +2954,7 @@ msgstr ""
 #: configdialog/dialogs/DatabaseConfig.cpp:138
 #, kde-format
 msgid "Database settings changed"
-msgstr "Datubāzes izmaiņas ir saglabātas"
+msgstr "Datubāzes iestatījumi ir mainīti"
 
 #: configdialog/dialogs/DatabaseConfig.cpp:161
 #, kde-format
@@ -2967,7 +2973,7 @@ msgid ""
 "Check to enable the use of an external database. By default there is already "
 "an embedded MySQL database running."
 msgstr ""
-"Ieslēdziet, lai izmantotu ārējo datubāzi. Pēc noklusējuma programmā jau ir "
+"Ieslēdziet, lai izmantotu ārējo datubāzi. Pēc noklusējuma lietotnē jau ir "
 "palaista iegulta MySQL datubāze."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseServer)
@@ -3005,7 +3011,7 @@ msgstr "P&orts:"
 #, kde-format
 msgid "Enter the port number to access the server. Default is port 3306.\n"
 msgstr ""
-"Ievadiet porta numuru, lai piekļūtu serverim. Noklusētais ports ir 3306.\n"
+"Ievadiet porta numuru, lai piekļūtu serverim. Noklusējuma ports ir 3306.\n"
 
 #. i18n: ectx: property (text), widget (QLabel, labelUsername)
 #. i18n: ectx: property (text), widget (QLabel, label_User)
@@ -3019,7 +3025,7 @@ msgstr "&Lietotājvārds:"
 #: configdialog/dialogs/DatabaseConfig.ui:118
 #, kde-format
 msgid "Enter the password for the default user.\n"
-msgstr "Ievadiet paroli noklusētajam lietotājam.\n"
+msgstr "Ievadiet paroli noklusējuma lietotājam.\n"
 
 #. i18n: ectx: property (text), widget (QLabel, labelPassword)
 #. i18n: ectx: property (text), widget (QLabel, label_Password)
@@ -3047,8 +3053,7 @@ msgstr "&Datubāze:"
 #: configdialog/dialogs/DatabaseConfig.ui:178
 #, kde-format
 msgid "Enter the name of the database. Default preset is amarokdb.\n"
-msgstr ""
-"Ievadiet datubāzes nosaukumu. Noklusējums priekšiestatījums ir „amarokdb“.\n"
+msgstr "Ievadiet datubāzes nosaukumu. Noklusējuma vērtība ir „amarokdb“.\n"
 
 #. i18n: ectx: property (text), widget (QPushButton, button_Test)
 #: configdialog/dialogs/DatabaseConfig.ui:188
@@ -3065,7 +3070,7 @@ msgid ""
 "after Amarok is restarted."
 msgstr ""
 "„Amarok“ sagaida, ka augstākminētā datubāze un lietotāja konts jau pastāv. "
-"Lietotājam nepieciešamas pilnas pieejas tiesības datubāzei. Pēc šo "
+"Lietotājam nepieciešamas pilnas piekļuves tiesības datubāzei. Pēc šo "
 "iestatījumu izmainīšanas „Amarok“ ir jāpārstartē."
 
 #. i18n: ectx: property (text), widget (QLabel, label_SQL)
@@ -3076,7 +3081,7 @@ msgid ""
 "commands (after replacing the password with the correct one):"
 msgstr ""
 "Ja jūsu datubāze vēl nav sagatavota, varat izmantot šādas S&QL komandas "
-"(doto paroli aizvietojiet ar pareizo):"
+"(doto paroli aizstājiet ar pareizo):"
 
 #: configdialog/dialogs/ExcludedLabelsDialog.cpp:50
 #, kde-format
@@ -3105,7 +3110,7 @@ msgstr "Izvēlētās etiķetes netiks ņemtas vērā statistikas sinhronizācij�
 #: configdialog/dialogs/GeneralConfig.ui:23
 #, kde-format
 msgid "General Options"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ShowTrayIcon)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ShowTrayIcon)
@@ -3128,13 +3133,13 @@ msgstr "Rādīt sistēmas &ikonu"
 #, kde-format
 msgid "Check to enable the automatic retrieval of cover art from the Internet."
 msgstr ""
-"Atzīmējiet, ja vēlaties automātiski no interneta lejupielādēt albumu vāciņus."
+"Atzīmējiet, ja vēlaties automātiski no interneta lejupielādēt albumu vākus."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoGetCoverArt)
 #: configdialog/dialogs/GeneralConfig.ui:48
 #, kde-format
 msgid "Automatically retrieve cover art"
-msgstr "Automātiski ielādēt vāciņu attēlus"
+msgstr "Automātiski ielādēt vāku attēlus"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_AnimateAppletCollapse)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_AnimateAppletCollapse)
@@ -3154,7 +3159,7 @@ msgstr "Pārlūka panelī rādīt fona attēlus"
 #: configdialog/dialogs/GeneralConfig.ui:78
 #, kde-format
 msgid "Playlist Options"
-msgstr "Repertuāra opcijas"
+msgstr "Atskaņošanas saraksta opcijas"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_AutoScrollPlaylist)
 #: configdialog/dialogs/GeneralConfig.ui:84
@@ -3162,14 +3167,14 @@ msgstr "Repertuāra opcijas"
 msgid ""
 "Check to make the playlist scroll so the current track is always visible."
 msgstr ""
-"Atzīmējiet, lai repertuārs pārtītos tā, ka pašreizējais celiņš vienmēr ir "
-"redzams."
+"Atzīmējiet, lai atskaņošanas saraksts tiktu ritināts tā, ka pašreizējais "
+"celiņš vienmēr ir redzams."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoScrollPlaylist)
 #: configdialog/dialogs/GeneralConfig.ui:87
 #, kde-format
 msgid "Automatically scroll playlist to current track"
-msgstr "Automātiski ritināt repertuāru uz aktīvo celiņu"
+msgstr "Automātiski ritināt atskaņošanas sarakstu uz aktīvo celiņu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, moodbarBox)
 #: configdialog/dialogs/GeneralConfig.ui:97
@@ -3248,7 +3253,7 @@ msgstr "Priecīgs"
 #: configdialog/dialogs/GeneralConfig.ui:161
 #, kde-format
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: configdialog/dialogs/MetadataConfig.cpp:39
 #, kde-format
@@ -3278,7 +3283,7 @@ msgstr "Milzīgs (1600 px)"
 #, kde-format
 msgctxt "Statistics sync checkbox label"
 msgid "Synchronize Ratings"
-msgstr "Sinhronizēt reitingus"
+msgstr "Sinhronizēt vērtējumus"
 
 #: configdialog/dialogs/MetadataConfig.cpp:106
 #, kde-format
@@ -3348,16 +3353,13 @@ msgstr "Rakstīt metadatus datnē"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_writeBackStatistics)
 #: configdialog/dialogs/MetadataConfig.ui:37
-#, fuzzy, kde-format
-#| msgid ""
-#| "Write play-changing statistics (e.g. score, lastplayed, playcount)\n"
-#| "as tags back to the file."
+#, kde-format
 msgid ""
 "Write play-changing statistics (e.g. score, lastplayed, playcount)\n"
 "as tags back to the audio file."
 msgstr ""
-"Rakstīt datnē mainīgo statistiku (piemēram, punktus, pēdējo\n"
-"atskaņošanu, atskaņošanu skaitu) kā birkas."
+"Rakstīt atskaņošanas statistiku (piemēram, punktu skaitu, pēdējās\n"
+"atskaņošanas laiku, atskaņojumu skaitu) atpakaļ audio datnē kā birkas."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_writeBackStatistics)
 #: configdialog/dialogs/MetadataConfig.ui:40
@@ -3372,20 +3374,20 @@ msgid ""
 "Write changed covers back to the file.\n"
 "This will replace existing embedded covers."
 msgstr ""
-"Rakstīt mainītos vāciņus atpakaļ datnē.\n"
-"Tas aizvietos jau esošos vāciņus."
+"Rakstīt mainītos vākus atpakaļ datnē.\n"
+"Tas aizstās jau esošos vākus."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_writeBackCover)
 #: configdialog/dialogs/MetadataConfig.ui:53
 #, kde-format
 msgid "Write covers to file, maximum size:"
-msgstr "Rakstīt vāciņus datnē, maksimālais izmērs:"
+msgstr "Rakstīt vākus datnē, maksimālais izmērs:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_writeBackCoverDimensions)
 #: configdialog/dialogs/MetadataConfig.ui:60
 #, kde-format
 msgid "Scale covers down if necessary."
-msgstr "Samazināt vāciņu izmēru, ja nepieciešams."
+msgstr "Samazināt vāku izmēru, ja nepieciešams."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_useCharsetDetector)
 #: configdialog/dialogs/MetadataConfig.ui:84
@@ -3396,8 +3398,8 @@ msgid ""
 "character sets used in ID3 tags."
 msgstr ""
 "Ja atlasīts, „Amarok“ izmantos „Mozilla“\n"
-"rakstzīmu kopas noteicēju, lai mēģinātu automātiski\n"
-"uzminēt ID3 birkos lietotās rakstzīmju kopas."
+"rakstzīmju kopas noteicēju, lai mēģinātu automātiski\n"
+"uzminēt ID3 birkās lietotās rakstzīmju kopas."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_useCharsetDetector)
 #: configdialog/dialogs/MetadataConfig.ui:87
@@ -3418,9 +3420,9 @@ msgid ""
 "<b>Check collections to keep them synchronized.</b> This includes scrobbling "
 "of tracks played on iPods if you have Last.fm plugin configured"
 msgstr ""
-"<b>Atzīmējiet kolekcijas, lai tās vienmēr būtu sinhronizētas.</b> Tas sevī "
-"iekļauj „iPod“ atskaņoto celiņu atskaņojumu nosūtīšanu, ja jums ir instalēts "
-"„Last.fm“ spraudnis"
+"<b>Atzīmējiet kolekcijas, lai tās vienmēr būtu sinhronizētas.</b> Tas ietver "
+"arī „iPod“ ierīcēs atskaņoto celiņu nosūtīšanu, ja ir konfigurēts „Last.fm“ "
+"spraudnis"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_forgetTargetsButton)
 #: configdialog/dialogs/MetadataConfig.ui:128
@@ -3451,7 +3453,7 @@ msgstr "Sinhronizēt…"
 #: configdialog/dialogs/PlaybackConfig.ui:17
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (toolTip), widget (QGroupBox, kcfg_OsdEnabled)
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, kcfg_OsdEnabled)
@@ -3508,7 +3510,7 @@ msgstr " ms"
 #: configdialog/dialogs/NotificationsConfig.ui:93
 #, kde-format
 msgid "Sc&reen:"
-msgstr "Ek&rāns"
+msgstr "Ek&rāns:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, kcfg_OsdScreen)
 #. i18n: ectx: property (whatsThis), widget (KComboBox, kcfg_OsdScreen)
@@ -3589,12 +3591,10 @@ msgid "Use &system notifications"
 msgstr "Lietot &sistēmas paziņojumus"
 
 #: configdialog/dialogs/PlaybackConfig.cpp:36
-#, fuzzy, kde-format
-#| msgid "Current Phonon backend does not support volume fading"
+#, kde-format
 msgid "Current audio backend does not support volume fading"
 msgstr ""
-"Pašreizējā „Phonon“ aizmugursistēma neatbalsta skaļuma pakāpenisku "
-"samazināšanu"
+"Pašreizējā audio aizmugursistēma neatbalsta pakāpenisku skaļuma samazināšanu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ResumePlayback)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ResumePlayback)
@@ -3612,7 +3612,7 @@ msgstr ""
 #: configdialog/dialogs/PlaybackConfig.ui:29
 #, kde-format
 msgid "&Resume playback on start"
-msgstr "Palaižot a&tsākt atskaņošanu."
+msgstr "Palaižot a&tsākt atskaņošanu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_StartPlayingOnAdd)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_StartPlayingOnAdd)
@@ -3624,16 +3624,16 @@ msgid ""
 "to the playlist using mouse, pressing Enter or when the playlist is "
 "replaced. Does nothing if something is already playing.</html>"
 msgstr ""
-"<html>Ieslēdziet šo opciju, lai uzsāktu atskaņošanu tiklīdz ar peli vai "
-"„Enter“ taustiņu atskaņošanas repertuāram pievienojat vienu vai vairākus "
-"celiņus vai kad repertuāru aizvietojat ar citu. Darbojas tikai tad, ja nekas "
-"netiek atskaņots.</html>"
+"<html>Ieslēdziet šo opciju, lai sāktu atskaņošanu ikreiz, kad ar peli vai "
+"„Enter“ taustiņu atskaņošanas sarakstam pievienojat vienu vai vairākus "
+"celiņus vai kad atskaņošanas sarakstu aizstājat ar citu. Neko nedara, ja "
+"kaut kas jau tiek atskaņots.</html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_StartPlayingOnAdd)
 #: configdialog/dialogs/PlaybackConfig.ui:42
 #, kde-format
 msgid "Start playing when tracks are added to playlist"
-msgstr "Sākt atskaņot, repertuāram pievienojot celiņus"
+msgstr "Sākt atskaņot, atskaņošanas sarakstam pievienojot celiņus"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: configdialog/dialogs/PlaybackConfig.ui:52
@@ -3645,7 +3645,7 @@ msgstr "Skaļuma pakāpeniska samazināšana"
 #: configdialog/dialogs/PlaybackConfig.ui:58
 #, kde-format
 msgid "Fadeout on stop"
-msgstr "Apstādinot skaļumu samazināt pakāpeniski"
+msgstr "Apturot skaļumu samazināt pakāpeniski"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_FadeoutOnPause)
 #: configdialog/dialogs/PlaybackConfig.ui:65
@@ -3659,7 +3659,7 @@ msgstr "Pauzējot skaļumu samazināt pakāpeniski"
 #: configdialog/dialogs/PlaybackConfig.ui:111
 #, kde-format
 msgid "The length of the fadeout, in milliseconds."
-msgstr "Skaļumu samazināšanās ilgums milisekundēs."
+msgstr "Skaļuma samazināšanas ilgums milisekundēs."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: configdialog/dialogs/PlaybackConfig.ui:153
@@ -3774,7 +3774,7 @@ msgstr "Dziesmu teksti"
 #: configdialog/dialogs/ScriptsConfig.cpp:238
 #, kde-format
 msgid "Scriptable Service"
-msgstr "Skriptējams serviss"
+msgstr "Skriptējams pakalpojums"
 
 #. i18n: ectx: property (text), widget (QPushButton, uninstallButton)
 #: configdialog/dialogs/ScriptsConfig.ui:36
@@ -3826,7 +3826,7 @@ msgstr[2] "%1 celiņu"
 #: context/applets/albums/plugin/AlbumsEngine.cpp:209
 #, kde-format
 msgid "Disc %1"
-msgstr "Disks „%1“"
+msgstr "Disks %1"
 
 #: context/applets/albums/plugin/AlbumsEngine.cpp:284
 #, kde-format
@@ -3899,7 +3899,7 @@ msgstr "Punkti"
 #: context/applets/currenttrack/package/contents/ui/StatsItem.qml:55
 #, kde-format
 msgid "Last played"
-msgstr "Pēdējo reizi atskaņots:"
+msgstr "Pēdējo reizi atskaņots"
 
 #: context/applets/currenttrack/plugin/CurrentEngine.cpp:200
 #: transcoding/TranscodingSelectConfigWidget.cpp:35
@@ -3939,7 +3939,7 @@ msgstr "Etiķetes"
 #: context/applets/labels/LabelsApplet.cpp:104
 #, kde-format
 msgid "Reload"
-msgstr "Ielādēt vēlreiz"
+msgstr "Pārlādēt"
 
 #. i18n: ectx: property (title), widget (QGroupBox, settingsGroupBox)
 #: context/applets/labels/LabelsApplet.cpp:114
@@ -3960,7 +3960,7 @@ msgstr "Etiķetes: nekas netiek atskaņots"
 #: context/applets/labels/LabelsApplet.cpp:520
 #, kde-format
 msgid "Labels: Fetching..."
-msgstr "Etiķetes: saņem..."
+msgstr "Etiķetes: saņem…"
 
 #: context/applets/labels/LabelsApplet.cpp:530
 #: statsyncing/models/CommonModel.cpp:186
@@ -3971,12 +3971,12 @@ msgstr "Etiķetes: %1"
 #: context/applets/labels/LabelsApplet.cpp:578
 #, kde-format
 msgid "Labels for %1 by %2"
-msgstr "%1 etiķetes no %2"
+msgstr "Etiķetes celiņam „%1“, ko izpilda %2"
 
 #: context/applets/labels/LabelsApplet.cpp:757
 #, kde-format
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #: context/applets/labels/LabelsApplet.cpp:758
 #, kde-format
@@ -3986,7 +3986,7 @@ msgstr "Aizliegtā saraksta iestatījumi"
 #: context/applets/labels/LabelsApplet.cpp:759
 #, kde-format
 msgid "Replacement Settings"
-msgstr "Aizvietojumu iestatījumi"
+msgstr "Aizstājumu iestatījumi"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: context/applets/labels/labelsBlacklistSettings.ui:17
@@ -4095,7 +4095,7 @@ msgstr "Etiķešu fona krāsa:"
 #: context/applets/labels/labelsGeneralSettings.ui:297
 #, kde-format
 msgid "Sets the label colors according to the current color scheme."
-msgstr "Iestata etiķetes krāsas saskaņā ar pašreizējo krāsu shēmu."
+msgstr "Iestata etiķešu krāsas saskaņā ar pašreizējo krāsu shēmu."
 
 #. i18n: ectx: property (text), widget (QPushButton, resetColorsPushButton)
 #: context/applets/labels/labelsGeneralSettings.ui:300
@@ -4107,7 +4107,7 @@ msgstr "Atstatīt krāsas"
 #: context/applets/labels/labelsReplacementSettings.ui:19
 #, kde-format
 msgid "Replace downloaded label"
-msgstr "Aizvietot lejupielādēto etiķeti"
+msgstr "Aizstāt lejupielādēto etiķeti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #. i18n: ectx: property (text), widget (QLabel, replaceLabel2)
@@ -4133,9 +4133,9 @@ msgid ""
 "labels according to your preferences.\n"
 "Eg. \"hip hop\" -> \"hip-hop\""
 msgstr ""
-"Šis palīdzēs saglabāt jūsu etiķešu kolekciju tīru, aizvietojot "
-"lejupielādētās etiķetes atbilstoši jūsu iestatījumiem.\n"
-"Piemēram, „hip hop“ —> „hiphops“"
+"Tas palīdzēs uzturēt jūsu etiķešu kolekciju kārtīgu, aizstājot "
+"lejupielādētās etiķetes atbilstoši jūsu izvēlei.\n"
+"Piemēram, „hip hop“ -> „hip-hop“"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, replacementTreeWidget)
 #: context/applets/labels/labelsReplacementSettings.ui:98
@@ -4147,7 +4147,7 @@ msgstr "Lejupielādēta etiķete"
 #: context/applets/labels/labelsReplacementSettings.ui:103
 #, kde-format
 msgid "Replacement"
-msgstr "Aizvietojums"
+msgstr "Aizstājums"
 
 #. i18n: ectx: property (text), widget (QPushButton, removePushButton)
 #: context/applets/labels/labelsReplacementSettings.ui:126
@@ -4229,7 +4229,7 @@ msgstr "Izpildītājs:"
 #: context/applets/playlistinfo/PlaylistInfo.cpp:155
 #, kde-format
 msgid "Configure Playlist Info Applet"
-msgstr "Konfigurēt repertuāra informācijas sīkrīku"
+msgstr "Konfigurēt atskaņošanas saraksta informācijas sīklietotni"
 
 #: context/applets/playlistinfo/PlaylistInfo.cpp:177
 #, kde-format
@@ -4240,13 +4240,13 @@ msgstr "Platums"
 #, kde-format
 msgctxt "%1 is the artist for which similars are currently shown"
 msgid "Similar to <b>%1</b>"
-msgstr "Līdzīgs <b>%1</b>"
+msgstr "Līdzīgi izpildītājam <b>%1</b>"
 
 #: context/applets/similarartists/package/contents/ui/main.qml:83
 #, kde-format
 msgctxt "Artist's listener and playcount from Last.fm"
 msgid "%1 listeners<br>%2 plays"
-msgstr "%1 klausītājs<br>%2 atskaņojumi"
+msgstr "Klausītāji: %1<br>Atskaņojumi: %2"
 
 #: context/applets/similarartists/package/contents/ui/main.qml:85
 #, kde-format
@@ -4254,7 +4254,7 @@ msgctxt ""
 "Number of user's own scrobbles of an artist on Last.fm, appended to previous "
 "string if not 0"
 msgid "<br>%1 plays by you"
-msgstr "<br>%1 ir tavi atskaņojumi"
+msgstr "<br>Jūsu atskaņojumi: %1"
 
 #: context/applets/songkick/SongkickApplet.cpp:41
 #, kde-format
@@ -4330,7 +4330,7 @@ msgstr "Pārlādēt tabulatūras"
 #, kde-format
 msgctxt "Guitar tablature"
 msgid "Tabs: Fetching..."
-msgstr "Cilnes: saņem..."
+msgstr "Tabulatūras: saņem…"
 
 #: context/applets/tabs/TabsApplet.cpp:174
 #, kde-format
@@ -4390,7 +4390,7 @@ msgstr "Basģitārai"
 #, kde-format
 msgctxt "Guitar tablature"
 msgid "tab provided from: "
-msgstr "tabulatūra sniegt no: "
+msgstr "tabulatūras avots: "
 
 #: context/applets/wikipedia/package/contents/ui/main.qml:41
 #: context/applets/wikipedia/package/contents/ui/main.qml:153
@@ -4442,7 +4442,7 @@ msgstr "Neizdevās ielādēt informāciju no Vikipēdijas: %1"
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:306
 #, kde-format
 msgid "No information found..."
-msgstr "Informācija nav atrasta..."
+msgstr "Informācija nav atrasta…"
 
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:316
 #, kde-format
@@ -4472,7 +4472,7 @@ msgstr ".*\\(.*(dziesma|celiņš).*\\)"
 #, kde-format
 msgctxt "%1 is field name such as 'Artist Name'"
 msgid "%1 is needed for searching Wikipedia."
-msgstr "Meklēšanai Vikipēdijā nepieciešams „%1“ lauks"
+msgstr "Meklēšanai Vikipēdijā nepieciešams lauks „%1“."
 
 #: context/applets/wikipedia/plugin/WikipediaEngine.cpp:739
 #, kde-format
@@ -4490,7 +4490,7 @@ msgstr "Klikšķiniet, lai atvērtu „%1“ pārlūkprogrammā"
 #: context/context_qml_package/contents/ui/toolbar/AppletToolbar.qml:130
 #, kde-format
 msgid "Configure Applets..."
-msgstr "Konfigurēt sīkrīkus..."
+msgstr "Konfigurēt sīklietotnes…"
 
 #: context/ContextDock.cpp:27
 #, kde-format
@@ -4652,7 +4652,7 @@ msgstr "MP3"
 #: widgets/FilenameLayoutWidget.cpp:147
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: core-impl/collections/daap/DaapCollection.cpp:101
 #, kde-format
@@ -4662,7 +4662,7 @@ msgstr "Ielādē attālu kolekciju no datora „%1“"
 #: core-impl/collections/daap/DaapCollection.cpp:271
 #, kde-format
 msgid "Music share at %1"
-msgstr "Kopīgota mūzika uz „%1“"
+msgstr "Mūzikas koplietojums datorā „%1“"
 
 #: core-impl/collections/db/sql/SqlCollection.cpp:241
 #, kde-format
@@ -4712,10 +4712,10 @@ msgid ""
 "TroubleshootingAndCommonProblems#Duplicate_Tracks'>Amarok Manual</a> for "
 "information about duplicate tracks."
 msgstr ""
-"<ul><li>%1</li></ul>Vairākumā gadījumu tas nozīmē, ka ne visi jūsu celiņi "
-"tika importēti.<br>Skatiet <a href='http://userbase.kde.org/Amarok/Manual/"
-"Various/TroubleshootingAndCommonProblems#Duplicate_Tracks'>„Amarok“ "
-"rokasgrāmatu</a>, lai uzzinātu vairāk par dublētiem celiņiem."
+"<ul><li>%1</li></ul>Vairumā gadījumu tas nozīmē, ka ne visi jūsu celiņi tika "
+"importēti.<br>Skatiet <a href='http://userbase.kde.org/Amarok/Manual/Various/"
+"TroubleshootingAndCommonProblems#Duplicate_Tracks'>„Amarok“ rokasgrāmatu</"
+"a>, lai uzzinātu vairāk par dublētiem celiņiem."
 
 #: core-impl/collections/db/sql/SqlScanResultProcessor.cpp:88
 #, kde-format
@@ -4760,7 +4760,7 @@ msgstr "Inicializācija ir izdevusies."
 #, kde-format
 msgctxt "%1: iPod collection name"
 msgid "iTunes database successfully written to %1"
-msgstr "„%1“ ir sekmīgi ierakstīta „iTunes“ datubāze"
+msgstr "„iTunes“ datubāze ir sekmīgi ierakstīta kolekcijā „%1“"
 
 #: core-impl/collections/ipodcollection/IpodCollection.cpp:716
 #, kde-format
@@ -4802,7 +4802,7 @@ msgstr "Nezināms izpildītājs"
 #: EngineController.cpp:1220
 #, kde-format
 msgid "Unknown track"
-msgstr "Nezināma dziesma"
+msgstr "Nezināms celiņš"
 
 #: core-impl/collections/ipodcollection/IpodPlaylistProvider.cpp:313
 #, kde-format
@@ -4875,7 +4875,7 @@ msgstr[2] "%2 %1 celiņu jau tur bija."
 #, kde-format
 msgctxt "%1 is collection pretty name, e.g. My Little iPod"
 msgid "Transferred Tracks to %1"
-msgstr "Pārvietoja celiņus uz %1"
+msgstr "Celiņi pārsūtīti uz „%1“"
 
 #: core-impl/collections/ipodcollection/jobs/IpodCopyTracksJob.cpp:377
 #, kde-format
@@ -4910,8 +4910,7 @@ msgstr[2] ""
 msgctxt "Example of %1 would be: 20.0 MiB"
 msgid "<i>Amarok reserves %1 on iPod for iTunes database writing.</i><br>"
 msgstr ""
-"<i>„Amarok“ rezervē %1 uz „iPod“ priekš „iTunes“ datubāzes rakstīšanas.</"
-"i><br>"
+"<i>„Amarok“ „iPod“ ierīcē rezervē %1 „iTunes“ datubāzes rakstīšanai.</i><br>"
 
 #: core-impl/collections/ipodcollection/jobs/IpodCopyTracksJob.cpp:401
 #, kde-format
@@ -5000,18 +4999,18 @@ msgid ""
 msgstr ""
 "Uz „%1“ tika atrasti rēgceliņi un/vai nereģistrēti celiņi. Varat atrisināt "
 "situāciju, izmantojot <b>%2</b> kolekcijas darbību. Celiņus varat skatīt arī "
-"cilnē „Saglabātie repertuāri“."
+"cilnē „Saglabātie atskaņošanas saraksti“."
 
 #: core-impl/collections/ipodcollection/support/IphoneMountPoint.cpp:56
 #, kde-format
 msgid "Connecting to iPhone, iPad or iPod touch failed."
-msgstr "Neizdevās savienoties ar „iPhone“, „iPad“ vai „iPod“."
+msgstr "Neizdevās savienoties ar „iPhone“, „iPad“ vai „iPod touch“."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, IpodConfiguration)
 #: core-impl/collections/ipodcollection/support/IpodConfiguration.ui:14
 #, kde-format
 msgid "iPod device configuration"
-msgstr "„iPod“ iekārtas konfigurācija"
+msgstr "„iPod“ ierīces konfigurācija"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
 #: core-impl/collections/ipodcollection/support/IpodConfiguration.ui:26
@@ -5064,13 +5063,13 @@ msgstr "Video:"
 #: core-impl/collections/ipodcollection/support/IpodConfiguration.ui:151
 #, kde-format
 msgid "Album artwork:"
-msgstr "Albuma vāciņš:"
+msgstr "Albuma vāks:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, troubleshootingGroupBox)
 #: core-impl/collections/ipodcollection/support/IpodConfiguration.ui:168
 #, kde-format
 msgid "Troubleshooting"
-msgstr "Atkļūdošana"
+msgstr "Problēmu novēršana"
 
 #. i18n: ectx: property (text), widget (QLabel, sysInfoLabel)
 #: core-impl/collections/ipodcollection/support/IpodConfiguration.ui:174
@@ -5215,9 +5214,10 @@ msgid ""
 msgstr ""
 "<b>%1</b><br><br>Augstāk redzamā problēma liedz „Amarok“ izmantot jūsu "
 "„iPod“. Varat mēģināt vēlreiz izveidot kritiskās „iPod“ mapes un datnes "
-"(tajā skaitā „iTunes“ datubāzi), izmantojot pogu <b>%2</b>.<br><br>„iPod“ "
-"inicializēšana<b> iznīcina „iPod“ celiņu un fotoattēlu datubāzi</b>, tomēr "
-"tai nevajadzētu dzēst celiņus. Celiņi kļūs par nereģistrētiem."
+"(tajā skaitā „iTunes“ datubāzi), izmantojot zemāk esošo pogu <b>%2</b>."
+"<br><br>„iPod“ inicializēšana <b>iznīcina „iPod“ celiņu un fotoattēlu "
+"datubāzi</b>, tomēr tai nevajadzētu dzēst celiņus. Celiņi kļūs par "
+"nereģistrētiem."
 
 #: core-impl/collections/ipodcollection/support/IpodDeviceHelper.cpp:434
 #, kde-format
@@ -5229,7 +5229,7 @@ msgstr "Neizdevās ierakstīt sistēmas informāciju: %1"
 #, kde-format
 msgctxt "Do not translate SysInfo"
 msgid "Failed to write SysInfo file due to an unreported error"
-msgstr "Neizdevās ierakstīt sistēmas informācijas datni neziņotas kļūdas dēļ."
+msgstr "Neizdevās ierakstīt sistēmas informācijas datni neziņotas kļūdas dēļ"
 
 #: core-impl/collections/ipodcollection/support/IpodDeviceHelper.cpp:461
 #, kde-format
@@ -5290,7 +5290,7 @@ msgid "Track not deleted:"
 msgid_plural "Tracks not deleted:"
 msgstr[0] "Celiņš nav izdzēsts:"
 msgstr[1] "Celiņi nav izdzēsti:"
-msgstr[2] "Celiņu nav izdzēsts:"
+msgstr[2] "Celiņi nav izdzēsti:"
 
 #: core-impl/collections/mediadevicecollection/handler/MediaDeviceHandler.cpp:572
 #, kde-format
@@ -5298,12 +5298,12 @@ msgid "Deleting Track Failed"
 msgid_plural "Deleting Tracks Failed"
 msgstr[0] "Neizdevās izdzēst celiņu"
 msgstr[1] "Neizdevās izdzēst celiņus"
-msgstr[2] "Neizdevās izdzēst celiņu"
+msgstr[2] "Neizdevās izdzēst celiņus"
 
 #: core-impl/collections/mediadevicecollection/handler/MediaDeviceHandler.cpp:576
 #, kde-format
 msgid "%1 tracks are already being deleted from the device."
-msgstr "%1 celiņi jau tiek dzēsts no ierīces."
+msgstr "%1 celiņi jau tiek dzēsti no ierīces."
 
 #: core-impl/collections/mediadevicecollection/handler/MediaDeviceHandler.cpp:590
 #, kde-format
@@ -5311,7 +5311,7 @@ msgid "Removing Track from Device"
 msgid_plural "Removing Tracks from Device"
 msgstr[0] "Dzēš celiņu no ierīces"
 msgstr[1] "Dzēš celiņus no ierīces"
-msgstr[2] "Dzēš celiņu no ierīces"
+msgstr[2] "Dzēš celiņus no ierīces"
 
 #: core-impl/collections/mediadevicecollection/MediaDeviceCollection.cpp:239
 #, kde-format
@@ -5321,7 +5321,7 @@ msgstr "&Atvienot ierīci"
 #: core-impl/collections/mediadevicecollection/playlist/MediaDeviceUserPlaylistProvider.h:41
 #, kde-format
 msgid "Media Device playlists"
-msgstr "Multivides ierīces repertuāri"
+msgstr "Multivides ierīces atskaņošanas saraksti"
 
 #: core-impl/collections/mediadevicecollection/podcast/MediaDevicePodcastProvider.cpp:75
 #: core-impl/collections/umscollection/podcasts/UmsPodcastProvider.cpp:168
@@ -5367,7 +5367,7 @@ msgstr "Neizdevās izdzēst"
 #: core-impl/collections/mtpcollection/handler/MtpHandler.cpp:877
 #, kde-format
 msgid "Could not save playlist."
-msgstr "Neizdevās saglabāt repertuāru."
+msgstr "Neizdevās saglabāt atskaņošanas sarakstu."
 
 #: core-impl/collections/playdarcollection/PlaydarCollection.cpp:123
 #, kde-format
@@ -5433,8 +5433,8 @@ msgid_plural ""
 "Do you really want to move these %1 tracks? They will be renamed and the "
 "originals deleted."
 msgstr[0] ""
-"Vai tiešām vēlaties pārvietot %1 celiņu? Tie tiks pārdēvēti, bet oriģināli "
-"tiks izdzēsti."
+"Vai tiešām vēlaties pārvietot šo %1 celiņu? Tas tiks pārdēvēts, bet "
+"oriģināls tiks izdzēsts."
 msgstr[1] ""
 "Vai tiešām vēlaties pārvietot šos %1 celiņus? Tie tiks pārdēvēti, bet "
 "oriģināli tiks izdzēsti."
@@ -5446,7 +5446,7 @@ msgstr[2] ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Move Files"
-msgstr "Pārvieto datnes"
+msgstr "Pārvietot datnes"
 
 #: core-impl/collections/support/CollectionLocationDelegateImpl.cpp:67
 #, kde-format
@@ -5476,7 +5476,7 @@ msgstr[2] ""
 #: core-impl/collections/support/CollectionLocationDelegateImpl.cpp:80
 #, kde-format
 msgid "Unable to remove tracks"
-msgstr "Neizdevās izņemt celiņus"
+msgstr "Neizdevās noņemt celiņus"
 
 #: core-impl/collections/support/CollectionLocationDelegateImpl.cpp:88
 #, kde-format
@@ -5562,15 +5562,15 @@ msgstr "Pārvieto uz atkritni: %1"
 #: core-impl/collections/umscollection/podcasts/UmsPodcastProvider.cpp:195
 #, kde-format
 msgid "&Delete Episode"
-msgstr "&Dzēst sēriju"
+msgstr "&Dzēst epizodi"
 
 #: core-impl/collections/umscollection/podcasts/UmsPodcastProvider.cpp:261
 #, kde-format
 msgid "Are you sure you want to delete this episode?"
 msgid_plural "Are you sure you want to delete these %1 episodes?"
-msgstr[0] "Vai tiešām vēlaties dzēst šo %1 sēriju?"
-msgstr[1] "Vai tiešām vēlaties dzēst šīs %1 sērijas?"
-msgstr[2] "Vai tiešām vēlaties dzēst šīs %1 sērijas?"
+msgstr[0] "Vai tiešām vēlaties dzēst šo %1 epizodi?"
+msgstr[1] "Vai tiešām vēlaties dzēst šīs %1 epizodes?"
+msgstr[2] "Vai tiešām vēlaties dzēst šīs %1 epizodes?"
 
 #: core-impl/collections/umscollection/podcasts/UmsPodcastProvider.cpp:279
 #, kde-format
@@ -5581,7 +5581,7 @@ msgstr "Jā, dzēst no %1."
 #: services/gpodder/GpodderProvider.cpp:350
 #, kde-format
 msgid "&Delete Channel and Episodes"
-msgstr "&Dzēst kanālu un sērijas"
+msgstr "&Dzēst kanālu un epizodes"
 
 #: core-impl/collections/umscollection/UmsCollection.cpp:250
 #, kde-format
@@ -5683,7 +5683,7 @@ msgstr "Nezināma"
 #, kde-format
 msgctxt "Reason why a track is not playable"
 msgid "Underlying playlist is empty"
-msgstr "Pamatā esošais repertuārs ir tukšs"
+msgstr "Pamatā esošais atskaņošanas saraksts ir tukšs"
 
 #: core-impl/meta/proxy/MetaProxy.cpp:157
 #, kde-format
@@ -5709,33 +5709,33 @@ msgstr "URL nenorāda uz lokālu datni"
 #: core-impl/playlists/types/file/PlaylistFileLoaderJob.cpp:62
 #, kde-format
 msgid "Could not create a temporary file to download playlist."
-msgstr "Neizdevās izveidot pagaidu datni repertuāra lejupielādei."
+msgstr "Neizdevās izveidot pagaidu datni atskaņošanas saraksta lejupielādei."
 
 #: core-impl/playlists/types/file/PlaylistFileLoaderJob.cpp:70
 #, kde-format
 msgid "Downloading remote playlist"
-msgstr "Lejupielādē attālu repertuāru"
+msgstr "Lejupielādē attālu atskaņošanas sarakstu"
 
 #: core-impl/playlists/types/file/PlaylistFileLoaderJob.cpp:96
 #, kde-format
 msgctxt "%1 is file path"
 msgid "Cannot read playlist from %1"
-msgstr "Neizdevās nolasīt repertuāru no %1"
+msgstr "Neizdevās nolasīt atskaņošanas sarakstu no %1"
 
 #: core-impl/playlists/types/file/PlaylistFileSupport.cpp:122
 #, kde-format
 msgid "The used file extension is not valid for playlists."
-msgstr "Lietotais datnes paplašinājums repertuāriem nav derīgs."
+msgstr "Lietotais datnes paplašinājums atskaņošanas sarakstiem nav derīgs."
 
 #: core-impl/playlists/types/file/PlaylistFileSupport.cpp:123
 #, kde-format
 msgid "Unknown playlist format"
-msgstr "Nezināms repertuāra formāts"
+msgstr "Nezināms atskaņošanas saraksta formāts"
 
 #: core-impl/playlists/types/file/PlaylistFileSupport.cpp:148
 #, kde-format
 msgid "Playlist_%1"
-msgstr "Repertuārs_%1"
+msgstr "Atskaņošanas_saraksts_%1"
 
 #: core-impl/podcasts/sql/PodcastFilenameLayoutConfigDialog.cpp:34
 #, kde-format
@@ -5753,7 +5753,7 @@ msgstr "Raidierakstu datnes nosaukuma izkārtojuma konfigurācija"
 #: core-impl/podcasts/sql/PodcastFilenameLayoutConfigWidget.ui:48
 #, kde-format
 msgid "Specified by podcast channel"
-msgstr "Norāda raidierakstes kanāls"
+msgstr "Norāda raidieraksta kanāls"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_filenameLayoutCustom)
 #: core-impl/podcasts/sql/PodcastFilenameLayoutConfigWidget.ui:67
@@ -5798,7 +5798,8 @@ msgstr "Saglabāšanas vieta:"
 #, kde-format
 msgid "When checked, Amarok will automatically scan the podcast for updates"
 msgstr ""
-"Ja ieslēgts, „Amarok“ regulāri pārbaudīs vai nav jaunu raidierakstsu epizožu"
+"Ja ieslēgts, „Amarok“ automātiski pārbaudīs, vai nav jaunu raidieraksta "
+"epizožu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_autoFetchCheck)
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:105
@@ -5818,13 +5819,13 @@ msgstr "Multivides lejupielāde"
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:124
 #, kde-format
 msgid "Download media as soon as it becomes available"
-msgstr "Lejupielādē multividi, tiklīdz tā ir pieejama."
+msgstr "Lejupielādēt multividi, tiklīdz tā ir pieejama"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_downloadRadio)
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:127
 #, kde-format
 msgid "Download when a&vailable"
-msgstr "Ielādēt, &kad pieejams"
+msgstr "Lejupielādēt, &kad pieejams"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, m_streamRadio)
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, m_streamRadio)
@@ -5835,8 +5836,8 @@ msgid ""
 "Media must be explicitly downloaded, otherwise the podcast will be played "
 "from the remote server."
 msgstr ""
-"Datnes ir speciāli jālejupielādē, jo pretējā gadījumā raidierakstu programma "
-"atskaņos straumēšanas režīmā."
+"Multivide ir tieši jālejupielādē, pretējā gadījumā raidieraksts tiks "
+"atskaņots no attālā servera."
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_streamRadio)
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:140
@@ -5856,13 +5857,13 @@ msgstr "Ja atzīmēts, „Amarok“ izdzēsīs vecās epizodes"
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:158
 #, kde-format
 msgid "Limit &number of episodes"
-msgstr "Ie&robežot sēriju skaitu"
+msgstr "Ie&robežot epizožu skaitu"
 
 #. i18n: ectx: property (text), widget (QLabel, m_purgeCountLabel)
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:181
 #, kde-format
 msgid "Keep maximum of:"
-msgstr "Paturēt maksimums:"
+msgstr "Paturēt ne vairāk kā:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, m_purgeCountSpinBox)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, m_purgeCountSpinBox)
@@ -5870,7 +5871,7 @@ msgstr "Paturēt maksimums:"
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:194
 #, kde-format
 msgid "The maximum number of podcast items to store"
-msgstr "Maksimālais glabājamo sēriju skaits"
+msgstr "Maksimālais glabājamo epizožu skaits"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_writeTagsCheck)
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:208
@@ -5881,8 +5882,8 @@ msgid ""
 "playlist and on media devices will be the same as in the feed."
 msgstr ""
 "RSS barotnes un lejupielādētās datnes birkas ne vienmēr satur vienādu "
-"informāciju. Birku rakstīšana nodrošina, ka informācija repertuārā un uz "
-"datu nesēja ierīces ir tāda pati, kā barotnē."
+"informāciju. Birku rakstīšana nodrošina, ka informācija atskaņošanas "
+"sarakstā un uz datu nesēja ierīces ir tāda pati, kā barotnē."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_writeTagsCheck)
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:211
@@ -5894,7 +5895,7 @@ msgstr "Pēc lejupielādēšanas barotnes informāciju ierakstīt birkās."
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:251
 #, kde-format
 msgid "Episode Filename Configuration"
-msgstr "Sērijas datnes nosaukuma konfigurācija"
+msgstr "Epizodes datnes nosaukuma konfigurācija"
 
 #: core-impl/podcasts/sql/PodcastSettingsDialog.cpp:41
 #, kde-format
@@ -5907,9 +5908,9 @@ msgstr "Konfigurēt %1"
 msgctxt "Spinbox label"
 msgid "%v item"
 msgid_plural "%v items"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%v vienums"
+msgstr[1] "%v vienumi"
+msgstr[2] "%v vienumu"
 
 #: core-impl/podcasts/sql/SqlPodcastMeta.cpp:429
 #: core/podcasts/PodcastMeta.h:385
@@ -5950,12 +5951,12 @@ msgstr "&Atjaunināt kanālu"
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:388
 #, kde-format
 msgid "&Download Episode"
-msgstr "&Lejupielādēt sēriju"
+msgstr "&Lejupielādēt epizodi"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:396
 #, kde-format
 msgid "&Delete Downloaded Episode"
-msgstr "&Dzēst lejupielādēto sēriju"
+msgstr "&Dzēst lejupielādēto epizodi"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:405
 #, kde-format
@@ -5975,7 +5976,7 @@ msgid ""
 "purge."
 msgstr ""
 "Pārslēgt „paturēt“ statusu lejupielādētajai šī raidieraksta datnei. "
-"Lejupielādētās datnes ar šo statusu netiks dzēsti pat tīrīšanas gadījumā."
+"Lejupielādētās datnes ar šo statusu netiks dzēstas pat tīrīšanas gadījumā."
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:480
 #, kde-format
@@ -5983,16 +5984,13 @@ msgid "Already subscribed to %1."
 msgstr "„%1“ jau tiek abonēts."
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:604
-#, fuzzy, kde-format
-#| msgctxt "number of minutes for the pretty time"
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgctxt "Spinbox label"
 msgid "every %v minute"
 msgid_plural "every %v minutes"
-msgstr[0] "%1 minūte"
-msgstr[1] "%1 minūtes"
-msgstr[2] "%1 minūšu"
+msgstr[0] "ik pēc %v minūtes"
+msgstr[1] "ik pēc %v minūtēm"
+msgstr[2] "ik pēc %v minūtēm"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:619
 #, kde-format
@@ -6007,7 +6005,7 @@ msgstr "Pārvietot raidierakstus"
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:641
 #, kde-format
 msgid "Do you want to move all downloaded episodes to the new location?"
-msgstr "Vai vēlaties pārvietot visas lejupielādētās sērijas uz jaunu vietu?"
+msgstr "Vai vēlaties pārvietot visas lejupielādētās epizodes uz jaunu vietu?"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:708
 #, kde-format
@@ -6022,7 +6020,7 @@ msgstr "Vai tiešām vēlaties beigt „%1“ abonēšanu?"
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:858
 #, kde-format
 msgid "Delete downloaded episodes"
-msgstr "Dzēst lejupielādētās sērijas"
+msgstr "Dzēst lejupielādētās epizodes"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:981
 #, kde-format
@@ -6041,28 +6039,28 @@ msgstr "Atcelt lejupielādi un iziet."
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:1408
 #, kde-format
 msgid "Unable to save podcast episode file to %1"
-msgstr "Neizdevās saglabāt raidierakstes sēriju datnē „%1“"
+msgstr "Neizdevās saglabāt raidieraksta epizodes datni „%1“"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:1170
 #, kde-format
 msgid "Downloading Podcast Media"
-msgstr "Lejupielādē raidierakstes datni"
+msgstr "Lejupielādē raidieraksta multividi"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.cpp:1171
 #, kde-format
 msgid "Downloading Podcast \"%1\""
-msgstr "Ielādē raidieraksti „%1“"
+msgstr "Lejupielādē raidierakstu „%1“"
 
 #: core-impl/podcasts/sql/SqlPodcastProvider.h:56
 #, kde-format
 msgid "Local Podcasts"
-msgstr "Lokālās raidierakstes"
+msgstr "Lokālie raidieraksti"
 
 #. i18n: ectx: property (text), widget (QLabel, m_intervalLabel)
 #: core-impl/podcasts/sql/SqlPodcastProviderSettingsWidget.ui:32
 #, kde-format
 msgid "Auto-update:"
-msgstr "Automātiska atjaunošana:"
+msgstr "Automātiska atjaunināšana:"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, m_autoUpdateInterval)
 #: core-impl/podcasts/sql/SqlPodcastProviderSettingsWidget.ui:57
@@ -6100,7 +6098,7 @@ msgid ""
 "right:0px; -qt-block-indent:0; text-indent:0px;\">This can be changed for "
 "each channel individually.</p></body></html>"
 msgstr ""
-"\t<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
 "REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
 "\">\n"
@@ -6112,7 +6110,7 @@ msgstr ""
 "jaunajiem raidierakstu kanāliem.</p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Kad pievienojat "
-"raidierakstes kanālu, progamma lejupielādei izmanto: <span style=\" font-"
+"raidieraksta kanālu, lietotne lejupielādei izmanto: <span style=\" font-"
 "style:italic;\">&lt;pamata mape&gt;</span>/<span style=\" font-style:italic;"
 "\">&lt;kanāla nosaukums&gt;</span>.</p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
@@ -6128,15 +6126,15 @@ msgid ""
 "the download directory.\n"
 "This can be changed for each channel individually."
 msgstr ""
-"Pamata mape visiem jaunajiem radierakstu kanāliem.\n"
-"Pievienojot raidieraksta kanālu, programma lejupielādei izmantos mapi "
+"Pamata mape visiem jaunajiem raidierakstu kanāliem.\n"
+"Pievienojot raidieraksta kanālu, lietotne lejupielādei izmantos mapi "
 "„<pamata mape>/<kanāla nosaukums>“.\n"
 "To var izmainīt katram kanālam atsevišķi."
 
 #: core-impl/storage/StorageManager.cpp:163
 #, kde-format
 msgid "The configured database plugin could not be loaded."
-msgstr "Neizdodas ielādēt konfigurēto datubāzes spraudni."
+msgstr "Neizdevās ielādēt konfigurēto datubāzes spraudni."
 
 #: core/collections/CollectionLocation.cpp:381
 #, kde-format
@@ -6206,7 +6204,7 @@ msgid "Copying one track to %2"
 msgid_plural "Copying %1 tracks to %2"
 msgstr[0] "Kopē %1 celiņu uz %2"
 msgstr[1] "Kopē %1 celiņus uz %2"
-msgstr[2] "Kopē %1 celiņus uz %2"
+msgstr[2] "Kopē %1 celiņu uz %2"
 
 #: core/collections/CollectionLocation.cpp:431
 #, kde-format
@@ -6750,7 +6748,7 @@ msgid ""
 "While parsing %1, a feed was expected but an HTML page was received.\n"
 "Did you enter the correct URL?"
 msgstr ""
-"Parsējot „%1“, programma gaidīja barotni, bet saņēma HTML lapu.\n"
+"Parsējot „%1“, lietotne gaidīja barotni, bet saņēma HTML lapu.\n"
 "Vai ievadījāt pareizu URL adresi?"
 
 #: core/podcasts/PodcastReader.cpp:1003
@@ -6766,7 +6764,7 @@ msgstr "„%1“ nav RSS versijas 2.0 barotne."
 #: core/podcasts/PodcastReader.cpp:1042
 #, kde-format
 msgid "%1 is not a valid RSS version 1.0 feed."
-msgstr "„%1“ nav RSS versijas 1.0 barotne."
+msgstr "„%1“ nav derīga RSS versijas 1.0 barotne."
 
 #: core/podcasts/PodcastReader.cpp:1050
 #, kde-format
@@ -6781,7 +6779,7 @@ msgstr "Alternatīvie ietvari:"
 #: core/podcasts/PodcastReader.cpp:1143
 #, kde-format
 msgid "unknown type"
-msgstr "nezināmais tips"
+msgstr "nezināms tips"
 
 #: core/support/Amarok.cpp:46 core/support/Amarok.cpp:89
 #: playlist/PlaylistModel.cpp:498
@@ -6921,7 +6919,7 @@ msgctxt ""
 "A saved playlist with the current time (KLocalizedString::Shortdate) added "
 "between                           the parentheses"
 msgid "Empty Playlist (%1)"
-msgstr "Tukšs repertuārs (%1)"
+msgstr "Tukšs atskaņošanas saraksts (%1)"
 
 #: core/support/Amarok.cpp:196
 #, kde-format
@@ -6968,7 +6966,7 @@ msgstr ""
 "<br>VBR ir eksperimentāls un paredzams, ka sniegs sliktākus rezultātus par "
 "CBR.<br>Līdz ar to bitātrums šajā slīdnī ir diezgan precīza kodētā celiņa "
 "bitātruma aplēse.<br>Kodētājs lielākajā pārbaudīto paraugu daļā ir "
-"caurspīdīgs pie 128 kbps, bet artifakti parādās tikai ekstrēmos gadījumos."
+"caurspīdīgs pie 128 kbps, un artefakti parādās tikai ekstrēmos gadījumos."
 
 #: core/transcoding/formats/TranscodingAacFormat.cpp:48
 #: core/transcoding/formats/TranscodingWmaFormat.cpp:59
@@ -7106,9 +7104,9 @@ msgid ""
 ">Anything below <b>120kb/s</b> might be unsatisfactory for music and "
 "anything above <b>205kb/s</b> is probably overkill."
 msgstr ""
-"Bitātrums parāda datu apjomu vienas audio celiņa sekundes attainošanai."
-"<br><b>MP3</b> kodētājs, ko izmanto „Amarok“, atbalsta <a href=http://"
-"enwikipediaorg/wiki/MP3#VBR> mainīga bitātruma (VBR)</a> iestatījumu. Tas "
+"Bitātrums parāda datu apjomu vienas audio celiņa sekundes atainošanai."
+"<br><b>MP3</b> kodētājs, ko izmanto „Amarok“, atbalsta <a href=http://en."
+"wikipedia.org/wiki/MP3#VBR>mainīga bitātruma (VBR)</a> iestatījumu. Tas "
 "nozīmē, ka bitātrums atskaņošanas laikā mainās atkarībā no audio satura "
 "sarežģītības — sarežģītāki datu intervāli tiek kodēti ar augstāku bitātrumu "
 "nekā vienkāršākie. Šī pieeja nodrošina augstāku kopējo kvalitāti un mazāku "
@@ -7156,18 +7154,17 @@ msgid ""
 "<br/>Anything below <b>100kb/s</b> might be unsatisfactory for music and "
 "anything above <b>256kb/s</b> is probably overkill."
 msgstr ""
-"Bitātrums parāda datu apjomu vienas audio celiņa sekundes attainošanai."
+"Bitātrums parāda datu apjomu vienas audio celiņa sekundes atainošanai."
 "<br><b>„Opus“</b> kodētājs, ko izmanto „Amarok“, atbalsta <a href=http://en."
-"wikipedia.org/wiki/Variable_bitrate> mainīga bitātruma (VBR)</a> "
-"iestatījumu. Tas nozīmē, ka bitātrums atskaņošanas laikā mainās atkarībā no "
-"audio satura sarežģītības — sarežģītāki datu intervāli tiek kodēti ar "
-"augstāku bitātrumu nekā vienkāršākie. Šī pieeja nodrošina augstāku kopējo "
-"kvalitāti un mazāku datnes izmēru nekā konstants bitātrums visa celiņa "
-"garumā.<br>Šī iemesla dēļ bitātruma mērs šajā slīdnī ir tikai vidējā "
-"bitātruma aprēķins kodētajam celiņam.<br><b>128 kb/s</b> ir laba izvēle, "
-"klausoties mūziku pārnēsājamā atskaņotājā.<br/>Jebkas zem <b>100 kb/s</b> "
-"varētu būt nepietiekams mūzikai, savukārt jebkas virs <b>256 kb/s</b>, "
-"visticamāk, ir pārspīlējums."
+"wikipedia.org/wiki/Variable_bitrate>mainīga bitātruma (VBR)</a> iestatījumu. "
+"Tas nozīmē, ka bitātrums atskaņošanas laikā mainās atkarībā no audio satura "
+"sarežģītības — sarežģītāki datu intervāli tiek kodēti ar augstāku bitātrumu "
+"nekā vienkāršākie. Šī pieeja nodrošina augstāku kopējo kvalitāti un mazāku "
+"datnes izmēru nekā konstants bitātrums visa celiņa garumā.<br>Šī iemesla dēļ "
+"bitātruma mērs šajā slīdnī ir tikai vidējā bitātruma aprēķins kodētajam "
+"celiņam.<br><b>128 kb/s</b> ir laba izvēle, klausoties mūziku pārnēsājamā "
+"atskaņotājā.<br/>Jebkas zem <b>100 kb/s</b> varētu būt nepietiekams mūzikai, "
+"savukārt jebkas virs <b>256 kb/s</b>, visticamāk, ir pārspīlējums."
 
 #: core/transcoding/formats/TranscodingOpusFormat.cpp:72
 #, kde-format
@@ -7206,16 +7203,16 @@ msgid ""
 "a portable player.<br/>Anything below <b>-q3</b> might be unsatisfactory for "
 "music and anything above <b>-q8</b> is probably overkill."
 msgstr ""
-"Bitātrums parāda datu apjomu vienas audio celiņa sekundes attainošanai."
+"Bitātrums parāda datu apjomu vienas audio celiņa sekundes atainošanai."
 "<br><b>„Vorbis“</b> kodētājs, ko izmanto „Amarok“, atbalsta <a href=http://"
-"enwikipediaorg/wiki/Vorbis#Technical_details> mainīga bitātruma (VBR)</a> "
+"en.wikipedia.org/wiki/Vorbis#Technical_details>mainīga bitātruma (VBR)</a> "
 "iestatījumu. Tas nozīmē, ka bitātrums atskaņošanas laikā mainās atkarībā no "
 "audio satura sarežģītības — sarežģītāki datu intervāli tiek kodēti ar "
 "augstāku bitātrumu nekā vienkāršākie. Šī pieeja nodrošina augstāku kopējo "
 "kvalitāti un mazāku datnes izmēru nekā konstants bitātrums visa celiņa "
 "garumā.<br>„Vorbis“ kodētājs izmanto kvalitātes novērtējumu „-q parametrs“ "
 "no −1 līdz 10, lai definētu noteiktu sagaidāmo audio kvalitātes līmeni. "
-"Bitātrums šajā slīdnī ir tika rupjš aprēķins (ko nodrošina „Vorbis“) kodētā "
+"Bitātrums šajā slīdnī ir tikai rupjš aprēķins (ko nodrošina „Vorbis“) kodētā "
 "celiņa vidējam bitātrumam pie dotās q vērtības. Jaunākām un efektīvākām "
 "„Vorbis“ versijām patiesais bitātrums ir vēl zemāks. <br><b>-q5</b> ir laba "
 "izvēle, klausoties mūziku pārnēsājamā atskaņotājā. <br/>Jebkas zem <b>-q3</"
@@ -7257,14 +7254,14 @@ msgid ""
 "s</b> might be unsatisfactory for music and anything above <b>182kb/s</b> is "
 "probably overkill."
 msgstr ""
-"Bitātrums parāda datu apjomu vienas audio celiņa sekundes attainošanai."
-"<br><b>WMA</b>formāta ierobežojumu un grūtās nebrīvā kodeka reversās "
+"Bitātrums parāda datu apjomu vienas audio celiņa sekundes atainošanai."
+"<br><b>WMA</b> formāta ierobežojumu un grūtās īpašnieka kodeka reversās "
 "inženierijas dēļ WMA kodētājs, ko izmanto „Amarok“, iestata <a href=http://"
 "en.wikipedia.org/wiki/Windows_Media_Audio#Windows_Media_Audio>konstantu "
 "bitātrumu (CBR)</a>.<br>Šī iemesla dēļ bitātruma mērs šajā slīdnī ir samērā "
 "precīza aplēse kodētā celiņa kopējam bitātrumam.<br><b>136 kb/s</b> ir laba "
 "izvēle, lai klausītos mūziku uz pārnēsājamā atskaņotāja.<br/>Jebkas zem "
-"<b>112 kb/s</b> varētu būt nepietiekami mūzikai, savukārt jebkas virs<b>182 "
+"<b>112 kb/s</b> varētu būt nepietiekami mūzikai, savukārt jebkas virs <b>182 "
 "kb/s</b>, visticamāk, ir pārspīlējums."
 
 #: core/transcoding/formats/TranscodingWmaFormat.cpp:67
@@ -7284,7 +7281,7 @@ msgid ""
 "not support Ogg Vorbis."
 msgstr ""
 "<a href=http://en.wikipedia.org/wiki/Windows_Media_Audio>„Windows Media "
-"Audio“</a> (WMA) ir nebrīvs kodeks, ko izstrādājis uzņēmums „Microsoft“ "
+"Audio“</a> (WMA) ir īpašnieka kodeks, ko izstrādājis uzņēmums „Microsoft“ "
 "zudumradošai audio saspiešanai.<br>Ieteicams tikai pārnēsājamiem mūzikas "
 "atskaņotājiem, kas neatbalsta „Ogg Vorbis“."
 
@@ -7333,67 +7330,67 @@ msgstr "Kad vajadzīgs, uz %1"
 #: covermanager/CoverFetcher.cpp:178 covermanager/CoverFetcher.cpp:341
 #, kde-format
 msgid "Fetching Cover"
-msgstr "Ielādē vāciņu"
+msgstr "Ielādē vāku"
 
 #: covermanager/CoverFetcher.cpp:202
 #, kde-format
 msgid "There was an error communicating with cover provider: %1"
-msgstr "Gadījās kļūda, sazinoties ar vāciņu piegādātāju: %1"
+msgstr "Gadījās kļūda, sazinoties ar vāku piegādātāju: %1"
 
 #: covermanager/CoverFetcher.cpp:412
 #, kde-format
 msgid "Retrieved cover successfully for '%1'."
-msgstr "„%1“ vāciņš ir saņemts"
+msgstr "„%1“ vāks ir veiksmīgi saņemts."
 
 #: covermanager/CoverFetcher.cpp:425
 #, kde-format
 msgid "Fetching cover for '%1' failed."
-msgstr "„%1“ vāciņa saņemšana neizdevās."
+msgstr "„%1“ vāka saņemšana neizdevās."
 
 #: covermanager/CoverFetcher.cpp:438
 #, kde-format
 msgid "Canceled fetching cover for '%1'."
-msgstr "„%1“ vāciņa saņemšana ir atcelta."
+msgstr "„%1“ vāka saņemšana ir atcelta."
 
 #: covermanager/CoverFetcher.cpp:447
 #, kde-format
 msgid "Unable to find a cover for '%1'."
-msgstr "Neizdevās atrast „%1“ vāciņu."
+msgstr "Neizdevās atrast „%1“ vāku."
 
 #: covermanager/CoverFetchingActions.cpp:44
 #, kde-format
 msgid "Fetch Cover"
 msgid_plural "Fetch Covers"
-msgstr[0] "Iegūt vāciņu"
-msgstr[1] "Iegūt vāciņus"
-msgstr[2] "Iegūt vāciņus"
+msgstr[0] "Iegūt vāku"
+msgstr[1] "Iegūt vākus"
+msgstr[2] "Iegūt vākus"
 
 #: covermanager/CoverFetchingActions.cpp:46
 #, kde-format
 msgid "Fetch the artwork for this album"
 msgid_plural "Fetch artwork for %1 albums"
-msgstr[0] "Iegūt vāciņa attēlu šim %1 albumam"
-msgstr[1] "Iegūt vāciņa attēlus šiem %1 albumiem"
-msgstr[2] "Iegūt vāciņa attēlus šiem %1 albumu"
+msgstr[0] "Iegūt vāka attēlu šim %1 albumam"
+msgstr[1] "Iegūt vāka attēlus šiem %1 albumiem"
+msgstr[2] "Iegūt vāka attēlus šiem %1 albumiem"
 
 #: covermanager/CoverFetchingActions.cpp:73
 #: covermanager/CoverFoundDialog.cpp:380
 #, kde-format
 msgid "Display Cover"
-msgstr "Rādīt vāciņu"
+msgstr "Rādīt vāku"
 
 #: covermanager/CoverFetchingActions.cpp:75
 #, kde-format
 msgid "Display artwork for this album"
-msgstr "Rādīt šī albuma vāciņu"
+msgstr "Rādīt šī albuma vāku"
 
 #: covermanager/CoverFetchingActions.cpp:93
 #, kde-format
 msgid "Unset Cover"
 msgid_plural "Unset Covers"
-msgstr[0] "Noņemt vāciņu"
-msgstr[1] "Noņemt vāciņus"
-msgstr[2] "Noņemt vāciņus"
+msgstr[0] "Noņemt vāku"
+msgstr[1] "Noņemt vākus"
+msgstr[2] "Noņemt vākus"
 
 #: covermanager/CoverFetchingActions.cpp:95
 #, kde-format
@@ -7401,34 +7398,34 @@ msgid "Remove artwork for this album"
 msgid_plural "Remove artwork for %1 albums"
 msgstr[0] "Noņemt attēlu šim %1 albumam"
 msgstr[1] "Noņemt attēlu šiem %1 albumiem"
-msgstr[2] "Noņemt attēlu šiem %1 albumu"
+msgstr[2] "Noņemt attēlu šiem %1 albumiem"
 
 #: covermanager/CoverFetchingActions.cpp:108
 #, kde-format
 msgid "Are you sure you want to remove this cover from the Collection?"
 msgid_plural ""
 "Are you sure you want to delete these %1 covers from the Collection?"
-msgstr[0] "Vai tiešām vēlaties no kolekcijas dzēst šo %1 vāciņu?"
-msgstr[1] "Vai tiešām vēlaties no kolekcijas dzēst šos %1 vāciņus?"
-msgstr[2] "Vai tiešām vēlaties no kolekcijas dzēst šos %1 vāciņus?"
+msgstr[0] "Vai tiešām vēlaties no kolekcijas dzēst šo %1 vāku?"
+msgstr[1] "Vai tiešām vēlaties no kolekcijas dzēst šos %1 vākus?"
+msgstr[2] "Vai tiešām vēlaties no kolekcijas dzēst šos %1 vākus?"
 
 #: covermanager/CoverFetchingActions.cpp:131
 #, kde-format
 msgid "Set Custom Cover"
-msgstr "Uzlikt pielāgotu vāciņu"
+msgstr "Uzlikt pielāgotu vāku"
 
 #: covermanager/CoverFetchingActions.cpp:133
 #, kde-format
 msgid "Set custom artwork for this album"
 msgid_plural "Set custom artwork for these %1 albums"
-msgstr[0] "Uzlikt pielāgotu vāciņa attēlu šim %1 albumam"
-msgstr[1] "Uzlikt pielāgotu vāciņa attēlu šiem %1 albumiem"
-msgstr[2] "Uzlikt pielāgotu vāciņa attēlu šiem %1 albumiem"
+msgstr[0] "Uzlikt pielāgotu vāka attēlu šim %1 albumam"
+msgstr[1] "Uzlikt pielāgotu vāka attēlu šiem %1 albumiem"
+msgstr[2] "Uzlikt pielāgotu vāka attēlu šiem %1 albumiem"
 
 #: covermanager/CoverFetchingActions.cpp:164
 #, kde-format
 msgid "Select Cover Image File"
-msgstr "Izvēlieties vāciņa attēla datni"
+msgstr "Izvēlieties vāka attēla datni"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearButton)
 #: covermanager/CoverFoundDialog.cpp:75 network/NetworkRequests.ui:27
@@ -7439,7 +7436,7 @@ msgstr "&Notīrīt"
 #: covermanager/CoverFoundDialog.cpp:88
 #, kde-format
 msgid "Finding cover for"
-msgstr "Atrod vāciņu albumam"
+msgstr "Atrod vāku albumam"
 
 #: covermanager/CoverFoundDialog.cpp:119
 #, kde-format
@@ -7467,27 +7464,27 @@ msgstr "Discogs"
 #: covermanager/CoverFoundDialog.cpp:151
 #, kde-format
 msgid "Sort by size"
-msgstr "Meklēt pēc izmēra"
+msgstr "Kārtot pēc izmēra"
 
 #: covermanager/CoverFoundDialog.cpp:405
 #, kde-format
 msgid "Cover Image Save Location"
-msgstr "Vāciņa attēla saglabāšanas vieta:"
+msgstr "Vāka attēla saglabāšanas vieta"
 
 #: covermanager/CoverFoundDialog.cpp:434 covermanager/CoverFoundDialog.cpp:453
 #, kde-format
 msgid "Sorry, the cover could not be saved."
-msgstr "Diemžēl saglabāt vāciņu neizdevās."
+msgstr "Diemžēl saglabāt vāku neizdevās."
 
 #: covermanager/CoverFoundDialog.cpp:518
 #, kde-format
 msgid "Sorry, the cover image could not be retrieved."
-msgstr "Diemžēl neizdevās saņemt vāciņa bildi."
+msgstr "Diemžēl neizdevās saņemt vāka attēlu."
 
 #: covermanager/CoverFoundDialog.cpp:538
 #, kde-format
 msgid "Fetching Large Cover"
-msgstr "Saņem lielu vāciņu"
+msgstr "Saņem lielu vāku"
 
 #: covermanager/CoverFoundDialog.cpp:539
 #, kde-format
@@ -7608,12 +7605,12 @@ msgstr "URL"
 #: covermanager/CoverManager.cpp:111 MainWindow.cpp:806
 #, kde-format
 msgid "Cover Manager"
-msgstr "Vāciņu pārvaldnieks"
+msgstr "Vāku pārvaldnieks"
 
 #: covermanager/CoverManager.cpp:122
 #, kde-format
 msgid "Albums By"
-msgstr "Albumi pēc"
+msgstr "Izpildītāju albumi"
 
 #: covermanager/CoverManager.cpp:132
 #, kde-format
@@ -7633,17 +7630,17 @@ msgstr "Visi albumi"
 #: covermanager/CoverManager.cpp:192
 #, kde-format
 msgid "Albums With Cover"
-msgstr "Albumi ar vāciņa attēlu"
+msgstr "Albumi ar vāka attēlu"
 
 #: covermanager/CoverManager.cpp:193
 #, kde-format
 msgid "Albums Without Cover"
-msgstr "Albumi bez vāciņa attēla"
+msgstr "Albumi bez vāka attēla"
 
 #: covermanager/CoverManager.cpp:206
 #, kde-format
 msgid "Fetch Missing Covers"
-msgstr "Ielādēt trūkstošos vāciņus"
+msgstr "Ielādēt trūkstošos vākus"
 
 #: covermanager/CoverManager.cpp:312
 #, kde-format
@@ -7665,27 +7662,27 @@ msgstr "Pabeigts."
 #, kde-format
 msgid " Cover not found"
 msgid_plural " <b>%1</b> covers not found"
-msgstr[0] " <b>%1</b> vāciņš nav atrasts"
-msgstr[1] " <b>%1</b> vāciņi nav atrasti"
-msgstr[2] " <b>%1</b> vāciņu nav atrasts"
+msgstr[0] " <b>%1</b> vāks nav atrasts"
+msgstr[1] " <b>%1</b> vāki nav atrasti"
+msgstr[2] " <b>%1</b> vāku nav atrasts"
 
 #: covermanager/CoverManager.cpp:638
 #, kde-format
 msgid "Fetching cover for %1 - %2..."
-msgstr "Saņem vāciņu albumam %1 — %2..."
+msgstr "Saņem vāku albumam %1 — %2…"
 
 #: covermanager/CoverManager.cpp:644
 #, kde-format
 msgid "Fetching cover for %1..."
-msgstr "Saņem vāciņu albumam %1..."
+msgstr "Saņem vāku albumam %1…"
 
 #: covermanager/CoverManager.cpp:650
 #, kde-format
 msgid "Fetching 1 cover: "
 msgid_plural "Fetching <b>%1</b> covers... : "
-msgstr[0] "Saņem %1 vāciņa attēlu: "
-msgstr[1] "Saņem %1 vāciņu attēlus: "
-msgstr[2] "Saņem %1 vāciņu attēlus: "
+msgstr[0] "Saņem %1 vāka attēlu: "
+msgstr[1] "Saņem %1 vāku attēlus: "
+msgstr[2] "Saņem %1 vāku attēlus: "
 
 #: covermanager/CoverManager.cpp:652
 #, kde-format
@@ -7712,7 +7709,7 @@ msgstr[2] "%1 nav atrasts"
 #: services/lastfm/LastFmServiceSettings.cpp:107
 #, kde-format
 msgid "Connecting..."
-msgstr "Savienojas..."
+msgstr "Savienojas…"
 
 #: covermanager/CoverManager.cpp:683
 #, kde-format
@@ -7745,14 +7742,14 @@ msgstr "%1, izpilda %2"
 #, kde-format
 msgid "%2 - ( <b>1</b> without cover )"
 msgid_plural "%2 - ( <b>%1</b> without cover )"
-msgstr[0] "%2 — ( <b>%1</b> bez vāciņa )"
-msgstr[1] "%2 — ( <b>%1</b> bez vāciņa )"
-msgstr[2] "%2 — ( <b>%1</b> bez vāciņa )"
+msgstr[0] "%2 — ( <b>%1</b> bez vāka )"
+msgstr[1] "%2 — ( <b>%1</b> bez vāka )"
+msgstr[2] "%2 — ( <b>%1</b> bez vāka )"
 
 #: covermanager/CoverManager.cpp:769
 #, kde-format
 msgid "Cover Image"
-msgstr "Vāciņa attēls"
+msgstr "Vāka attēls"
 
 #: covermanager/CoverManager.cpp:844
 #, kde-format
@@ -7767,7 +7764,7 @@ msgstr "Nav izpildītāja"
 #: covermanager/CoverViewDialog.cpp:32 covermanager/CoverViewDialog.cpp:43
 #, kde-format
 msgid "Cover View"
-msgstr "Vāciņa skats"
+msgstr "Vāka skats"
 
 #: databaseimporter/SqlBatchImporter.cpp:83
 #, kde-format
@@ -7781,7 +7778,7 @@ msgid ""
 "community.kde.org/Amarok/Development/BatchMode\">Batch Mode</a>."
 msgstr ""
 "Ievades datni izveidoja „amarokcollectionscanner“.<br>Skatiet <a href="
-"\"http://amarok.kde.org/wiki/Batch_Mode\">Masveida apstrādes režīmu</a>."
+"\"http://community.kde.org/Amarok/Development/BatchMode\">Pakešrežīms</a>."
 
 #: databaseimporter/SqlBatchImporterConfig.cpp:43
 #, kde-format
@@ -7797,18 +7794,17 @@ msgstr "Pilna pārskenēšana"
 #, kde-format
 msgid ""
 "Rescan your entire collection. This will <i>not</i> delete any statistics."
-msgstr "Pārskanēt visu kolekciju. Tas <i>neizdzēsīs</i> nekādu statistiku."
+msgstr "Pārskenēt visu kolekciju. Tas <i>neizdzēsīs</i> nekādu statistiku."
 
 #: dialogs/CollectionSetup.cpp:72
 #, kde-format
 msgid "Import batch file..."
-msgstr "Importēt masveida apstrādes datni..."
+msgstr "Importēt pakešdatni…"
 
 #: dialogs/CollectionSetup.cpp:73
 #, kde-format
 msgid "Import collection from file produced by amarokcollectionscanner."
-msgstr ""
-"Importēt kolekciju no datnes, ko iz izveidojis „amarokcollectionscanner“."
+msgstr "Importēt kolekciju no datnes, ko izveidojis „amarokcollectionscanner“."
 
 #: dialogs/CollectionSetup.cpp:81
 #, kde-format
@@ -7946,8 +7942,8 @@ msgid ""
 "Multiple ambiguous matches found for <b><font color='red'>%1</font></b>, has "
 "been discarded."
 msgstr ""
-"Celiņam <b><font color='red'>%1</font></b> ir atrastas vairākas divdomīgas "
-"sakritības, kas tika izmestas."
+"Celiņam <b><font color='red'>%1</font></b> ir atrastas vairākas "
+"neviennozīmīgas sakritības, kas tika izmestas."
 
 #: dialogs/DiagnosticDialog.cpp:54
 #, kde-format
@@ -7973,18 +7969,7 @@ msgid "No"
 msgstr "Nē"
 
 #: dialogs/DiagnosticDialog.cpp:114
-#, fuzzy, kde-format
-#| msgid ""
-#| "%1 Diagnostics\n"
-#| "\n"
-#| "General Information:\n"
-#| "   %1 Version: %2\n"
-#| "   KDE Frameworks Version: %3\n"
-#| "   Qt Version: %4\n"
-#| "   Phonon Version: %5\n"
-#| "   Phonon Backend: %6 (%7, %8)\n"
-#| "   PulseAudio: %9\n"
-#| "\n"
+#, kde-format
 msgid ""
 "%1 Diagnostics\n"
 "\n"
@@ -7995,15 +7980,13 @@ msgid ""
 "   GStreamer: %5\n"
 "\n"
 msgstr ""
-"%1 Diagnostika\n"
+"%1 diagnostika\n"
 "\n"
-"Pamata informācija:\n"
-"   „%1“ versija: %2\n"
+"Vispārīga informācija:\n"
+"   %1 versija: %2\n"
 "   „KDE Frameworks“ versija: %3\n"
 "   „Qt“ versija: %4\n"
-"   „Phonon“ versija: %5\n"
-"   „Phonon“ aizmugursistēma: %6 (%7, %8)\n"
-"   „PulseAudio“: %9\n"
+"   „GStreamer“: %5\n"
 "\n"
 
 #: dialogs/DiagnosticDialog.cpp:125
@@ -8098,19 +8081,19 @@ msgstr "Aktīvs"
 #: dialogs/EqualizerDialog.ui:29
 #, kde-format
 msgid "Presets"
-msgstr "Priekšiestatījumi"
+msgstr "Sagataves"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, eqPresets)
 #: dialogs/EqualizerDialog.ui:41
 #, kde-format
 msgid "List of available equalizer presets."
-msgstr "Pieejamo ekvalaizera priekšiestatījumu saraksts."
+msgstr "Pieejamo ekvalaizera sagatavju saraksts."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, eqPresetSaveBtn)
 #: dialogs/EqualizerDialog.ui:57
 #, kde-format
 msgid "Save changes of currently selected preset"
-msgstr "Saglabāt atlasītā priekšiestatījuma izmaiņas."
+msgstr "Saglabāt atlasītās sagataves izmaiņas"
 
 #. i18n: ectx: property (text), widget (QPushButton, eqPresetSaveBtn)
 #: dialogs/EqualizerDialog.ui:60
@@ -8122,17 +8105,15 @@ msgstr "Saglabāt"
 #: dialogs/EqualizerDialog.ui:73
 #, kde-format
 msgid "Delete currently selected preset. Not available for built-in presets."
-msgstr ""
-"Dzēst atlasīto priekšiestatījumu. Nav pieejams iebūvētajiem "
-"priekšiestatījumiem."
+msgstr "Dzēst atlasīto sagatavi. Nav pieejams iebūvētajām sagatavēm."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, eqPresetResetBtn)
 #: dialogs/EqualizerDialog.ui:89
 #, kde-format
 msgid "Reset selected preset setting to default or to the last saved change."
 msgstr ""
-"Atstatīt izvēlēto priekšiestatījumu uz noklusējuma vērtībām vai uz pēdējām "
-"saglabātajām izmaiņām."
+"Atstatīt atlasīto sagatavi uz noklusējuma vērtībām vai pēdējām saglabātajām "
+"izmaiņām."
 
 #. i18n: ectx: property (text), widget (QPushButton, eqPresetResetBtn)
 #: dialogs/EqualizerDialog.ui:92
@@ -8144,7 +8125,7 @@ msgstr "Atstatīt uz noklusējumu"
 #: dialogs/EqualizerDialog.ui:102
 #, kde-format
 msgid "Bands"
-msgstr "Kanāli"
+msgstr "Joslas"
 
 #. i18n: ectx: property (text), widget (QLabel, eqMaxEq)
 #: dialogs/EqualizerDialog.ui:112
@@ -8203,7 +8184,7 @@ msgid ""
 "different album releases together."
 msgstr ""
 "Katram neizlemtajam celiņam lietot labāko rezultātu. Varat arī laba "
-"ieteikuma konteksta izvēlnē noklikšķināt uz<b>Izvēlēties labākās sakritības "
+"ieteikuma konteksta izvēlnē noklikšķināt uz <b>Izvēlēties labākās sakritības "
 "no šī albuma</b>. Tas var dot pat labākus rezultātus, jo tiek novērsta "
 "dažādu albuma relīžu sajaukšana."
 
@@ -8306,8 +8287,8 @@ msgid ""
 "If you surround sections of text that contain a token with curly-braces, "
 "that section will be hidden if the token is empty."
 msgstr ""
-"Ja iekļaujat tekstu, kas satur marķieri firgūriekavās, un marķieris ir "
-"tukšs, šis teksts tiks noslēpts."
+"Ja iekļaujat tekstu, kas satur marķieri figūriekavās, un marķieris ir tukšs, "
+"šis teksts tiks noslēpts."
 
 #: dialogs/OrganizeCollectionDialog.cpp:316
 #, kde-format
@@ -8317,7 +8298,7 @@ msgstr "Oriģināls: %1"
 #: dialogs/OrganizeCollectionDialog.cpp:317
 #, kde-format
 msgid "Preview: %1"
-msgstr "Priekšskatīt: %1"
+msgstr "Priekšskatījums: %1"
 
 #: dialogs/OrganizeCollectionDialog.cpp:383
 #, kde-format
@@ -8353,7 +8334,7 @@ msgstr "K&olekcijas mape:"
 #: dialogs/OrganizeCollectionDialogBase.ui:51
 #, kde-format
 msgid "The collection folder to which the files will be transferred."
-msgstr "Kolekcijas mape, uz kuru pārsūtīt datnes"
+msgstr "Kolekcijas mape, uz kuru tiks pārsūtītas datnes."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, optionsButton)
 #. i18n: ectx: property (whatsThis), widget (QToolButton, optionsButton)
@@ -8425,7 +8406,7 @@ msgstr "Pārrakstīt &galamērķi"
 #: dialogs/OrganizeCollectionOptions.ui:20
 #, kde-format
 msgid "Character Replacement"
-msgstr "Rakstzīmju aizvietošana"
+msgstr "Rakstzīmju aizstāšana"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, spaceCheck)
 #: dialogs/OrganizeCollectionOptions.ui:35
@@ -8440,14 +8421,14 @@ msgid ""
 "If checked all spaces will be replaced with underscores in the file names. "
 "If not, spaces will be left as they are."
 msgstr ""
-"Ja atzīmēts, programma datņu nosaukumos visas atstarpes aizvietos ar "
-"pasvītru. Ja nē — atstarpes saglabāsies neskartas."
+"Ja atzīmēts, lietotne datņu nosaukumos visas atstarpes aizstās ar pasvītrām. "
+"Ja nē — atstarpes saglabāsies neskartas."
 
 #. i18n: ectx: property (text), widget (QCheckBox, spaceCheck)
 #: dialogs/OrganizeCollectionOptions.ui:41
 #, kde-format
 msgid "Replace spaces with &underscores"
-msgstr "Ai&zvietot atstarpes par pasvītrām"
+msgstr "Aizstāt atstarpes ar &pasvītrām"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ignoreTheCheck)
 #: dialogs/OrganizeCollectionOptions.ui:54
@@ -8471,7 +8452,7 @@ msgstr ""
 #: dialogs/OrganizeCollectionOptions.ui:60
 #, kde-format
 msgid "&Append 'The' to artist names"
-msgstr "Pievienot „The“ izpildītāju nosaukumu beigās"
+msgstr "&Pievienot „The“ izpildītāju nosaukumu beigās"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, vfatCheck)
 #: dialogs/OrganizeCollectionOptions.ui:75
@@ -8482,10 +8463,10 @@ msgid ""
 "\n"
 "Most people can leave this option enabled."
 msgstr ""
-"Ja atzīmēts, aizvieto ar MS-DOC/VFAT datņu sistēmām nesavietojamas "
-"rakstzīmes ar pasvītru. \n"
+"Aizstāt ar pasvītrām rakstzīmes, kas nav savietojamas ar MS-DOS/VFAT datņu "
+"sistēmām. \n"
 "\n"
-"Parasti var atstāt ieslēgtu."
+"Parasti šo opciju var atstāt ieslēgtu."
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, vfatCheck)
 #: dialogs/OrganizeCollectionOptions.ui:80
@@ -8498,12 +8479,12 @@ msgid ""
 "Most people can leave this option enabled as it ensures copying to media "
 "devices will function correctly."
 msgstr ""
-"Ja atzīmēts, aizvieto rakstzīmes, kas nav savietojamas ar MS-DOS/VFAT datņu "
-"sistēmu, ar pasvītru. Nesavietojamās rakstzīmes iekļauj |?*<\":>+[] un "
-"unikoda kontroles rakstzīmes.\n"
+"Ja atzīmēts, aizstāt ar pasvītrām rakstzīmes, kas nav savietojamas ar MS-DOS/"
+"VFAT datņu sistēmām. Nesavietojamās rakstzīmes ir |?*<\":>+[] un Unikoda "
+"vadības rakstzīmes. \n"
 "\n"
-"Vairums cilvēku var atstāt šīs opcijas ieslēgtas, jo tas nodrošinās pareizu "
-"datņu kopēšanu uz atskaņošanas ierīcēm."
+"Vairumam lietotāju šo opciju var atstāt ieslēgtu, jo tā nodrošina pareizu "
+"kopēšanu uz multivides ierīcēm."
 
 #. i18n: ectx: property (text), widget (QCheckBox, vfatCheck)
 #: dialogs/OrganizeCollectionOptions.ui:83
@@ -8549,7 +8530,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Ja ieslēgts, visas ne "
-"ASCII rakstzīmes aizvietos ar pasvītrām.<span style=\" font-weight:600;\"> </"
+"ASCII rakstzīmes aizstās ar pasvītrām.<span style=\" font-weight:600;\"> </"
 "span></p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
@@ -8598,7 +8579,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Ja ieslēgts, visas ne "
-"ASCII rakstzīmes aizvietos ar pasvītrām.<span style=\" font-weight:600;\"> "
+"ASCII rakstzīmes aizstās ar pasvītrām.<span style=\" font-weight:600;\"> "
 "Neieslēdziet šo opciju, ja jūsu birkās ir ne angļu rakstzīmes. </span></p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
@@ -8618,7 +8599,7 @@ msgstr "Ierobežot uz &ASCII"
 #: dialogs/OrganizeCollectionOptions.ui:137
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, regexpEdit)
 #: dialogs/OrganizeCollectionOptions.ui:159
@@ -8655,7 +8636,7 @@ msgid "1 Track"
 msgid_plural "Information for %1 Tracks"
 msgstr[0] "Informācija par %1 celiņu"
 msgstr[1] "Informācija par %1 celiņiem"
-msgstr[2] "Informācija par %1 celiņu"
+msgstr[2] "Informācija par %1 celiņiem"
 
 #: dialogs/TagDialog.cpp:754 dialogs/TagDialog.cpp:764
 #, kde-format
@@ -8676,9 +8657,9 @@ msgstr "<b>%1</b> izpilda <b>%2</b> no <b>%3</b>"
 #, kde-format
 msgid "Editing 1 file"
 msgid_plural "Editing %1 files"
-msgstr[0] "Rediģēt %1 datni"
-msgstr[1] "Rediģēt %1 datnes"
-msgstr[2] "Rediģēt %1 datņu"
+msgstr[0] "Rediģē %1 datni"
+msgstr[1] "Rediģē %1 datnes"
+msgstr[2] "Rediģē %1 datņu"
 
 #: dialogs/TagDialog.cpp:810
 #, kde-format
@@ -8783,10 +8764,9 @@ msgstr "Pēdējoreiz atskaņots:"
 
 #. i18n: ectx: property (text), widget (QLabel, addedToCollectionLabel)
 #: dialogs/TagDialogBase.ui:467
-#, fuzzy, kde-format
-#| msgid "added to collection"
+#, kde-format
 msgid "Added to collection:"
-msgstr "pievienots kolekcijai"
+msgstr "Pievienots kolekcijai:"
 
 #. i18n: ectx: property (text), widget (QLabel, noteLabel)
 #: dialogs/TagDialogBase.ui:499
@@ -8960,7 +8940,7 @@ msgid ""
 "%albumartist%</font>, <font color=\"%8\">%comment%</"
 "font>,                           <font color=\"%9\">%genre%</font>, %ignore%."
 msgstr ""
-"Datņu nosaukumu shēmas definīcijā var izmantot šīs iezīmes: "
+"Datņu nosaukumu šablona definīcijā var izmantot šos marķierus:"
 "<br>                           <font color=\"%1\">%track%</font>, <font "
 "color=\"%2\">%title%</font>,                           <font color=\"%3\">"
 "%artist%</font>, <font color=\"%4\">%composer%</"
@@ -9015,13 +8995,13 @@ msgstr "Viss ar &maziem burtiem"
 #: dialogs/TagGuessOptions.ui:70
 #, kde-format
 msgid "Remove trailing &spaces in tags"
-msgstr "Noņemt atstarpi &birku beigās"
+msgstr "Noņemt atstarpes &birku beigās"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbReplaceUnderscores)
 #: dialogs/TagGuessOptions.ui:80
 #, kde-format
 msgid "Replace &underscores with spaces"
-msgstr "Aizvietot &pasvītras ar atstarpēm"
+msgstr "Aizstāt &pasvītras ar atstarpēm"
 
 #. i18n: ectx: property (title), widget (QGroupBox, resultGroupBox)
 #: dialogs/TagGuessOptions.ui:95
@@ -9133,7 +9113,7 @@ msgstr "Nejauši celiņi"
 #, kde-format
 msgctxt "And bias representation"
 msgid "Match all"
-msgstr "Atrast visas atbilstības"
+msgstr "Atbilst visām"
 
 #: dynamic/Bias.cpp:251
 #, kde-format
@@ -9153,7 +9133,7 @@ msgstr "vai"
 #, kde-format
 msgctxt "Or bias representation"
 msgid "Match any"
-msgstr "Atrast jebkādas atbilstības"
+msgstr "Atbilst jebkurai"
 
 #: dynamic/BiasedPlaylist.cpp:46
 #, kde-format
@@ -9166,7 +9146,7 @@ msgstr "Nejauši"
 #: dynamic/BiasedPlaylist.cpp:124
 #, kde-format
 msgid "Generating playlist..."
-msgstr "Izveido repertuāru..."
+msgstr "Veido atskaņošanas sarakstu…"
 
 #: dynamic/biases/AlbumPlayBias.cpp:35
 #, kde-format
@@ -9191,7 +9171,7 @@ msgstr "Nākamais celiņš no albuma"
 #, kde-format
 msgctxt "AlbumPlay bias representation"
 msgid "Any later track from the album"
-msgstr "Jebkurš nākamais celiņš no albuma"
+msgstr "Jebkurš vēlāks celiņš no albuma"
 
 #: dynamic/biases/AlbumPlayBias.cpp:112
 #, kde-format
@@ -9227,7 +9207,7 @@ msgid ""
 "The \"EchoNest\" bias looks up tracks on echo nest and only adds similar "
 "tracks."
 msgstr ""
-"„EchoNest“ nosliece sameklē celiņus iekš „echo nest“ un pievieno tikai "
+"Nosliece „EchoNest“ meklē celiņus „EchoNest“ datubāzē un pievieno tikai "
 "līdzīgos celiņus."
 
 #: dynamic/biases/EchoNestBias.cpp:126
@@ -9241,7 +9221,8 @@ msgstr "Līdzīgs iepriekšējam izpildītājam (kā to ziņo „EchoNest“)"
 msgctxt "EchoNest bias representation"
 msgid "Similar to any artist in the current playlist (as reported by EchoNest)"
 msgstr ""
-"Līdzīgs jebkuram izpildītājam pašreizējā repertuārā (kā to ziņo „EchoNest“)"
+"Līdzīgs jebkuram izpildītājam pašreizējā atskaņošanas sarakstā (kā to ziņo "
+"„EchoNest“)"
 
 #: dynamic/biases/EchoNestBias.cpp:142
 #, kde-format
@@ -9261,7 +9242,7 @@ msgstr "iepriekšējā celiņa izpildītājam"
 #: dynamic/biases/EchoNestBias.cpp:145
 #, kde-format
 msgid "one of the artist in the current playlist"
-msgstr "vienam no izpildītājiem pašreizējā repertuārā"
+msgstr "vienam no izpildītājiem pašreizējā atskaņošanas sarakstā"
 
 #: dynamic/biases/IfElseBias.cpp:35
 #, kde-format
@@ -9285,7 +9266,7 @@ msgstr ""
 #, kde-format
 msgctxt "IfElse bias representation"
 msgid "Match all sequentially"
-msgstr "Atrast visas atbilstības pēc kārtas"
+msgstr "Atbilst visām secīgi"
 
 #: dynamic/biases/IfElseBias.cpp:81
 #, kde-format
@@ -9306,12 +9287,13 @@ msgctxt "Description of the \"Part\" bias"
 msgid ""
 "The \"Part\" bias fills parts of the playlist from different sub-biases."
 msgstr ""
-"Nosliece „Daļa“ aizpilda daļas no repertuāra no dažādām apakšnosliecēm."
+"Nosliece „Daļa“ aizpilda atskaņošanas saraksta daļas no dažādām "
+"apakšnosliecēm."
 
 #: dynamic/biases/PartBias.cpp:255
 #, kde-format
 msgid "This controls what portion of the playlist should match the criteria"
-msgstr "Šis kontrolē, kāda repertuāra daļa atbilst kritērijam"
+msgstr "Šis nosaka, kādai atskaņošanas saraksta daļai jāatbilst kritērijiem"
 
 #: dynamic/biases/PartBias.cpp:396
 #, kde-format
@@ -9323,7 +9305,7 @@ msgstr "Daļa"
 #, kde-format
 msgctxt "Name of the \"QuizPlay\" bias"
 msgid "Quiz play"
-msgstr "Izlozētā atskaņošana"
+msgstr "Viktorīnas atskaņošana"
 
 #: dynamic/biases/QuizPlayBias.cpp:51
 #, kde-format
@@ -9332,8 +9314,8 @@ msgid ""
 "The \"QuizPlay\" bias adds tracks that start\n"
 "with a character the last track ended with."
 msgstr ""
-"Nosliece „Izlozētā atskaņošana“ pievieno celiņus,\n"
-"kas sākas ar beigu rakstzīmi iepriekšējā celiņā."
+"Nosliece „Viktorīnas atskaņošana“ pievieno celiņus,\n"
+"kas sākas ar rakstzīmi, ar kuru beidzās iepriekšējais celiņš."
 
 #: dynamic/biases/QuizPlayBias.cpp:116
 #, kde-format
@@ -9380,17 +9362,17 @@ msgstr ""
 #: dynamic/biases/QuizPlayBias.cpp:141
 #, kde-format
 msgid "of the track title (Title quiz)"
-msgstr "celiņa nosaukumam (nosaukuma izloze)"
+msgstr "celiņa nosaukumam (nosaukuma viktorīna)"
 
 #: dynamic/biases/QuizPlayBias.cpp:143
 #, kde-format
 msgid "of the artist (Artist quiz)"
-msgstr "izpildītājam (izpildītāja izloze)"
+msgstr "izpildītājam (izpildītāja viktorīna)"
 
 #: dynamic/biases/QuizPlayBias.cpp:145
 #, kde-format
 msgid "of the album name (Album quiz)"
-msgstr "albuma nosaukumam (albuma izloze)"
+msgstr "albuma nosaukumam (albuma viktorīna)"
 
 #: dynamic/biases/SearchQueryBias.cpp:40
 #, kde-format
@@ -9495,13 +9477,13 @@ msgstr ""
 #: dynamic/BiasFactory.cpp:181 dynamic/BiasFactory.cpp:187
 #, kde-format
 msgid "Replacement for bias %1"
-msgstr "Aizvietojums nosliecei %1"
+msgstr "Aizstājums nosliecei %1"
 
 #: dynamic/DynamicModel.cpp:777
 #, kde-format
 msgctxt "Default name for new playlists"
 msgid "New playlist"
-msgstr "Jauns repertuārs"
+msgstr "Jauns atskaņošanas saraksts"
 
 #: dynamic/DynamicModel.cpp:914
 #, kde-format
@@ -9532,7 +9514,8 @@ msgstr "Vērtējums"
 #: EngineController.cpp:996
 #, kde-format
 msgid "Too many errors encountered in playlist. Playback stopped."
-msgstr "Repertuārā atrasts pārāk daudz kļūdu. Atskaņošana ir apturēta."
+msgstr ""
+"Atskaņošanas sarakstā atrasts pārāk daudz kļūdu. Atskaņošana ir apturēta."
 
 #: EngineController.cpp:1210
 #, kde-format
@@ -9695,7 +9678,7 @@ msgstr "Mērķa nosaukums"
 #: importers/fastforward/FastForwardConfigWidget.ui:112
 #, kde-format
 msgid "Hostname"
-msgstr "Resursdators"
+msgstr "Resursdatora nosaukums"
 
 #. i18n: ectx: property (text), widget (QLabel, m_portLabel)
 #: importers/amarok/AmarokConfigWidget.ui:117
@@ -9818,7 +9801,7 @@ msgstr "Šim celiņam nav pieejama informācija"
 #: main.cpp:57
 #, kde-format
 msgid "The audio player by KDE"
-msgstr "KDE mūzikas atskaņotājs."
+msgstr "KDE audio atskaņotājs"
 
 #: main.cpp:59
 #, kde-format
@@ -9826,8 +9809,8 @@ msgid ""
 "(C) 2002-2003, Mark Kretschmann\n"
 "(C) 2003-2025, The Amarok Development Squad"
 msgstr ""
-"(C) 2002—2003, Mark Kretschmann\n"
-"(C) 2003—2025, „Amarok“ izstrādes komanda"
+"(C) 2002–2003, Mark Kretschmann\n"
+"(C) 2003–2025, „Amarok“ izstrādes komanda"
 
 #: main.cpp:60
 #, kde-format
@@ -10091,7 +10074,7 @@ msgstr "Casey Link"
 #: main.cpp:153
 #, kde-format
 msgid "MP3tunes integration"
-msgstr "„Mp3tunes“ integrācija"
+msgstr "„MP3tunes“ integrācija"
 
 #: main.cpp:155
 #, kde-format
@@ -10126,7 +10109,7 @@ msgstr "Lietojamība"
 #: main.cpp:161
 #, kde-format
 msgid "Dan 'Hey, it compiled...' Meltzer"
-msgstr "Dan „Hey, it compiled...“ Meltzer"
+msgstr "Dan „Hey, it compiled…“ Meltzer"
 
 #: main.cpp:161
 #, kde-format
@@ -10141,7 +10124,7 @@ msgstr "Daniel Caleb Jones"
 #: main.cpp:163
 #, kde-format
 msgid "Biased playlists"
-msgstr "Repertuāri ar noslieci"
+msgstr "Atskaņošanas saraksti ar noslieci"
 
 #: main.cpp:165
 #, kde-format
@@ -10181,7 +10164,7 @@ msgstr "Greg Meyer"
 #: main.cpp:171
 #, kde-format
 msgid "Live CD, Bug squashing (oggb4mp3)"
-msgstr "Dzīvais CD, kļūdu ķeršana (oggb4mp3)"
+msgstr "Live CD, kļūdu ķeršana (oggb4mp3)"
 
 #: main.cpp:173
 #, kde-format
@@ -10241,7 +10224,7 @@ msgstr "Lee Olson"
 #: main.cpp:183 main.cpp:195
 #, kde-format
 msgid "Artwork"
-msgstr "Māksla"
+msgstr "Grafika"
 
 #: main.cpp:185
 #, kde-format
@@ -10371,7 +10354,7 @@ msgstr "Soren Harward"
 #: main.cpp:211
 #, kde-format
 msgid "Developer, Automated Playlist Generator"
-msgstr "Izstrādātājs, automatizētais repertuāra ģenerators"
+msgstr "Izstrādātājs, automatizētais atskaņošanas saraksta ģenerators"
 
 #: main.cpp:213
 #, kde-format
@@ -10709,12 +10692,12 @@ msgstr "Tiešsaistes mūzikas avoti"
 #: MainWindow.cpp:280
 #, kde-format
 msgid "Playlists"
-msgstr "Repertuāri"
+msgstr "Atskaņošanas saraksti"
 
 #: MainWindow.cpp:282
 #, kde-format
 msgid "Various types of playlists"
-msgstr "Dažādi repertuāru veidi"
+msgstr "Dažādi atskaņošanas sarakstu veidi"
 
 #: MainWindow.cpp:291
 #, kde-format
@@ -10776,13 +10759,13 @@ msgstr "Norādiet straumes URL:"
 #: MainWindow.cpp:756
 #, kde-format
 msgid "&Add Media..."
-msgstr "&Pievienot multividi..."
+msgstr "&Pievienot multividi…"
 
 #: MainWindow.cpp:761
 #, kde-format
 msgctxt "clear playlist"
 msgid "&Clear Playlist"
-msgstr "&Notīrīt repertuāru"
+msgstr "&Notīrīt atskaņošanas sarakstu"
 
 #: MainWindow.cpp:766
 #, kde-format
@@ -10799,12 +10782,12 @@ msgstr "I&zņemt dublikātus"
 #: MainWindow.cpp:778
 #, kde-format
 msgid "&Add Stream..."
-msgstr "&Pievienot straumi..."
+msgstr "&Pievienot straumi…"
 
 #: MainWindow.cpp:782
 #, kde-format
 msgid "&Export Playlist As..."
-msgstr "&Eksportēt repertuāru kā..."
+msgstr "&Eksportēt atskaņošanas sarakstu kā…"
 
 #: MainWindow.cpp:794
 #, kde-format
@@ -10814,7 +10797,7 @@ msgstr "Ekvalaizers"
 #: MainWindow.cpp:798 playlist/PlaylistViewUrlGenerator.cpp:102
 #, kde-format
 msgid "Bookmark Playlist Setup"
-msgstr "Pielikt grāmatzīmi pie repertuāra konfigurācijas"
+msgstr "Pielikt grāmatzīmi pie atskaņošanas saraksta konfigurācijas"
 
 #: MainWindow.cpp:802
 #, kde-format
@@ -10824,7 +10807,7 @@ msgstr "Pielikt grāmatzīmi pie konteksta sīklietotnēm"
 #: MainWindow.cpp:810
 #, kde-format
 msgid "Play Media..."
-msgstr "Atskaņot datni..."
+msgstr "Atskaņot multividi…"
 
 #: MainWindow.cpp:815
 #, kde-format
@@ -10832,22 +10815,20 @@ msgid "Edit Details of Currently Selected Track"
 msgstr "Rediģēt izvēlētā celiņa informāciju"
 
 #: MainWindow.cpp:822 MainWindow.cpp:829 MainWindow.cpp:837
-#, fuzzy, kde-format
-#| msgid "Seek Forward by %1 seconds"
+#, kde-format
 msgctxt ""
 "Keyboard shortcut setting. A localized fitting unit (seconds or minutes) is "
 "automatically included in %1."
 msgid "Seek Forward by %1"
-msgstr "Pārlēkt uz priekšu par %1 sekundēm"
+msgstr "Pārtīt uz priekšu par %1"
 
 #: MainWindow.cpp:845 MainWindow.cpp:852 MainWindow.cpp:860
-#, fuzzy, kde-format
-#| msgid "Seek Backward by %1 seconds"
+#, kde-format
 msgctxt ""
 "Keyboard shortcut setting. A localized fitting unit (seconds or minutes) is "
 "automatically included in %1."
 msgid "Seek Backward by %1"
-msgstr "Pārlēkt atpakaļ par %1 sekundēm"
+msgstr "Pārtīt atpakaļ par %1"
 
 #: MainWindow.cpp:866
 #, kde-format
@@ -10857,7 +10838,7 @@ msgstr "Atjaunināt kolekciju"
 #: MainWindow.cpp:870
 #, kde-format
 msgid "Synchronize Statistics..."
-msgstr "Sinhronizēt statistiku..."
+msgstr "Sinhronizēt statistiku…"
 
 #: MainWindow.cpp:878
 #, kde-format
@@ -10872,17 +10853,17 @@ msgstr "Pārstartēt pašreizējo celiņu"
 #: MainWindow.cpp:892
 #, kde-format
 msgid "Shuffle Playlist"
-msgstr "Sajaukt repertuāru"
+msgstr "Sajaukt atskaņošanas sarakstu"
 
 #: MainWindow.cpp:898
 #, kde-format
 msgid "Repopulate Playlist"
-msgstr "Aizpildīt repertuāru no jauna"
+msgstr "Aizpildīt atskaņošanas sarakstu no jauna"
 
 #: MainWindow.cpp:904
 #, kde-format
 msgid "Disable Dynamic Playlist"
-msgstr "Izslēgt dinamisko repertuāru"
+msgstr "Izslēgt dinamisko atskaņošanas sarakstu"
 
 #: MainWindow.cpp:908
 #, kde-format
@@ -10912,7 +10893,7 @@ msgstr "Pārslēgt pilnekrānu"
 #: MainWindow.cpp:935 playlist/ProgressiveSearchWidget.cpp:47
 #, kde-format
 msgid "Search playlist"
-msgstr "Meklēt repertuārā"
+msgstr "Meklēt atskaņošanas sarakstā"
 
 #: MainWindow.cpp:945
 #, kde-format
@@ -10997,7 +10978,7 @@ msgstr "&Diagnostika"
 #: MainWindow.cpp:1036
 #, kde-format
 msgid "&Report Bug..."
-msgstr "Ziņot pa&r kļūdu..."
+msgstr "Ziņot pa&r kļūdu…"
 
 #: MainWindow.cpp:1083
 #, kde-format
@@ -11013,7 +10994,7 @@ msgstr "&Amarok"
 #: playlist/PlaylistToolBar.cpp:39
 #, kde-format
 msgid "&Playlist"
-msgstr "&Repertuārs"
+msgstr "A&tskaņošanas saraksts"
 
 #: MainWindow.cpp:1126
 #, kde-format
@@ -11054,7 +11035,7 @@ msgstr "%1 — %2  ::  %3"
 #: MainWindow.cpp:1306
 #, kde-format
 msgid "Apply this layout change?"
-msgstr "Vai pielietot šo izkārtojuma izmaiņu?"
+msgstr "Vai lietot šīs izkārtojuma izmaiņas?"
 
 #: musicbrainz/MusicBrainzTagsModel.cpp:157
 #, kde-format
@@ -11122,7 +11103,7 @@ msgstr "Informācija"
 #: network/NetworkRequests.ui:74
 #, kde-format
 msgid "Request Details"
-msgstr "Pieprasīt informāciju"
+msgstr "Pieprasījuma informācija"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: network/NetworkRequests.ui:81
@@ -11163,21 +11144,20 @@ msgstr ""
 "kHz"
 
 #: playback/PowerManager.cpp:99
-#, fuzzy, kde-format
-#| msgid "Scanning music"
+#, kde-format
 msgctxt "Reason for sleep block, shown in power and battery applet"
 msgid "Playing music"
-msgstr "Skenē mūziku"
+msgstr "Atskaņo mūziku"
 
 #: playlist/layouts/LayoutConfigAction.cpp:40
 #, kde-format
 msgid "Playlist Layouts"
-msgstr "Repertuāra izkārtojumi"
+msgstr "Atskaņošanas saraksta izkārtojumi"
 
 #: playlist/layouts/LayoutConfigAction.cpp:66
 #, kde-format
 msgid "Configure Playlist Layouts..."
-msgstr "Konfigurēt repertuāra izkārtojumus..."
+msgstr "Konfigurēt atskaņošanas saraksta izkārtojumus…"
 
 #: playlist/layouts/LayoutEditDialog.cpp:74
 #, kde-format
@@ -11212,7 +11192,7 @@ msgid ""
 "Either a fixed (absolute) value, or a relative value (e.g. 128px or 12%)."
 msgstr ""
 "Vai nu fiksēta (absolūta), vai arī relatīva vērtība (piemēram, 128 px vai 12 "
-"%)"
+"%)."
 
 #: playlist/layouts/LayoutEditDialog.cpp:104
 #, kde-format
@@ -11257,12 +11237,12 @@ msgstr "„%1“ konfigurācija"
 #: playlist/layouts/LayoutEditWidget.cpp:43
 #, kde-format
 msgid "Show cover"
-msgstr "Rādīt vāciņu"
+msgstr "Rādīt vāku"
 
 #: playlist/layouts/LayoutEditWidget.cpp:83
 #, kde-format
 msgid "Invalid playlist layout."
-msgstr "Nederīgs repertuāra izkārtojums."
+msgstr "Nederīgs atskaņošanas saraksta izkārtojums."
 
 #: playlist/layouts/LayoutEditWidget.cpp:84
 #, kde-format
@@ -11302,7 +11282,7 @@ msgstr ""
 #: playlist/layouts/LayoutManager.cpp:417
 #, kde-format
 msgid "Cannot Delete Default Layouts"
-msgstr "Nevar izdzēst noklusējuma izkārtojumu"
+msgstr "Nevar izdzēst noklusējuma izkārtojumus"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:81
 #, kde-format
@@ -11327,33 +11307,33 @@ msgstr "Singls"
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:118
 #, kde-format
 msgid "New playlist layout"
-msgstr "Jauns repertuāra izkārtojums"
+msgstr "Jauns atskaņošanas saraksta izkārtojums"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:123
 #, kde-format
 msgid "Copy playlist layout"
-msgstr "Kopēt repertuāra izkārtojumu"
+msgstr "Kopēt atskaņošanas saraksta izkārtojumu"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:128
 #, kde-format
 msgid "Delete playlist layout"
-msgstr "Dzēst repertuāra izkārtojumu"
+msgstr "Dzēst atskaņošanas saraksta izkārtojumu"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:133
 #, kde-format
 msgid "Rename playlist layout"
-msgstr "Pārdēvēt repertuāra izkārtojumu"
+msgstr "Pārdēvēt atskaņošanas saraksta izkārtojumu"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:163
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:213
 #, kde-format
 msgid "Choose a name for the new playlist layout"
-msgstr "Norādiet jaunā repertuāra izkārtojuma nosaukumu"
+msgstr "Norādiet jaunā atskaņošanas saraksta izkārtojuma nosaukumu"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:164
 #, kde-format
 msgid "Please enter a name for the playlist layout you are about to define:"
-msgstr "Norādiet definējamā repertuāra izkārtojuma nosaukumu:"
+msgstr "Norādiet definējamā atskaņošanas saraksta izkārtojuma nosaukumu:"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:170
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:221
@@ -11390,19 +11370,19 @@ msgid ""
 "Please enter a name for the playlist layout you are about to define as copy "
 "of the layout '%1':"
 msgstr ""
-"Norādiet repertuāra izkārtojuma nosaukumu, kuru piešķirt izkārtojuma „%1“ "
-"kopijai:"
+"Norādiet atskaņošanas saraksta izkārtojuma nosaukumu, kuru piešķirt "
+"izkārtojuma „%1“ kopijai:"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:272
 #, kde-format
 msgid "Choose a new name for the playlist layout"
-msgstr "Norādiet jaunu repertuāra izkārtojuma nosaukumu"
+msgstr "Norādiet jaunu atskaņošanas saraksta izkārtojuma nosaukumu"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:273
 #, kde-format
 msgid ""
 "Please enter a new name for the playlist layout you are about to rename:"
-msgstr "Norādiet jaunu repertuāra izkārtojuma nosaukumu:"
+msgstr "Norādiet jaunu atskaņošanas saraksta izkārtojuma nosaukumu:"
 
 #: playlist/layouts/PlaylistLayoutEditDialog.cpp:281
 #, kde-format
@@ -11432,7 +11412,7 @@ msgstr "Noklusējuma izkārtojums"
 #: playlist/layouts/PlaylistLayoutEditDialog.ui:20
 #, kde-format
 msgid "Playlist Layout Editor"
-msgstr "Repertuāra izkārtojuma redaktors"
+msgstr "Atskaņošanas saraksta izkārtojuma redaktors"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlist/layouts/PlaylistLayoutEditDialog.ui:57
@@ -11463,19 +11443,19 @@ msgstr "Grupēt pēc"
 #: playlist/layouts/PlaylistLayoutEditDialog.ui:279
 #, kde-format
 msgid "Show tooltips"
-msgstr "Rādīt paskaidres"
+msgstr "Rādīt rīkpadomus"
 
 #. i18n: ectx: property (text), widget (QPushButton, previewButton)
 #: playlist/layouts/PlaylistLayoutEditDialog.ui:291 widgets/Osd.cpp:515
 #: widgets/Osd.cpp:517
 #, kde-format
 msgid "Preview"
-msgstr "Priekšskatīt"
+msgstr "Priekšskatījums"
 
 #: playlist/navigators/NavigatorConfigAction.cpp:34
 #, kde-format
 msgid "Track Progression"
-msgstr "Sekot progresijai"
+msgstr "Celiņu secība"
 
 #: playlist/navigators/NavigatorConfigAction.cpp:39
 #, kde-format
@@ -11500,7 +11480,7 @@ msgstr "Atkārtot albumu"
 #: playlist/navigators/NavigatorConfigAction.cpp:60
 #, kde-format
 msgid "Repeat Playlist"
-msgstr "Atkārtot repertuāru"
+msgstr "Atkārtot atskaņošanas sarakstu"
 
 #: playlist/navigators/NavigatorConfigAction.cpp:68
 #, kde-format
@@ -11540,13 +11520,13 @@ msgstr "Sajaukt"
 #: playlist/PlaylistBreadcrumbItem.cpp:135
 #, kde-format
 msgid "Add a sorting level to the playlist."
-msgstr "Pievienot repertuāram kārtošanas līmeni."
+msgstr "Pievienot atskaņošanas sarakstam kārtošanas līmeni."
 
 #: playlist/PlaylistController.cpp:122
 #, kde-format
 msgctxt "name of the action in undo stack"
 msgid "Add tracks to playlist"
-msgstr "Pievienot celiņus repertuāram"
+msgstr "Pievienot celiņus atskaņošanas sarakstam"
 
 #: playlist/PlaylistController.cpp:124
 #, kde-format
@@ -11558,7 +11538,7 @@ msgstr "Ierindot celiņus"
 #, kde-format
 msgctxt "name of the action in undo stack"
 msgid "Replace playlist"
-msgstr "Aizvietot repertuāru"
+msgstr "Aizstāt atskaņošanas sarakstu"
 
 #: playlist/PlaylistDefines.cpp:89
 #, kde-format
@@ -11570,7 +11550,7 @@ msgstr "Vietturis"
 #, kde-format
 msgctxt "'Cover image' playlist column name and token for playlist layouts"
 msgid "Cover image"
-msgstr "Vāciņa attēls"
+msgstr "Vāka attēls"
 
 #: playlist/PlaylistDefines.cpp:98
 #, kde-format
@@ -11661,17 +11641,17 @@ msgid ""
 "href='%3'>Turn off</a>"
 msgstr ""
 "<a href='%1'>Dinamiskais režīms</a> ieslēgts. <a href='%2'>Aizpildīt no "
-"jauna</a>|<a href='%3'>Izslēgt</a>"
+"jauna</a> | <a href='%3'>Izslēgt</a>"
 
 #: playlist/PlaylistDock.cpp:177
 #, kde-format
 msgid "&Save Current Playlist"
-msgstr "&Saglabāt aktīvo repertuāru"
+msgstr "&Saglabāt aktīvo atskaņošanas sarakstu"
 
 #: playlist/PlaylistDock.cpp:268
 #, kde-format
 msgid "&Save playlist to \"%1\""
-msgstr "&Saglabāt repertuāru uz „%1“"
+msgstr "&Saglabāt atskaņošanas sarakstu uz „%1“"
 
 #: playlist/PlaylistInfoWidget.cpp:58
 #, kde-format
@@ -11699,7 +11679,7 @@ msgstr "Nav celiņu"
 #: playlist/PlaylistInfoWidget.cpp:109 playlist/PlaylistInfoWidget.cpp:115
 #, kde-format
 msgid "Total playlist size: %1"
-msgstr "Kopējais repertuāra izmērs: %1"
+msgstr "Kopējais atskaņošanas saraksta izmērs: %1"
 
 #: playlist/PlaylistInfoWidget.cpp:110
 #, kde-format
@@ -11719,7 +11699,7 @@ msgstr "<b>Piezīme:</b> šis celiņš nav atskaņojams.<br>%1"
 #: playlist/PlaylistModel.cpp:305
 #, kde-format
 msgid "(...)"
-msgstr "(...)"
+msgstr "(…)"
 
 #: playlist/PlaylistModel.cpp:334
 #, kde-format
@@ -11835,12 +11815,12 @@ msgstr "Notīrīt rindu"
 #: playlist/PlaylistSortWidget.cpp:44
 #, kde-format
 msgid "Clear the playlist sorting configuration."
-msgstr "Notīrīt repertuāra kārtošanas konfigurāciju."
+msgstr "Notīrīt atskaņošanas saraksta kārtošanas konfigurāciju."
 
 #: playlist/PlaylistSortWidget.cpp:54
 #, kde-format
 msgid "Add a playlist sorting level."
-msgstr "Pievienot repertuāra kārtošanas līmeni."
+msgstr "Pievienot atskaņošanas saraksta kārtošanas līmeni."
 
 #: playlist/PlaylistViewUrlGenerator.cpp:83
 #, kde-format
@@ -11863,12 +11843,12 @@ msgctxt ""
 "A type of command that affects the sorting, layout and filtering int he "
 "Playlist"
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: playlist/ProgressiveSearchWidget.cpp:51
 #, kde-format
 msgid "Start typing to progressively search through the playlist"
-msgstr "Sāciet rakstīt, lai meklētu repertuārā"
+msgstr "Sāciet rakstīt, lai meklētu atskaņošanas sarakstā"
 
 #: playlist/ProgressiveSearchWidget.cpp:72
 #, kde-format
@@ -11913,7 +11893,7 @@ msgstr "Pievienoti celiņi"
 #: playlist/UndoCommands.cpp:54
 #, kde-format
 msgid "Tracks Removed"
-msgstr "Izņemti celiņi"
+msgstr "Noņemti celiņi"
 
 #: playlist/UndoCommands.cpp:76
 #, kde-format
@@ -11949,7 +11929,7 @@ msgstr "Apturēt atskaņošanu pēc šī celiņa"
 #: playlist/view/PlaylistViewCommon.cpp:172
 #, kde-format
 msgid "Remove From Playlist"
-msgstr "Izņemt no repertuāra"
+msgstr "Noņemt no atskaņošanas saraksta"
 
 #: playlist/view/PlaylistViewCommon.cpp:246
 #, kde-format
@@ -11986,10 +11966,10 @@ msgid ""
 msgstr ""
 "Ierobežojumu grupu redaktors. Varat iestatīt grupas tipu uz „visas "
 "atbilstības“ vai „jebkāda atbilstība“. Kad grupas tips ir iestatīts uz "
-"„visas atbilstības“, ģenerators mēģinās izveidot repertuāru, kas atbilst "
-"visiem ierobežojumiem grupā. Kad grupas tips ir iestatīts uz „jebkāda "
-"atbilstība“, ģenerators mēģinās izveidot repertuāru, kas atbilst jebkuram no "
-"ierobežojumiem grupā."
+"„visas atbilstības“, ģenerators mēģinās izveidot atskaņošanas sarakstu, kas "
+"atbilst visiem ierobežojumiem grupā. Kad grupas tips ir iestatīts uz "
+"„jebkāda atbilstība“, ģenerators mēģinās izveidot atskaņošanas sarakstu, kas "
+"atbilst jebkuram no ierobežojumiem grupā."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/ConstraintGroupEditWidget.ui:21
@@ -12041,7 +12021,9 @@ msgstr "Kontrolpunkts"
 #: playlistgenerator/constraints/Checkpoint.cpp:59
 #, kde-format
 msgid "Fixes a track, album, or artist to a certain position in the playlist"
-msgstr "Nofiksē celiņu, albumu vai izpildītāju noteiktā pozīcijā repertuārā"
+msgstr ""
+"Nofiksē celiņu, albumu vai izpildītāju noteiktā pozīcijā atskaņošanas "
+"sarakstā"
 
 #: playlistgenerator/constraints/Checkpoint.cpp:170
 #, kde-format
@@ -12083,7 +12065,7 @@ msgid ""
 "or artist to be placed at a certain position in the playlist."
 msgstr ""
 "Kontrolpunkta ierobežojuma redaktors. Lietotājs var iestatīt celiņu, albumu "
-"vai izpildītāju novietošanu noteiktā pozīcijā repertuārā."
+"vai izpildītāju novietošanu noteiktā pozīcijā atskaņošanas sarakstā."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/CheckpointEditWidget.ui:21
@@ -12111,8 +12093,8 @@ msgid ""
 "seconds.  Note: because of Qt limitations, the maximum position that you can "
 "specify is 24 hours."
 msgstr ""
-"Vēlamā celiņā pozīcija repertuārā stundās, minūtēs un sekundēs. Ievērībai: "
-"„Qt“ ierobežojumu dēļ maksimālā norādāmā pozīcija ir 24 stundas."
+"Vēlamā celiņa pozīcija atskaņošanas sarakstā stundās, minūtēs un sekundēs. "
+"Ievērībai: „Qt“ ierobežojumu dēļ maksimālā norādāmā pozīcija ir 24 stundas."
 
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, timeEdit_Duration)
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, timeEdit_TimeValue)
@@ -12168,7 +12150,7 @@ msgstr "Atbilst:"
 #: playlistgenerator/constraints/TagMatchEditWidget.ui:667
 #, kde-format
 msgid "fuzzy"
-msgstr "izplūdis"
+msgstr "aptuveni"
 
 #. i18n: ectx: property (text), widget (QLabel, label_Exact)
 #. i18n: ectx: property (text), widget (QLabel, label_ExactInt)
@@ -12186,40 +12168,40 @@ msgstr "izplūdis"
 #: playlistgenerator/constraints/TagMatchEditWidget.ui:690
 #, kde-format
 msgid "exact"
-msgstr "tiešs"
+msgstr "precīzi"
 
 #: playlistgenerator/constraints/PlaylistDuration.cpp:52
 #, kde-format
 msgid "Playlist Duration"
-msgstr "Repertuāra ilgums"
+msgstr "Atskaņošanas saraksta ilgums"
 
 #: playlistgenerator/constraints/PlaylistDuration.cpp:53
 #, kde-format
 msgid "Sets the preferred duration of the playlist"
-msgstr "Iestata vēlamo repertuāra ilgumu"
+msgstr "Iestata vēlamo atskaņošanas saraksta ilgumu"
 
 #: playlistgenerator/constraints/PlaylistDuration.cpp:119
 #, kde-format
 msgctxt "%1 is a length of time (e.g. 5:00 for 5 minutes)"
 msgid "Playlist duration: equals %1"
-msgstr "Repertuāra ilgums: %1"
+msgstr "Atskaņošanas saraksta ilgums: vienāds ar %1"
 
 #: playlistgenerator/constraints/PlaylistDuration.cpp:121
 #, kde-format
 msgctxt "%1 is a length of time (e.g. 5:00 for 5 minutes)"
 msgid "Playlist duration: more than %1"
-msgstr "Repertuāra ilgums: garāks nekā %1"
+msgstr "Atskaņošanas saraksta ilgums: garāks nekā %1"
 
 #: playlistgenerator/constraints/PlaylistDuration.cpp:123
 #, kde-format
 msgctxt "%1 is a length of time (e.g. 5:00 for 5 minutes)"
 msgid "Playlist duration: less than %1"
-msgstr "Repertuāra ilgums: īsāks nekā %1"
+msgstr "Atskaņošanas saraksta ilgums: īsāks nekā %1"
 
 #: playlistgenerator/constraints/PlaylistDuration.cpp:125
 #, kde-format
 msgid "Playlist duration: unknown"
-msgstr "Repertuāra ilgums: nezināms"
+msgstr "Atskaņošanas saraksta ilgums: nezināms"
 
 #. i18n: ectx: property (whatsThis), widget (QWidget, PlaylistDurationEditWidget)
 #: playlistgenerator/constraints/PlaylistDurationEditWidget.ui:15
@@ -12230,16 +12212,16 @@ msgid ""
 "than, equal to, or greater than that duration; and the strictness with which "
 "the APG should match that duration."
 msgstr ""
-"Repertuāra ilguma ierobežojuma redaktors. Lietotājs var iestatīt "
-"ierobežojuma nosaukumu, ilgumu un vai repertuāram būtu jābūt īsākam nekā, "
-"vienādam ar vai garākam nekā šim ilgumam, kā arī stingrību, ar kādu APG būtu "
-"jānosaka šis ilgums."
+"Atskaņošanas saraksta ilguma ierobežojuma redaktors. Lietotājs var iestatīt "
+"ierobežojuma nosaukumu, ilgumu un vai atskaņošanas sarakstam būtu jābūt "
+"īsākam nekā, vienādam ar vai garākam nekā šim ilgumam, kā arī stingrību, ar "
+"kādu APG būtu jānosaka šis ilgums."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/PlaylistDurationEditWidget.ui:21
 #, kde-format
 msgid "Playlist Duration Constraint Settings"
-msgstr "Repertuāra ilguma ierobežojuma iestatījumi"
+msgstr "Atskaņošanas saraksta ilguma ierobežojuma iestatījumi"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistDurationEditWidget.ui:32
@@ -12248,8 +12230,8 @@ msgid ""
 "Whether the duration of the generated playlist should be shorter than, equal "
 "to, or longer than the specified value."
 msgstr ""
-"Vai ģenerētā repertuāra ilgumam būtu jābūt mazākam nekā, vienādam ar vai "
-"ilgākam nekā norādītajai vērtībai."
+"Vai ģenerētā atskaņošanas saraksta ilgumam būtu jābūt mazākam nekā, vienādam "
+"ar vai ilgākam nekā norādītajai vērtībai."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistDurationEditWidget.ui:39
@@ -12269,7 +12251,7 @@ msgstr "īsāks nekā"
 #: playlistgenerator/constraints/TagMatchEditWidget.ui:609
 #, kde-format
 msgid "equal to"
-msgstr "vienāda ar"
+msgstr "vienāds ar"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistDurationEditWidget.ui:49
@@ -12285,8 +12267,8 @@ msgid ""
 "because of Qt limitations, the maximum playlist duration that you can "
 "specify is 24 hours."
 msgstr ""
-"Vēlamais repertuāra ilgums, stundās, minūtēs un sekundēs. Piezīme: „Qt“ "
-"ierobežojumu dēļ ilgums nevar pārsniegt 24 stundas."
+"Vēlamais atskaņošanas saraksta ilgums, stundās, minūtēs un sekundēs. "
+"Piezīme: „Qt“ ierobežojumu dēļ ilgums nevar pārsniegt 24 stundas."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, label_Strictness)
 #. i18n: ectx: property (whatsThis), widget (QSlider, slider_Strictness)
@@ -12299,41 +12281,41 @@ msgid ""
 "How strict the APG should be about matching the playlist duration to the "
 "specified time."
 msgstr ""
-"Cik precīzam APG būtu jābūt, izvēloties repertuāra ilguma atbilstību "
-"norādītajam laikam."
+"Cik precīzam APG būtu jābūt, izvēloties atskaņošanas saraksta ilguma "
+"atbilstību norādītajam laikam."
 
 #: playlistgenerator/constraints/PlaylistFileSize.cpp:55
 #, kde-format
 msgid "Total File Size of Playlist"
-msgstr "Kopējais datnes izmērs repertuārā"
+msgstr "Atskaņošanas saraksta kopējais datņu izmērs"
 
 #: playlistgenerator/constraints/PlaylistFileSize.cpp:56
 #, kde-format
 msgid "Sets the preferred total file size of the playlist"
-msgstr "Iestata vēlamo repertuāra kopējo datnes izmēru"
+msgstr "Iestata vēlamo atskaņošanas saraksta kopējo datņu izmēru"
 
 #: playlistgenerator/constraints/PlaylistFileSize.cpp:123
 #, kde-format
 msgctxt "%1 is a file size (e.g. 50 MB)"
 msgid "Total file size of playlist: equals %1"
-msgstr "Kopējais repertuāra datnes izmērs: %1"
+msgstr "Atskaņošanas saraksta kopējais datņu izmērs: vienāds ar %1"
 
 #: playlistgenerator/constraints/PlaylistFileSize.cpp:125
 #, kde-format
 msgctxt "%1 is a file size (e.g. 50 MB)"
 msgid "Total file size of playlist: more than %1"
-msgstr "Kopējais repertuāra datnes izmērs: lielāks nekā %1"
+msgstr "Atskaņošanas saraksta kopējais datņu izmērs: lielāks nekā %1"
 
 #: playlistgenerator/constraints/PlaylistFileSize.cpp:127
 #, kde-format
 msgctxt "%1 is a file size (e.g. 50 MB)"
 msgid "Total file size of playlist: less than %1"
-msgstr "Kopējais repertuāra datne izmērs: mazāks nekā %1"
+msgstr "Atskaņošanas saraksta kopējais datņu izmērs: mazāks nekā %1"
 
 #: playlistgenerator/constraints/PlaylistFileSize.cpp:129
 #, kde-format
 msgid "Total file size of playlist: unknown"
-msgstr "Kopējais repertuāra datnes izmērs: nezināms"
+msgstr "Atskaņošanas saraksta kopējais datņu izmērs: nezināms"
 
 #. i18n: ectx: property (whatsThis), widget (QWidget, PlaylistFileSizeEditWidget)
 #. i18n: ectx: property (whatsThis), widget (QWidget, PlaylistLengthEditWidget)
@@ -12346,16 +12328,16 @@ msgid ""
 "more than that number of tracks; and the strictness with which the APG "
 "should match the target number of tracks."
 msgstr ""
-"Repertuāra garuma ierobežojuma redaktors. Lietotājs var iestatīt vēlamo "
-"celiņu skaitu un vai repertuāram būtu jāsatur mazāk nekā, vienādu ar vai "
-"vairāk nekā šo skaitu celiņu, kā arī stingrību, ar kādu APG būtu jānosaka "
-"šis celiņu skaits."
+"Atskaņošanas saraksta garuma ierobežojuma redaktors. Lietotājs var iestatīt "
+"vēlamo celiņu skaitu un vai atskaņošanas sarakstam būtu jāsatur mazāk nekā, "
+"vienādu ar vai vairāk nekā šo skaitu celiņu, kā arī stingrību, ar kādu APG "
+"būtu jānosaka šis celiņu skaits."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/PlaylistFileSizeEditWidget.ui:21
 #, kde-format
 msgid "Playlist Total Size Constraint Settings"
-msgstr "Repertuāra kopējā izmēra ierobežojuma iestatījumi"
+msgstr "Atskaņošanas saraksta kopējā izmēra ierobežojuma iestatījumi"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistFileSizeEditWidget.ui:32
@@ -12364,8 +12346,8 @@ msgid ""
 "Whether the total size of all files in the generated playlist should be less "
 "than, equal to, or more than the specified value."
 msgstr ""
-"Vai kopējam visu ģenerētajā repertuārā esošo datņu izmēram būtu jābūt "
-"mazākam nekā, vienādam ar vai lielākam nekā norādītajai vērtībai."
+"Vai kopējam visu ģenerētajā atskaņošanas sarakstā esošo datņu izmēram būtu "
+"jābūt mazākam nekā, vienādam ar vai lielākam nekā norādītajai vērtībai."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox_ComparisonInt)
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox_ComparisonTime)
@@ -12392,7 +12374,7 @@ msgstr "lielāks nekā"
 #: playlistgenerator/constraints/PlaylistFileSizeEditWidget.ui:59
 #, kde-format
 msgid "The target total size of all the files in the playlist."
-msgstr "Vēlamais kopējais datņu izmērs ģenerētajā repertuārā."
+msgstr "Vēlamais kopējais datņu izmērs ģenerētajā atskaņošanas sarakstā."
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, comboBox_Unit)
 #: playlistgenerator/constraints/PlaylistFileSizeEditWidget.ui:75
@@ -12436,55 +12418,55 @@ msgid ""
 "size of all files in the playlist to the specified size.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Cik precīzam jābūt APG, izvēloties datņu kopējā izmēra "
-"repertuārā atbilstību norādītajam izmēram.</p></body></html>"
+"atskaņošanas sarakstā atbilstību norādītajam izmēram.</p></body></html>"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:51
 #, kde-format
 msgid "Playlist Length"
-msgstr "Repertuāra garums"
+msgstr "Atskaņošanas saraksta garums"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:52
 #, kde-format
 msgid "Sets the preferred number of tracks in the playlist"
-msgstr "Iestata vēlamo celiņus skaitu repertuārā"
+msgstr "Iestata vēlamo celiņu skaitu atskaņošanas sarakstā"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:118
 #, kde-format
 msgctxt "%1 is a number"
 msgid "Playlist length: 1 track"
 msgid_plural "Playlist length: %1 tracks"
-msgstr[0] "Repertuāra garums %1 celiņš"
-msgstr[1] "Repertuāra garums %1 celiņi"
-msgstr[2] "Repertuāra garums %1 celiņu"
+msgstr[0] "Atskaņošanas saraksta garums: %1 celiņš"
+msgstr[1] "Atskaņošanas saraksta garums: %1 celiņi"
+msgstr[2] "Atskaņošanas saraksta garums: %1 celiņu"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:120
 #, kde-format
 msgctxt "%1 is a number"
 msgid "Playlist length: more than 1 track"
 msgid_plural "Playlist length: more than %1 tracks"
-msgstr[0] "Repertuāra garums: vairāk par %1 celiņu"
-msgstr[1] "Repertuāra garums: vairāk par %1 celiņiem"
-msgstr[2] "Repertuāra garums: vairāk par %1 celiņu"
+msgstr[0] "Atskaņošanas saraksta garums: vairāk par %1 celiņu"
+msgstr[1] "Atskaņošanas saraksta garums: vairāk par %1 celiņiem"
+msgstr[2] "Atskaņošanas saraksta garums: vairāk par %1 celiņiem"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:123
 #, kde-format
 msgctxt "%1 is a number"
 msgid "Playlist length: less than 1 track"
 msgid_plural "Playlist length: less than %1 tracks"
-msgstr[0] "Repertuāra garums: mazāk par %1 celiņu"
-msgstr[1] "Repertuāra garums: mazāk par %1 celiņiem"
-msgstr[2] "Repertuāra garums: mazāk par %1 celiņu"
+msgstr[0] "Atskaņošanas saraksta garums: mazāk par %1 celiņu"
+msgstr[1] "Atskaņošanas saraksta garums: mazāk par %1 celiņiem"
+msgstr[2] "Atskaņošanas saraksta garums: mazāk par %1 celiņiem"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:126
 #, kde-format
 msgid "Playlist length: unknown"
-msgstr "Repertuāra garums: nezināms"
+msgstr "Atskaņošanas saraksta garums: nezināms"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:21
 #, kde-format
 msgid "Playlist Length Constraint Settings"
-msgstr "Repertuāra garuma ierobežojuma iestatījumi"
+msgstr "Atskaņošanas saraksta garuma ierobežojuma iestatījumi"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:32
@@ -12493,8 +12475,8 @@ msgid ""
 "Whether the number of tracks in the generated playlist should be less than, "
 "equal to, or more than the specified value."
 msgstr ""
-"Vai celiņu skaitam ģenerētajā repertuārā būtu jābūt mazākam nekā, vienādam "
-"ar vai lielākam nekā norādītajai vērtībai."
+"Vai celiņu skaitam ģenerētajā atskaņošanas sarakstā būtu jābūt mazākam nekā, "
+"vienādam ar vai lielākam nekā norādītajai vērtībai."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:39
@@ -12506,7 +12488,7 @@ msgstr "mazāks nekā"
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:59
 #, kde-format
 msgid "The target number of tracks for the generated playlist."
-msgstr "Vēlamais celiņus skaits ģenerētajā repertuārā."
+msgstr "Vēlamais celiņu skaits ģenerētajā atskaņošanas sarakstā."
 
 #. i18n: ectx: property (whatsThis), widget (QSlider, slider_Strictness)
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:115
@@ -12515,8 +12497,8 @@ msgid ""
 "How strict the APG should be about matching the playlist length to the "
 "specified number of tracks."
 msgstr ""
-"Cik precīzam APG būtu jābūt, izvēloties repertuāra garuma atbilstību "
-"norādītajam celiņu skaitam."
+"Cik precīzam APG būtu jābūt, izvēloties atskaņošanas saraksta garuma "
+"atbilstību norādītajam celiņu skaitam."
 
 #: playlistgenerator/constraints/PreventDuplicates.cpp:51
 #, kde-format
@@ -12527,7 +12509,7 @@ msgstr "Novērst dublēšanos"
 #, kde-format
 msgid ""
 "Prevents duplicate tracks, albums, or artists from appearing in the playlist"
-msgstr "Novērš celiņu, albumu vai izpildītāju dublēšanos repertuārā"
+msgstr "Novērš celiņu, albumu vai izpildītāju dublēšanos atskaņošanas sarakstā"
 
 #: playlistgenerator/constraints/PreventDuplicates.cpp:95
 #, kde-format
@@ -12555,9 +12537,9 @@ msgid ""
 "the playlist."
 msgstr ""
 "Dublēšanās novēršanas ierobežojuma redaktors. Kad iestatīts uz „celiņš“, tas "
-"mēģinās neļaut repertuārā iekļūt vairāk nekā vienam celiņam. Kad iestatīts "
-"uz „albums“ vai „izpildītājs“, tas mēģinās neļaut repertuārā iekļūt vairāk "
-"nekā vienam celiņam no dotā albuma vai izpildītāja."
+"mēģinās neļaut atskaņošanas sarakstā iekļūt vairāk nekā vienam celiņam. Kad "
+"iestatīts uz „albums“ vai „izpildītājs“, tas mēģinās neļaut atskaņošanas "
+"sarakstā iekļūt vairāk nekā vienam celiņam no dotā albuma vai izpildītāja."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/PreventDuplicatesEditWidget.ui:21
@@ -12587,7 +12569,7 @@ msgstr "Novērst dublēšanos"
 #: playlistgenerator/constraints/PreventDuplicatesEditWidget.ui:51
 #, kde-format
 msgid "tracks"
-msgstr "dziesmām"
+msgstr "celiņiem"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox_Field)
 #: playlistgenerator/constraints/PreventDuplicatesEditWidget.ui:56
@@ -12609,7 +12591,8 @@ msgstr "Birku atbilstība"
 #: playlistgenerator/constraints/TagMatch.cpp:57
 #, kde-format
 msgid "Make all tracks in the playlist match the specified characteristic"
-msgstr "Visiem celiņiem repertuārā ir jāatbilst norādītajai īpašībai"
+msgstr ""
+"Visiem celiņiem atskaņošanas sarakstā ir jāatbilst norādītajai īpašībai"
 
 #: playlistgenerator/constraints/TagMatch.cpp:176
 #, kde-format
@@ -12684,7 +12667,7 @@ msgstr "pēc"
 #: playlistgenerator/constraints/TagMatch.cpp:355
 #, kde-format
 msgid "within"
-msgstr "iekš"
+msgstr "pēdējo"
 
 #: playlistgenerator/constraints/TagMatch.cpp:359
 #: widgets/MetaQueryWidget.cpp:1032
@@ -12788,9 +12771,9 @@ msgid ""
 "of the smart playlists in Amarok 1.4."
 msgstr ""
 "Birku atbilstības ierobežojuma redaktors. Lietotājs var norādīt celiņa "
-"īpašību, un APG aizpildīs repertuāru ar celiņiem, kas atbildīs šai īpašībai. "
-"Šī funkcija darbojas līdzīgi atribūtu atbilstībai gudrajos repertuāros "
-"„Amarok“ versijā 1.4."
+"īpašību, un APG aizpildīs atskaņošanas sarakstu ar celiņiem, kas atbildīs "
+"šai īpašībai. Šī funkcija darbojas līdzīgi atribūtu atbilstībai viedajos "
+"atskaņošanas sarakstos „Amarok“ versijā 1.4."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/TagMatchEditWidget.ui:21
@@ -13092,7 +13075,7 @@ msgstr "pēdējoreiz atskaņots"
 #: playlistgenerator/constraints/TagMatchSupport.cpp:103
 #, kde-format
 msgid "play count"
-msgstr "atskaņošanu skaits"
+msgstr "atskaņojumu skaits"
 
 #: playlistgenerator/constraints/TagMatchSupport.cpp:104
 #, kde-format
@@ -13102,7 +13085,9 @@ msgstr "etiķete"
 #: playlistgenerator/ConstraintSolver.cpp:230
 #, kde-format
 msgid "The playlist generator failed to load any tracks from the collection."
-msgstr "Repertuāru ģeneratoram neizdevās no kolekcijas ielādēt nevienu celiņu."
+msgstr ""
+"Atskaņošanas sarakstu ģeneratoram neizdevās no kolekcijas ielādēt nevienu "
+"celiņu."
 
 #: playlistgenerator/ConstraintSolver.cpp:236
 #, kde-format
@@ -13111,24 +13096,24 @@ msgid ""
 "find the tracks that match best, but you may want to consider loosening the "
 "constraints to find more tracks."
 msgstr ""
-"Nav celiņu, kas atbilst visiem ierobežojumiem. Repertuāru ģenerators meklēs "
-"celiņus, kas atbilst vislabāk, bet jūs varat apsvērt iespēju atvieglināt "
-"ierobežojumus, lai atrastu vairāk celiņu."
+"Nav celiņu, kas atbilst visiem ierobežojumiem. Atskaņošanas sarakstu "
+"ģenerators meklēs celiņus, kas atbilst vislabāk, bet jūs varat apsvērt "
+"iespēju atvieglināt ierobežojumus, lai atrastu vairāk celiņu."
 
 #: playlistgenerator/Preset.cpp:44 playlistgenerator/Preset.cpp:57
 #, kde-format
 msgid "New playlist preset"
-msgstr "Jauns repertuāra regulējums"
+msgstr "Jauna atskaņošanas saraksta sagatave"
 
 #: playlistgenerator/Preset.cpp:47 playlistgenerator/Preset.cpp:69
 #, kde-format
 msgid "Unnamed playlist preset"
-msgstr "Nenosaukts repertuāra regulējums"
+msgstr "Nenosaukta atskaņošanas saraksta sagatave"
 
 #: playlistgenerator/Preset.cpp:131
 #, kde-format
 msgid "Generating a new playlist"
-msgstr "Ģenerē jaunu repertuāru"
+msgstr "Ģenerē jaunu atskaņošanas sarakstu"
 
 #: playlistgenerator/Preset.cpp:149
 #, kde-format
@@ -13137,9 +13122,10 @@ msgid ""
 "constraints.  If you are not satisfied with the results, try loosening or "
 "removing some constraints and then generating a new playlist."
 msgstr ""
-"Repertuāru ģenerators izveidoja repertuāru, kas neatbilst visiem jūsu "
-"ierobežojumiem. Ja neesat apmierināts ar rezultātiem, mēģiniet mīkstināt vai "
-"izņemt dažus ierobežojumus, un tad ģenerējiet jaunu repertuāru."
+"Atskaņošanas sarakstu ģenerators izveidoja atskaņošanas sarakstu, kas "
+"neatbilst visiem jūsu ierobežojumiem. Ja neesat apmierināts ar rezultātiem, "
+"mēģiniet mīkstināt vai noņemt dažus ierobežojumus, un tad ģenerējiet jaunu "
+"atskaņošanas sarakstu."
 
 #: playlistgenerator/PresetEditDialog.cpp:62
 #, kde-format
@@ -13157,7 +13143,7 @@ msgstr "Ierobežojuma grupa"
 #: playlistgenerator/PresetEditDialog.ui:15
 #, kde-format
 msgid "APG Preset Editor"
-msgstr "APG regulējumu redaktors"
+msgstr "APG sagatavju redaktors"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_Tree)
 #: playlistgenerator/PresetEditDialog.ui:23
@@ -13169,37 +13155,37 @@ msgstr "Ierobežojumu koks"
 #: playlistgenerator/PresetEditDialog.ui:41
 #, kde-format
 msgid "APG Preset Name"
-msgstr "APG regulējuma nosaukums:"
+msgstr "APG sagataves nosaukums"
 
 #: playlistgenerator/PresetModel.cpp:151
 #, kde-format
 msgid "Import preset"
-msgstr "Importēt regulējumu"
+msgstr "Importēt sagatavi"
 
 #: playlistgenerator/PresetModel.cpp:153
 #, kde-format
 msgid "Preset files"
-msgstr "Priekšiestatījumu datnes"
+msgstr "Sagatavju datnes"
 
 #: playlistgenerator/PresetModel.cpp:212
 #, kde-format
 msgid "Preset exported to %1"
-msgstr "Priekšiestatījums ir eksportēts uz „%1“"
+msgstr "Sagatave ir eksportēta uz „%1“"
 
 #: playlistgenerator/PresetModel.cpp:219
 #, kde-format
 msgid "Preset could not be exported to %1"
-msgstr "Priekšiestatījumu neizdevās eksportēt uz „%1“"
+msgstr "Sagatavi neizdevās eksportēt uz „%1“"
 
 #: playlistgenerator/PresetModel.cpp:237
 #, kde-format
 msgid "Presets could not be imported from %1"
-msgstr "Priekšiestatījumus neizdevās importēt no „%1“"
+msgstr "Sagataves neizdevās importēt no „%1“"
 
 #: playlistgenerator/PresetModel.cpp:244
 #, kde-format
 msgid "%1 could not be opened for preset import"
-msgstr "„%1“ neizdevās atvērt priekšiestatījumu importēšanai"
+msgstr "„%1“ neizdevās atvērt sagatavju importēšanai"
 
 #: playlistgenerator/PresetModel.cpp:249
 #, kde-format
@@ -13229,22 +13215,22 @@ msgstr "5. piemērs: 80 minūšu rokmūzikas, metāla un industriālās mūzikas
 #: playlistgenerator/PresetModel.cpp:293
 #, kde-format
 msgid "Export \"%1\" preset"
-msgstr "Eksportēt priekšiestatījumu „%1“"
+msgstr "Eksportēt sagatavi „%1“"
 
 #: playlistgenerator/PresetModel.cpp:295
 #, kde-format
 msgid "Preset files (*.xml)"
-msgstr "Priekšiestatījumu datnes (*.xml)"
+msgstr "Sagatavju datnes (*.xml)"
 
 #: playlistmanager/file/PlaylistFileProvider.cpp:92
 #, kde-format
 msgid "Playlist Files on Disk"
-msgstr "Priekšiestatījumu datnes diskā"
+msgstr "Atskaņošanas sarakstu datnes diskā"
 
 #: playlistmanager/file/PlaylistFileProvider.cpp:283
 #, kde-format
 msgid "The playlist file \"%1\" could not be loaded."
-msgstr "Neizdevās ielādēt priekšiestatījuma datni „%1“."
+msgstr "Neizdevās ielādēt atskaņošanas saraksta datni „%1“."
 
 #: playlistmanager/sql/SqlUserPlaylistProvider.cpp:273
 #, kde-format
@@ -13255,11 +13241,11 @@ msgid ""
 "operations with them may result in losing them. Perhaps you have started an "
 "older version of Amarok with a database written by newer version?"
 msgstr ""
-"Atrasta %1 repertuāra datubāzes shēma, bet šī „Amarok“ versija atbalsta "
-"tikai versiju %2 (un iepriekšējās versijas, sākot ar %2). „Amarok“ datubāzē "
-"saglabātie repertuāri, iespējams, nedarbosies, bet visas rakstīšanas "
-"darbības ar tiem var novest pie repertuāru zaudēšanas. Iespējams, ieslēdzāt "
-"vecāku „Amarok“ versiju, bet datubāzi ierakstījāt ar jaunāku?"
+"Atrasta atskaņošanas sarakstu datubāzes shēmas versija %1, bet šī „Amarok“ "
+"versija atbalsta tikai versiju %2 (un iepriekšējās versijas līdz %2). "
+"„Amarok“ datubāzē saglabātie atskaņošanas saraksti, iespējams, nedarbosies, "
+"un jebkuras rakstīšanas darbības ar tiem var izraisīt to zudumu. Varbūt esat "
+"palaidis vecāku „Amarok“ versiju ar datubāzi, ko rakstījusi jaunāka versija?"
 
 #: playlistmanager/sql/SqlUserPlaylistProvider.cpp:280
 #, kde-format
@@ -13267,7 +13253,7 @@ msgctxt ""
 "the user's 'database version' is newer and unsupported by this software "
 "version"
 msgid "Future version of Playlist Database?"
-msgstr "Repertuāra datubāzes nākotnes versija?"
+msgstr "Atskaņošanas saraksta datubāzes nākotnes versija?"
 
 #: playlistmanager/sql/SqlUserPlaylistProvider.h:44
 #, kde-format
@@ -13277,7 +13263,7 @@ msgstr "„Amarok“ datubāze"
 #: playlistmanager/sql/SqlUserPlaylistProvider.h:45
 #, kde-format
 msgid "Local playlists stored in the database"
-msgstr "Lokālie repertuāri, kas glabājas datubāzē"
+msgstr "Lokālie atskaņošanas saraksti, kas glabājas datubāzē"
 
 #: playlistmanager/SyncedPlaylist.cpp:43 playlistmanager/SyncedPlaylist.cpp:51
 #, kde-format
@@ -13324,8 +13310,8 @@ msgid ""
 "\n"
 "%2"
 msgstr ""
-"Kolekcijas skenēšanu nācās pārtraukt. Skenēšanas laikā gadījās pārāk daudz "
-"(%1) kļūdu. Kļūdas izraisīja šādas datnes:\n"
+"Kolekcijas skenēšanu nācās pārtraukt. Skenēšanas laikā notika pārāk daudz "
+"(%1) avāriju. Avārijas izraisīja šādas datnes:\n"
 "\n"
 "%2"
 
@@ -13423,7 +13409,7 @@ msgstr "Nedzēst"
 #: scripting/scriptconsole/ScriptConsole.cpp:500
 #, kde-format
 msgid "Are you absolutely certain?"
-msgstr "Vai droši zināt?"
+msgstr "Vai tiešām to vēlaties?"
 
 #: scripting/scriptengine/AmarokScript.cpp:68
 #: scripting/scriptengine/AmarokScript.cpp:72
@@ -13464,9 +13450,9 @@ msgid ""
 "The script %1 uses deprecated scripting API calls. Please contact the script "
 "authors, %2, and ask them to upgrade it before the next Amarok release."
 msgstr ""
-"Skripts „%1“ izmanto novecojušus API izsaukumus. Sazinieties ar skripta "
-"autoriem, %2, un viņiem palūdziet skriptu atjaunināt līdz nākamajai „Amarok“ "
-"versijai"
+"Skripts „%1“ izmanto novecojušus skriptēšanas API izsaukumus. Sazinieties ar "
+"skripta autoriem, %2, un palūdziet viņiem skriptu atjaunināt līdz nākamajai "
+"„Amarok“ versijai."
 
 #: scripting/scriptmanager/ScriptManager.cpp:276
 #, kde-format
@@ -13485,7 +13471,7 @@ msgstr "Pievienot jaunu „Ampache“ serveri"
 #: services/ampache/AddServerDialog.cpp:83
 #, kde-format
 msgid "Successfully connected"
-msgstr "Veiksmīgi pieslēdzies"
+msgstr "Savienojums izveidots"
 
 #: services/ampache/AddServerDialog.cpp:88
 #, kde-format
@@ -13545,7 +13531,7 @@ msgstr "„Ampache“ serveris %1"
 #: services/ampache/LastfmInfoParser.cpp:66
 #, kde-format
 msgid "Updated: %1"
-msgstr "Atjaunināt: %1"
+msgstr "Atjaunināts: %1"
 
 #: services/ampache/LastfmInfoParser.cpp:68
 #, kde-format
@@ -13595,13 +13581,12 @@ msgstr ""
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
 "\">\n"
 "p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:10pt; "
-"font-weight:400; font-style:normal;\">\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\"><a href=\"https://shop."
-"mp3tunes.com/myaccount/registration/\"><span style=\" text-decoration: "
-"underline; color:#0057ae;\">Reģistrēties „gpodder.net“ servisam</span></a></"
-"p></body></html>"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><a href=\"http://www."
+"gpodder.net/register/\"><span style=\" text-decoration: underline; color:"
+"#0057ae;\">Reģistrēties „gpodder.net“</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, testLogin)
 #: services/gpodder/GpodderConfigWidget.ui:91
@@ -13612,7 +13597,7 @@ msgstr ""
 #: services/gpodder/GpodderServiceSettings.cpp:248
 #, kde-format
 msgid "&Test Login"
-msgstr "&Pārbaudīt ierakstīšanos"
+msgstr "&Pārbaudīt pierakstīšanos"
 
 #: services/gpodder/GpodderProvider.cpp:292
 #, kde-format
@@ -13636,20 +13621,20 @@ msgid ""
 "GPodder Service failed to get data from the server. Will retry in 10 "
 "seconds..."
 msgstr ""
-"„GPodder“ servisam neizdevās saņemt datus no servera. Mēģinās vēlreiz pēc 10 "
-"sekundēm..."
+"„GPodder“ pakalpojumam neizdevās saņemt datus no servera. Mēģinās vēlreiz "
+"pēc 10 sekundēm…"
 
 #: services/gpodder/GpodderService.cpp:116
 #, kde-format
 msgid "gpodder.net: Podcast Directory Service"
-msgstr "„gpodder.net“: raidierakstu kataloga serviss"
+msgstr "„gpodder.net“: raidierakstu kataloga pakalpojums"
 
 #: services/gpodder/GpodderService.cpp:119
 #, kde-format
 msgid "gpodder.net is an online Podcast Directory & Synchonisation Service."
 msgstr ""
 "„gpodder.net“ ir tiešsaistes raidierakstu kataloga un sinhronizācijas "
-"serviss."
+"pakalpojums."
 
 #: services/gpodder/GpodderService.cpp:225
 #: services/opmldirectory/OpmlDirectoryService.cpp:130
@@ -13660,7 +13645,7 @@ msgstr "Abonēt"
 #: services/gpodder/GpodderServiceConfig.cpp:156
 #, kde-format
 msgid "gpodder.net credentials"
-msgstr "„gpodder.net“ ierakstīšanās dati"
+msgstr "„gpodder.net“ pierakstīšanās dati"
 
 #: services/gpodder/GpodderServiceConfig.cpp:157
 #, kde-format
@@ -13669,12 +13654,12 @@ msgid ""
 "credentials in plaintext?"
 msgstr ""
 "Nav atrasts strādājošs „KWallet“. Vai vēlaties, lai „Amarok“ saglabā "
-"„gpodder.net“ paroli atklātā tekstā?"
+"„gpodder.net“ pierakstīšanās datus atklātā tekstā?"
 
 #: services/gpodder/GpodderServiceSettings.cpp:94
 #, kde-format
 msgid "Testing..."
-msgstr "Testē..."
+msgstr "Testē…"
 
 #: services/gpodder/GpodderServiceSettings.cpp:111
 #, kde-format
@@ -13728,7 +13713,7 @@ msgstr ""
 #: services/jamendo/JamendoInfoParser.cpp:77
 #, kde-format
 msgid "No description available..."
-msgstr "Apraksts nav piejams..."
+msgstr "Apraksts nav pieejams…"
 
 #: services/jamendo/JamendoInfoParser.cpp:61
 #: services/jamendo/JamendoInfoParser.cpp:93
@@ -13796,7 +13781,7 @@ msgstr "Žanrs / izpildītājs / albums"
 #: services/jamendo/JamendoService.cpp:194
 #, kde-format
 msgid "Downloading Jamendo.com database..."
-msgstr "Ielādē „Jamendo.com“ datubāzi..."
+msgstr "Lejupielādē „Jamendo.com“ datubāzi…"
 
 #: services/jamendo/JamendoService.cpp:216
 #, kde-format
@@ -13892,7 +13877,7 @@ msgid ""
 "The \"WeeklyTop\" bias adds tracks that are in the weekly top chart of Last."
 "fm."
 msgstr ""
-"Nosliece „Nedēļās populārākais“ pievieno celiņus, kas atrodas „Last.fm“ "
+"Nosliece „Nedēļas populārākais“ pievieno celiņus, kas atrodas „Last.fm“ "
 "nedēļas populārāko tabulā."
 
 #: services/lastfm/biases/WeeklyTopBias.cpp:123
@@ -13944,7 +13929,7 @@ msgstr "Nav savienots"
 #: services/lastfm/LastFmConfigWidget.ui:84
 #, kde-format
 msgid "<a href=\"https://www.last.fm/join\">Sign up to Last.fm</a>"
-msgstr "<a href=\"https://www.last.fm/join\">Ierakstīties „Last.fm“</a>"
+msgstr "<a href=\"https://www.last.fm/join\">Reģistrēties „Last.fm“</a>"
 
 #. i18n: ectx: property (text), widget (QPushButton, disconnectAccount)
 #: services/lastfm/LastFmConfigWidget.ui:97
@@ -13995,10 +13980,10 @@ msgid ""
 "track tags like artist, album and title. Check this to be notified when this "
 "happens and what the autocorrection was</html>"
 msgstr ""
-"<html>Nosūtot celiņu atskaņojumus uz „Last.fm“, programma automātiski "
-"izlabos birkās biežāk sastopamās kļūdas, piemēram, izpildītāju, albumu un "
-"nosaukumu. Atzīmējiet šo, lai jūs informētu, kad tas notiek un kāds labojums "
-"ir veikts</html>"
+"<html>Kad celiņu atskaņojumi tiek nosūtīti, „Last.fm“ automātiski izlabo "
+"birkās biežāk sastopamās kļūdas, piemēram, izpildītāju, albumu un nosaukumu. "
+"Atzīmējiet šo, lai jūs informētu, kad tas notiek un kāds labojums ir veikts</"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AnnounceCorrections)
 #: services/lastfm/LastFmConfigWidget.ui:149
@@ -14035,7 +14020,7 @@ msgstr ""
 #: services/lastfm/LastFmService.cpp:100
 #, kde-format
 msgid "Last.fm: The social music revolution"
-msgstr "„Last.fm“: sociālā mūzikas revolūcija."
+msgstr "„Last.fm“: sociālā mūzikas revolūcija"
 
 #: services/lastfm/LastFmService.cpp:102
 #, kde-format
@@ -14099,7 +14084,7 @@ msgstr "Draugu personīgais radio"
 #: services/lastfm/LastFmServiceConfig.cpp:138
 #, kde-format
 msgid "Failed to open KDE Wallet to read Last.fm credentials"
-msgstr "Neizdevās atvērt KDE maku, lai nolasītu „Last.fm“ ierakstīšanās datus"
+msgstr "Neizdevās atvērt KDE maku, lai nolasītu „Last.fm“ pierakstīšanās datus"
 
 #: services/lastfm/LastFmServiceConfig.cpp:155
 #, kde-format
@@ -14144,7 +14129,7 @@ msgstr "Atver „Last.fm“ lapu"
 #, kde-format
 msgctxt "Pushbutton to complete Last.fm authentication process"
 msgid "Finish connecting account"
-msgstr "Pabeidz konta savienošanu"
+msgstr "Pabeigt konta savienošanu"
 
 #: services/lastfm/LastFmServiceSettings.cpp:188
 #, kde-format
@@ -14225,7 +14210,7 @@ msgstr "Aizliegt šo celiņu"
 #: services/lastfm/meta/LastFmMeta.cpp:86
 #, kde-format
 msgid "Last.fm: &Skip"
-msgstr "Last.fm: i&zlaist"
+msgstr "„Last.fm“: i&zlaist"
 
 #: services/lastfm/meta/LastFmMeta.cpp:87
 #, kde-format
@@ -14300,7 +14285,7 @@ msgstr "Izpildītāja radio"
 #: services/lastfm/meta/LastFmMeta.cpp:427
 #, kde-format
 msgid "Last.fm is cool..."
-msgstr "„Last.fm“ ir foršs..."
+msgstr "„Last.fm“ ir foršs…"
 
 #: services/lastfm/meta/LastFmMultiPlayableCapability.cpp:98
 #, kde-format
@@ -14381,12 +14366,12 @@ msgstr ""
 #: services/magnatune/MagnatuneAlbumDownloader.cpp:109
 #, kde-format
 msgid "Uncompressing Magnatune.com download..."
-msgstr "Atspiež „Magnatune.com“ lejupielādi..."
+msgstr "Atspiež „Magnatune.com“ lejupielādi…"
 
 #: services/magnatune/MagnatuneAlbumDownloader.cpp:133
 #, kde-format
 msgid "Adding album cover to collection"
-msgstr "Pievieno kolekcijai albuma vāciņu"
+msgstr "Pievieno kolekcijai albuma vāku"
 
 #: services/magnatune/MagnatuneCollectionLocation.cpp:41
 #, kde-format
@@ -14402,9 +14387,10 @@ msgid ""
 "buy using Amarok, you support the Amarok project with 10%."
 msgstr ""
 "Celiņi, ko grasāties kopēt, ir „Magnatune.com“ priekšskatījuma straumes. Lai "
-"iegūtu labāku kvalitāti un no reklāmām brīvas straumes,  nopērciet albuma "
-"lejupielādi. Atcerieties, ka pērkot no „Magnatune“ autors saņem 50%. Ja "
-"pērkat izmantojot Amarok, 10% nonāk „Amarok“ izstrādātājiem."
+"iegūtu labāku kvalitāti un straumes bez reklāmām, apsveriet iespēju nopirkt "
+"albuma lejupielādi. Atcerieties, ka, pērkot no „Magnatune“, izpildītājs "
+"saņem 50%. Turklāt, ja pērkat, izmantojot „Amarok“, jūs atbalstāt „Amarok“ "
+"projektu ar 10%."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: services/magnatune/MagnatuneConfigWidget.ui:17
@@ -14443,8 +14429,8 @@ msgid ""
 "Enter your e-mail here to be able to redownload any previous purchase from "
 "Magnatune directly from within Amarok."
 msgstr ""
-"Norādiet savu e-pasta adresi, lai varētu atkārtoti ielādēt agrāk veiktus "
-"„Magnatune“ pirkumus šeit pat no „Amarok“."
+"Norādiet savu e-pasta adresi, lai varētu atkārtoti lejupielādēt agrāk "
+"veiktus „Magnatune“ pirkumus šeit pat no „Amarok“."
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: services/magnatune/MagnatuneConfigWidget.ui:59
@@ -14518,8 +14504,8 @@ msgstr ""
 "font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
-"family:'Sans Serif';\">Vairāk informācijas par „Magnatune.com“ biedriem un "
-"kā par to kļūt meklējiet </span><a href=\"http://magnatune.com/compare_plans?"
+"family:'Sans Serif';\">Lai uzzinātu vairāk par „Magnatune.com“ dalību un "
+"pieteiktos, apmeklējiet  </span><a href=\"http://magnatune.com/compare_plans?"
 "referal_id=amarok\"><span style=\" font-family:'Sans Serif'; text-"
 "decoration: underline; color:#0000ff;\">http://magnatune.com/compare_plans</"
 "span></a></p></body></html>"
@@ -14534,7 +14520,7 @@ msgstr "Straumes opcijas"
 #: services/magnatune/MagnatuneConfigWidget.ui:189
 #, kde-format
 msgid "Preview stream type:"
-msgstr "Priekšskatīt straumes tipu:"
+msgstr "Priekšskatījuma straumes tips:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, streamTypeComboBox)
 #: services/magnatune/MagnatuneConfigWidget.ui:197
@@ -14603,7 +14589,7 @@ msgstr "&Lejupielādēt"
 #: services/magnatune/MagnatuneDownloadHandler.cpp:83
 #, kde-format
 msgid "Processing download"
-msgstr "Lejupielādē"
+msgstr "Apstrādā lejupielādi"
 
 #: services/magnatune/MagnatuneDownloadHandler.cpp:148
 #, kde-format
@@ -14611,7 +14597,7 @@ msgid ""
 "There seems to be an error in the supplied membership information. Please "
 "correct this and try again."
 msgstr ""
-"Ievadītajā biedra informācija ir kļūda. Izlabojiet un mēģiniet vēlreiz."
+"Ievadītajā biedra informācijā ir kļūda. Izlabojiet un mēģiniet vēlreiz."
 
 #: services/magnatune/MagnatuneDownloadHandler.cpp:148
 #, kde-format
@@ -14627,7 +14613,7 @@ msgid ""
 "Username: %3\n"
 "Password: %4\n"
 msgstr ""
-"Atkārtoti ielādēt iepriekš iegādātu albumu „%1“, ko izpilda „%2“, no "
+"Iepriekš iegādāta albuma „%1“, ko izpilda „%2“, atkārtota lejupielāde no "
 "„Magnatune.com“.\n"
 "\n"
 "Lietotājvārds: %3\n"
@@ -14636,7 +14622,7 @@ msgstr ""
 #: services/magnatune/MagnatuneInfoParser.cpp:32
 #, kde-format
 msgid "Loading artist info..."
-msgstr "Ielādē izpildītāja informāciju..."
+msgstr "Ielādē izpildītāja informāciju…"
 
 #: services/magnatune/MagnatuneInfoParser.cpp:42
 #, kde-format
@@ -14646,7 +14632,7 @@ msgstr "Ielādē informāciju par „%1“"
 #: services/magnatune/MagnatuneInfoParser.cpp:51
 #, kde-format
 msgid "Loading album info..."
-msgstr "Ielādē albuma informāciju..."
+msgstr "Ielādē albuma informāciju…"
 
 #. i18n( "Genre: ");// + magnatuneAlbum->
 #: services/magnatune/MagnatuneInfoParser.cpp:73
@@ -14667,7 +14653,7 @@ msgstr "No „Magnatune.com“"
 #: services/magnatune/MagnatuneInfoParser.cpp:164
 #, kde-format
 msgid "Loading Magnatune.com frontpage..."
-msgstr "Ielādē „Magnatune.com“ sākuma lapu..."
+msgstr "Ielādē „Magnatune.com“ sākuma lapu…"
 
 #: services/magnatune/MagnatuneInfoParser.cpp:167
 #, kde-format
@@ -14678,20 +14664,20 @@ msgstr "Ielādē „Magnatune.com“ sākuma lapu"
 #: services/magnatune/MagnatuneInfoParser.cpp:192
 #, kde-format
 msgid "Loading your Magnatune.com favorites page..."
-msgstr "Ielādē jūsu „Magnatune.com“ iecienīto lapu..."
+msgstr "Ielādē jūsu „Magnatune.com“ iecienīto lapu…"
 
 #: services/magnatune/MagnatuneInfoParser.cpp:203
 #: services/magnatune/MagnatuneInfoParser.cpp:217
 #, kde-format
 msgid "Loading your personal Magnatune.com recommendations page..."
-msgstr "Ielādē jūsu „Magnatune.com“ personīgo rekomendāciju lapu..."
+msgstr "Ielādē jūsu „Magnatune.com“ personīgo ieteikumu lapu…"
 
 #: services/magnatune/MagnatuneMeta.cpp:214
 #, kde-format
 msgid "The non evil record label that is fair to artists and customers alike"
 msgstr ""
-"Ne ļauna ierakstu kompānija, kas ir godīga gan pret klientiem, gan "
-"izpildītājiem."
+"Neļaunā ierakstu kompānija, kas ir godīga gan pret izpildītājiem, gan "
+"klientiem"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: services/magnatune/MagnatuneNeedUpdateWidget.ui:39
@@ -14717,9 +14703,9 @@ msgid ""
 "and download them automatically. You can always disable this option later in "
 "Magnatune service configuration."
 msgstr ""
-"Ja ieslēgsiet sekojošo opciju, „Amarok“ pārbaudīs, vai nav pieejami "
-"„Magnatune“ atjauninājumi, un tos automātiski lejupielādēs. „Magnatune“ "
-"servisa konfigurācijā vienmēr varat šo opciju izslēgt."
+"Ja ieslēgsiet šo opciju, „Amarok“ pārbaudīs, vai nav pieejami „Magnatune“ "
+"atjauninājumi, un tos automātiski lejupielādēs. Šo opciju vienmēr varat "
+"izslēgt „Magnatune“ pakalpojuma konfigurācijā."
 
 #. i18n: ectx: property (text), widget (QPushButton, update)
 #: services/magnatune/MagnatuneNeedUpdateWidget.ui:69
@@ -14760,7 +14746,7 @@ msgstr "Ielādē sarakstu ar iepriekš veiktajiem „Magnatune.com“ pirkumiem"
 #: services/magnatune/MagnatuneSignupDialogBase.ui:14
 #, kde-format
 msgid "Magnatune.com member signup"
-msgstr "„Magnatune.com“ biedra ierakstīšanās"
+msgstr "„Magnatune.com“ biedra reģistrēšanās"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: services/magnatune/MagnatuneSignupDialogBase.ui:32
@@ -14820,14 +14806,14 @@ msgstr ""
 "com“ biedru, iegūsiet neierobežotu lejupielāžu piekļuvi un varēsiet "
 "lejupielādēt jebkuru albumu no „Amarok“ ar vienu peles klikšķi. Ja "
 "pievienosieties, varēsiet arī bez reklāmām klausīties visus straumētos "
-"celiņus no „Magnatune.com“</p>\n"
+"celiņus no „Magnatune.com“.</p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Amarok komanda saņem 10% "
+"right:0px; -qt-block-indent:0; text-indent:0px;\">„Amarok“ komanda saņem 10% "
 "no jūsu sākotnējās biedra maksas, tādējādi pievienojoties jūs arī "
-"atbalstīsiet Amarok izstrādi.</p>\n"
+"atbalstīsiet „Amarok“ izstrādi.</p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p>\n"
@@ -14840,16 +14826,16 @@ msgstr ""
 "p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Lai uzzinātu vairāk par "
-"Magnatune.com dalību vai pieteiktos, noklikšķiniet šeit: <a href=\"http://"
+"„Magnatune.com“ dalību vai pieteiktos, noklikšķiniet šeit: <a href=\"http://"
 "magnatune.com/downloads?referal_id=amarok\"><span style=\" text-decoration: "
-"underline; color:#0057ae;\">Dalības info</span></a> </p>\n"
+"underline; color:#0057ae;\">Informācija par dalību</span></a> </p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
 "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
 "p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Pēc pievienošanās "
-"dodieties uz Magnatune konfigurāciju \"Iestatījumi->Konfigurēt Amarok-"
-">Spraudņi\" un ievadiet savu biedra informāciju. </p></body></html>"
+"dodieties uz „Magnatune“ konfigurāciju „Iestatījumi->Konfigurēt Amarok-"
+">Spraudņi“ un ievadiet savu biedra informāciju. </p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, closeButton)
 #: services/magnatune/MagnatuneSignupDialogBase.ui:45
@@ -14871,7 +14857,7 @@ msgid ""
 "commission. Magnatune.com also offers \"all you can eat\" memberships that "
 "lets you download as much of their music as you like."
 msgstr ""
-"„Magnatune.com“ ir savādāka ierakstu sabiedrība ar moto „Mēs neesam ļauni!“. "
+"„Magnatune.com“ ir citāda ierakstu sabiedrība ar moto „Mēs neesam ļauni!“. "
 "50% no katra pirkuma nonāk tieši izpildītāja kabatā, bet, ja iegādāsieties "
 "albumu caur „Amarok“, „Amarok“ projekts saņems 10% lielu komisijas maksu. "
 "„Magnatune.com“ piedāvā arī „ņemiet, cik varat“ abonementu, kas ļauj "
@@ -14900,17 +14886,17 @@ msgstr "Rīki"
 #: services/magnatune/MagnatuneStore.cpp:270
 #, kde-format
 msgid "Download Album"
-msgstr "Ielādēt albumu"
+msgstr "Lejupielādēt albumu"
 
 #: services/magnatune/MagnatuneStore.cpp:277
 #, kde-format
 msgid "Signup"
-msgstr "Ierakstīties"
+msgstr "Reģistrēties"
 
 #: services/magnatune/MagnatuneStore.cpp:328
 #, kde-format
 msgid "Downloading Magnatune.com database..."
-msgstr "Ielādē „Magnatune.com“ datubāzi..."
+msgstr "Lejupielādē „Magnatune.com“ datubāzi…"
 
 #: services/magnatune/MagnatuneStore.cpp:357
 #, kde-format
@@ -14928,9 +14914,9 @@ msgid ""
 msgstr ""
 "„Magnatune.com“ pakalpojums pieņem šādus ziņojumus: \n"
 "\n"
-"\t„addMoodyTracks“ noskaņojums skaits: Pievieno repertuāram norādītu skaitu "
-"nejaušu celiņu ar norādīto noskaņojumu. Noskaņojuma argumentā esošajām "
-"atstarpēm jābūt izietām ar &#37;20"
+"\t„addMoodyTracks“ noskaņojums skaits: Pievieno atskaņošanas sarakstam "
+"norādītu skaitu nejaušu celiņu ar norādīto noskaņojumu. Noskaņojuma "
+"argumentā esošajām atstarpēm jābūt aizstātām ar &#37;20"
 
 #: services/magnatune/MagnatuneStore.cpp:631
 #, kde-format
@@ -15050,13 +15036,13 @@ msgstr "Autentificēšanai izmantojamais e-pasts."
 #: services/mp3tunes/harmonydaemon/main.cpp:50
 #, kde-format
 msgid "The pin to be used for authentication."
-msgstr "Autentificēšanai izmantojamai PIN kods."
+msgstr "Autentificēšanai izmantojamais PIN kods."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: services/mp3tunes/Mp3tunesConfigWidget.ui:16
 #, kde-format
 msgid "MP3tunes Login"
-msgstr "„MP3tunes“ ierakstīšanās"
+msgstr "„MP3tunes“ pierakstīšanās"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: services/mp3tunes/Mp3tunesConfigWidget.ui:22
@@ -15147,12 +15133,12 @@ msgid ""
 "mp3tunes.com"
 msgstr ""
 "Tiešsaistes mūzikas skapītis, kurā varat droši glabāt savu mūziku un tai "
-"piekļūt: „http:// mp3tunes.com“"
+"piekļūt: http://mp3tunes.com"
 
 #: services/mp3tunes/Mp3tunesService.cpp:108
 #, kde-format
 msgid "The MP3tunes Locker: Your Music Everywhere!"
-msgstr "„MP3tunes“ skapītis: Jūsu mūzika visur!"
+msgstr "„MP3tunes“ skapītis: jūsu mūzika visur!"
 
 #: services/mp3tunes/Mp3tunesService.cpp:221
 #, kde-format
@@ -15188,7 +15174,7 @@ msgstr "„MP3tunes Harmony“: gaida PIN ievadi"
 #: services/mp3tunes/Mp3tunesService.cpp:331
 #, kde-format
 msgid "MP3tunes Harmony: Successfully Connected"
-msgstr "„MP3tunes Harmony“: veiksmīgi pieslēdzies"
+msgstr "„MP3tunes Harmony“: savienojums izveidots"
 
 #: services/mp3tunes/Mp3tunesService.cpp:346
 #, kde-format
@@ -15197,13 +15183,13 @@ msgid ""
 "%1"
 msgstr ""
 "„MP3tunes Harmony“ kļūda\n"
-" %1"
+"%1"
 
 #: services/mp3tunes/Mp3tunesServiceCollection.cpp:60
 #: services/mp3tunes/Mp3tunesServiceCollectionLocation.cpp:44
 #, kde-format
 msgid "MP3tunes Locker"
-msgstr "„Mp3tunes“ skapītis"
+msgstr "„MP3tunes“ skapītis"
 
 #: services/mp3tunes/Mp3tunesServiceCollectionLocation.cpp:78
 #, kde-format
@@ -15211,8 +15197,8 @@ msgid ""
 "Only the following types of tracks can be uploaded to MP3tunes: mp3, mp4, "
 "m4a, m4p, aac, wma, and ogg. "
 msgstr ""
-"Uz „MP3tunes“ varat augšupielādēt tikai šādus datņu formātus: mp3, mp4, "
-"mp4a, m4p, aac, wma un ogg."
+"Uz „MP3tunes“ var augšupielādēt tikai šādu tipu celiņus: mp3, mp4, m4a, m4p, "
+"aac, wma un ogg. "
 
 #: services/mp3tunes/Mp3tunesWorkers.cpp:344
 #, kde-format
@@ -15239,7 +15225,7 @@ msgstr "Ja atstāts tukšs, tiks izmantots nosaukums no OPML."
 #: services/opmldirectory/OpmlDirectoryInfoParser.cpp:57
 #, kde-format
 msgid "Loading Podcast Info..."
-msgstr "Ielādē raidieraksta informāciju..."
+msgstr "Ielādē raidieraksta informāciju…"
 
 #: services/opmldirectory/OpmlDirectoryInfoParser.cpp:67
 #, kde-format
@@ -15293,7 +15279,7 @@ msgstr "Pievienot sarakstam OPML datni."
 #: services/scriptable/ScriptableServiceInfoParser.cpp:88
 #, kde-format
 msgid "Loading info..."
-msgstr "Ielādē informāciju..."
+msgstr "Ielādē informāciju…"
 
 #: services/ServiceBase.cpp:337
 #, kde-format
@@ -15319,7 +15305,7 @@ msgstr "Šobrīd nav ielādēts neviens pakalpojums ar nosaukumu „%1“"
 #: statsyncing/Config.cpp:100
 #, kde-format
 msgid "This collection is currently offline"
-msgstr "Šī kolekcija šobrīd ir nesaistē"
+msgstr "Šī kolekcija šobrīd ir bezsaistē"
 
 #: statsyncing/Controller.cpp:112
 #, kde-format
@@ -15409,7 +15395,7 @@ msgid ""
 "Can match tracks by: %1\n"
 "Can synchronize: %2"
 msgstr ""
-"Meklēt sakritības celiņiem pēc %1\n"
+"Var atrast celiņu atbilstības pēc: %1\n"
 "Var sinhronizēt: %2"
 
 #: statsyncing/Process.cpp:48
@@ -15515,7 +15501,7 @@ msgstr[2] ""
 #: statsyncing/ui/MatchedTracksPage.cpp:135
 #, kde-format
 msgid "Configure Synchronization..."
-msgstr "Konfigurēt sinhronizāciju..."
+msgstr "Konfigurēt sinhronizāciju…"
 
 #: statsyncing/ui/ChooseProvidersPage.cpp:146
 #, kde-format
@@ -15563,7 +15549,7 @@ msgid ""
 msgstr ""
 "<span style=\"color:red; font-weight:bold;\">Svarīgi:</span> pirms celiņu "
 "sinhronizācijas ar datnē balstītu mērķi pārliecinieties, ka datubāzes datni "
-"šobrīd jau kāda programma neizmanto!"
+"šobrīd jau kāda lietotne neizmanto!"
 
 #: statsyncing/ui/CreateProviderDialog.cpp:60
 #, kde-format
@@ -15620,7 +15606,7 @@ msgstr "Sakļaut neatjauninātos"
 #: statsyncing/ui/MatchedTracksPage.cpp:186
 #, kde-format
 msgid "Reset All Ratings to Undecided"
-msgstr "Atstatīt visus vērtējumus uz „neizlemts“"
+msgstr "Atiestatīt visus vērtējumus uz „neizlemts“"
 
 #: statsyncing/ui/MatchedTracksPage.cpp:194
 #, kde-format
@@ -15637,7 +15623,7 @@ msgstr "Izlaist etiķetes no „%1“"
 #: statsyncing/ui/MatchedTracksPage.cpp:202
 #, kde-format
 msgid "Reset All Labels to Undecided (Don't Synchronize Them)"
-msgstr "Atstatīt visas etiķetes uz „neizlemts“ (nesinhronizēt tās)"
+msgstr "Atiestatīt visas etiķetes uz „neizlemts“ (nesinhronizēt tās)"
 
 #: statsyncing/ui/MatchedTracksPage.cpp:228
 #, kde-format
@@ -15662,7 +15648,7 @@ msgstr "Nav celiņu ar konfliktiem"
 #: statsyncing/ui/MatchedTracksPage.cpp:245
 #, kde-format
 msgid "There are no tracks going to be updated"
-msgstr "Neviens celiņš nav atjaunināts"
+msgstr "Nav celiņu, kas tiks atjaunināti"
 
 #: statsyncing/ui/MatchedTracksPage.cpp:272
 #, kde-format
@@ -15711,7 +15697,7 @@ msgstr "Atbilstīgie celiņi"
 #: statsyncing/ui/MatchedTracksPage.ui:216
 #, kde-format
 msgid "Filter Tracks..."
-msgstr "Filtrēt celiņus..."
+msgstr "Filtrēt celiņus…"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchedRatingsButton)
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchedLabelsButton)
@@ -15755,7 +15741,7 @@ msgstr "Izlaistie celiņi"
 #: statsyncing/ui/MatchedTracksPage.ui:267
 #, kde-format
 msgid "Scrobbling"
-msgstr "Atskaņošanu nosūtīšana"
+msgstr "Atskaņojumu nosūtīšana"
 
 #: statusbar/CompoundProgressBar.cpp:65 statusbar/CompoundProgressBar.cpp:194
 #: statusbar/ProgressBar.cpp:48
@@ -15781,7 +15767,7 @@ msgstr "Galvenā rīkjosla"
 #: toolbar/MainToolbar.cpp:84
 #, kde-format
 msgid "Rediscover Your Music"
-msgstr "Atklāj savu mūziku no jauna"
+msgstr "Atklājiet savu mūziku no jauna"
 
 #: toolbar/SlimToolbar.cpp:36
 #, kde-format
@@ -15820,7 +15806,7 @@ msgid ""
 msgstr ""
 "Kopēšanas laikā varat ar kodētāju (kodeku) pārkodēt savas mūzikas datnes "
 "citā formātā. To varat darīt, lai ietaupītu vietu vai lai datnes varētu "
-"atpazīt pārnēsājamais mūzikas atskaņotājs vai kāda programma."
+"atpazīt pārnēsājamais mūzikas atskaņotājs vai kāda lietotne."
 
 #: transcoding/TranscodingAssistantDialog.cpp:70
 #, kde-format
@@ -15843,8 +15829,8 @@ msgid ""
 msgstr ""
 "Pārvietošanas laikā varat ar kodētāju (kodeku) pārkodēt savas mūzikas datnes "
 "citā formātā. To varat darīt, lai ietaupītu vietu vai lai datnes varētu "
-"atpazīt pārnēsājamais mūzikas atskaņotājs vai kāda programma. Tikai "
-"veiksmīgi pārkodētas datnes tiks dzēstas no to oriģinālās atrašanās vietas."
+"atpazīt pārnēsājamais mūzikas atskaņotājs vai kāda lietotne. Tikai veiksmīgi "
+"pārkodētas datnes tiks dzēstas no to oriģinālās atrašanās vietas."
 
 #: transcoding/TranscodingAssistantDialog.cpp:81
 #, kde-format
@@ -15898,7 +15884,7 @@ msgid ""
 "collection"
 msgstr ""
 "Pārkodēt celiņus tikai vajadzības gadījumā, lai būtu iespējama to "
-"atskaņošana mērķa kolekcijā"
+"atskaņošana galamērķa kolekcijā"
 
 #. i18n: ectx: property (text), widget (QRadioButton, transcodeOnlyIfNeededRadioButton)
 #: transcoding/TranscodingAssistantDialog.ui:242
@@ -15912,13 +15898,13 @@ msgstr "Pārkodēt tikai, kad vajadzīgs atskaņošanai"
 #: transcoding/TranscodingAssistantDialog.ui:252
 #, kde-format
 msgid "Transcode only when source and destination file formats different"
-msgstr "Pārkodēt tikai, kad avota un mērķa datņu formāti atšķiras"
+msgstr "Pārkodēt tikai, kad avota un galamērķa datņu formāti atšķiras"
 
 #. i18n: ectx: property (text), widget (QRadioButton, transcodeUnlessSameTypeRadioButton)
 #: transcoding/TranscodingAssistantDialog.ui:255
 #, kde-format
 msgid "Transcode only when source and destination formats are different"
-msgstr "Pārkodēt tikai, kad avota un mērķa datņu formāti atšķiras"
+msgstr "Pārkodēt tikai, kad avota un galamērķa formāti atšķiras"
 
 #. i18n: ectx: property (text), widget (QLabel, encoderNotFoundLabel)
 #: transcoding/TranscodingAssistantDialog.ui:265
@@ -15930,11 +15916,11 @@ msgid ""
 "for the next time</i> option in order to skip this dialog for future "
 "transfers."
 msgstr ""
-"<b>Piezīme:</b> nav pieejams neviens kodētājs. Ja vēlaties transkodēt "
-"celiņus, instalējiet <i>ffmpeg</i> vai <i>libav</i> pakotni (ar <i>ffmpeg</"
-"i> ietinumu, kas nodrošina attiecīgos kodētājus. Pretējā gadījumā varat "
-"atzīmēt <i>Atcerēties šo izvēli nākamajai reizei</i> opciju, lai programma "
-"turpmāk vairs nerādītu šo lodziņu."
+"<b>Piezīme:</b> nav pieejams neviens kodētājs. Ja vēlaties pārkodēt celiņus, "
+"instalējiet <i>ffmpeg</i> vai <i>libav</i> pakotni (ar <i>ffmpeg</i> "
+"ietinēju) ar atbilstošiem kodētājiem. Pretējā gadījumā varat atzīmēt opciju "
+"<i>Turpmāk atcerēties šo izvēli</i>, lai turpmākajās pārsūtīšanās šis "
+"dialoglodziņš netiktu rādīts."
 
 #. i18n: ectx: property (text), widget (QCheckBox, rememberCheckBox)
 #: transcoding/TranscodingAssistantDialog.ui:275
@@ -15948,7 +15934,7 @@ msgid ""
 "In order to configure the parameters of the transcoding operation, please "
 "pick an encoder from the list."
 msgstr ""
-"Lai konfigurētu kodēšanas parametrus, no saraksta izvēlieties kodētāju."
+"Lai konfigurētu pārkodēšanas parametrus, no saraksta izvēlieties kodētāju."
 
 #: transcoding/TranscodingPropertySliderWidget.cpp:99
 #, kde-format
@@ -15958,7 +15944,7 @@ msgstr " (ieteicams)"
 #: transcoding/TranscodingSelectConfigWidget.cpp:36
 #, kde-format
 msgid "Ask before each transfer"
-msgstr "Jautāt pirms katras pārvietošanas"
+msgstr "Jautāt pirms katras pārsūtīšanas"
 
 #: TrayIcon.cpp:154 widgets/VolumeDial.cpp:304 widgets/VolumeDial.cpp:343
 #, kde-format
@@ -15988,7 +15974,7 @@ msgstr "Vērtējums: %1"
 #: TrayIcon.cpp:184
 #, kde-format
 msgid "Play count: %1"
-msgstr "Atskaņošanu skaits: %1"
+msgstr "Atskaņojumu skaits: %1"
 
 #: TrayIcon.cpp:188
 #, kde-format
@@ -16018,48 +16004,47 @@ msgstr "Kopēt šo skata grāmatzīmi uz starpliktuvi"
 #: widgets/FilenameLayoutWidget.cpp:78
 #, kde-format
 msgid "Scheme"
-msgstr "Shēma"
+msgstr "Šablons"
 
 #: widgets/FilenameLayoutWidget.cpp:84
 #, kde-format
 msgid "Preset:"
-msgstr "Priekšiestatījums:"
+msgstr "Sagatave:"
 
 #: widgets/FilenameLayoutWidget.cpp:88
 #, kde-format
 msgid "A list of selectable filename scheme/format presets."
-msgstr ""
-"Saraksts ar iespējamām datņu nosaukumu shēmu/formātu priekšiestatījumiem."
+msgstr "Saraksts ar atlasāmām datņu nosaukumu shēmu/formātu sagatavēm."
 
 #: widgets/FilenameLayoutWidget.cpp:92
 #, kde-format
 msgid "Add preset"
-msgstr "Pievienot priekšiestatījumu"
+msgstr "Pievienot sagatavi"
 
 #: widgets/FilenameLayoutWidget.cpp:93
 #, kde-format
 msgid "Saves the current scheme/format as new preset."
-msgstr "Saglabā pašreizējo shēmu/formātu kā jaunu priekšiestatījumu."
+msgstr "Saglabā pašreizējo shēmu/formātu kā jaunu sagatavi."
 
 #: widgets/FilenameLayoutWidget.cpp:96
 #, kde-format
 msgid "Update preset"
-msgstr "Atjaunināt priekšiestatījumu"
+msgstr "Atjaunināt sagatavi"
 
 #: widgets/FilenameLayoutWidget.cpp:97
 #, kde-format
 msgid "Updates the preset with the current scheme/format."
-msgstr "Saglabā priekšiestatījumu ar pašreizējo shēmu/formātu."
+msgstr "Atjaunina sagatavi ar pašreizējo shēmu/formātu."
 
 #: widgets/FilenameLayoutWidget.cpp:100
 #, kde-format
 msgid "Remove preset"
-msgstr "Izņemt priekšiestatījumu"
+msgstr "Noņemt sagatavi"
 
 #: widgets/FilenameLayoutWidget.cpp:101
 #, kde-format
 msgid "Removes the currently selected preset."
-msgstr "Noņem pašreiz atlasīto priekšiestatījumu."
+msgstr "Noņem pašreiz atlasīto sagatavi."
 
 #: widgets/FilenameLayoutWidget.cpp:198
 #, kde-format
@@ -16075,7 +16060,7 @@ msgstr "Mape"
 #, kde-format
 msgctxt "Artist's Initial"
 msgid "Initial"
-msgstr "Sākotnējais"
+msgstr "Sākumburts"
 
 #: widgets/FilenameLayoutWidget.cpp:207
 #, kde-format
@@ -16085,22 +16070,22 @@ msgstr "Kolekcijas sakne"
 #: widgets/FilenameLayoutWidget.cpp:277
 #, kde-format
 msgid "&Basic..."
-msgstr "&Pamata..."
+msgstr "&Pamata…"
 
 #: widgets/FilenameLayoutWidget.cpp:282
 #, kde-format
 msgid "&Advanced..."
-msgstr "&Paplašināti..."
+msgstr "&Papildu…"
 
 #: widgets/FilenameLayoutWidget.cpp:434
 #, kde-format
 msgid "New Preset"
-msgstr "Jauns priekšiestatījums"
+msgstr "Jauna sagatave"
 
 #: widgets/FilenameLayoutWidget.cpp:434
 #, kde-format
 msgid "Preset Name"
-msgstr "Priekšiestatījuma nosaukums"
+msgstr "Sagataves nosaukums"
 
 #: widgets/MetaQueryWidget.cpp:130
 #, kde-format
@@ -16351,17 +16336,17 @@ msgstr "Velciet iekšā vai ārā no augšējā saraksta."
 #: widgets/TokenWithLayout.cpp:221
 #, kde-format
 msgid "[prefix]"
-msgstr "[priedēklis]"
+msgstr "[prefikss]"
 
 #: widgets/TokenWithLayout.cpp:232
 #, kde-format
 msgid "[suffix]"
-msgstr "[piedēklis]"
+msgstr "[sufikss]"
 
 #: widgets/TrackSelectWidget.cpp:68
 #, kde-format
 msgid "Checkpoint: <b>%1</b>"
-msgstr "Kontrolpunkts: <b>%1></b>"
+msgstr "Kontrolpunkts: <b>%1</b>"
 
 #: widgets/TrackSelectWidget.cpp:88
 #, kde-format
@@ -16424,20 +16409,14 @@ msgstr "tukšs"
 #~ msgstr "Personīgais radio"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "One word translation used in the collection filter. First played time / "
-#~| "access date"
-#~| msgid "firstplay"
 #~ msgid "Display"
 #~ msgstr "pirmoreiz_atskaņots"
 
 #, fuzzy
-#~| msgid "Manage Scripts"
 #~ msgid "Main Script File"
 #~ msgstr "Pārvaldīt skriptus"
 
 #, fuzzy
-#~| msgid "Apple Lossless"
 #~ msgid "Applet Icon File"
 #~ msgstr "Apple Lossless"
 
@@ -16540,9 +16519,6 @@ msgstr "tukšs"
 #~ "Gadījās problēma sazinoties ar Last.fm pakalpojumu. Lūdzu mēģinēt vēlāk."
 
 #, fuzzy
-#~| msgid ""
-#~| "No running KWallet found. Would you like Amarok to save your Last.fm "
-#~| "credentials in plaintext?"
 #~ msgid "Would you like Amarok to save your Last.fm credentials in plaintext?"
 #~ msgstr ""
 #~ "Nav atrasts strādājošs KWallet. Vai vēlaties lai Amarok saglabā Last.fm "
@@ -16821,7 +16797,6 @@ msgstr "tukšs"
 #~ msgstr "Atjaunināt sīkrīku no <path>"
 
 #, fuzzy
-#~| msgid "List installed applets"
 #~ msgid "Most installed applets"
 #~ msgstr "Instalēto sīkrīku saraksts"
 
@@ -16982,8 +16957,6 @@ msgstr "tukšs"
 #~ msgstr "Skatīt karti"
 
 #, fuzzy
-#~| msgctxt "@label:textbox Supporing acts for an event"
-#~| msgid "Supporting:"
 #~ msgctxt "@label:textbox Supporting acts for an event"
 #~ msgid "Supporting:"
 #~ msgstr "Atbalsta:"
@@ -17091,22 +17064,18 @@ msgstr "tukšs"
 #~ msgstr "Konfigurēt Phonon"
 
 #, fuzzy
-#~| msgid "Manage Scripts"
 #~ msgid "Loaded Scripts"
 #~ msgstr "Pārvaldīt skriptus"
 
 #, fuzzy
-#~| msgid "Checkpoint"
 #~ msgid "Breakpoints"
 #~ msgstr "Kontrolpunkts"
 
 #, fuzzy
-#~| msgid "Local Music"
 #~ msgid "Locals"
 #~ msgstr "Lokālā mūzika"
 
 #, fuzzy
-#~| msgid "Database Error"
 #~ msgid "Syntax Error"
 #~ msgstr "Datubāzes kļūda"
 
