@@ -6,13 +6,13 @@
 # Ozan Çağlayan <ozan@pardus.org.tr>, 2010.
 # obsoleteman <tulliana@gmail.com>, 2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2014.
-# SPDX-FileCopyrightText: 2022, 2023, 2024 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: extragear-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-12-14 01:25+0000\n"
-"PO-Revision-Date: 2024-04-24 19:41+0300\n"
+"PO-Revision-Date: 2026-12-29 20:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 23.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: utilities/collectionscanner/CollectionScanner.cpp:117
 #: utilities/collectionscanner/CollectionScanner.cpp:140
@@ -40,7 +40,7 @@ msgstr "“%1” dosyası açılamadı."
 #, qt-format
 msgctxt "CollectionScanner::Scanner|"
 msgid "Missing argument for option %1"
-msgstr "“%1” seçeneği için argüman eksik"
+msgstr "“%1” seçeneği için argüman eksik."
 
 #: utilities/collectionscanner/CollectionScanner.cpp:402
 msgctxt "CollectionScanner::Scanner|"

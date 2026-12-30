@@ -23,7 +23,7 @@ msgstr ""
 "Project-Id-Version: extragear-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-07 17:31+0300\n"
+"PO-Revision-Date: 2026-12-29 20:55+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -31,7 +31,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -73,7 +73,7 @@ msgstr "Ayrıntılı"
 #: aboutdialog/ExtendedAboutDialog.cpp:48
 #, kde-format
 msgid "License Agreement"
-msgstr "Lisans Antlaşması"
+msgstr "Lisans Sözleşmesi"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:93
 #, kde-format
@@ -81,8 +81,8 @@ msgid ""
 "<qt>No information available.<br />The supplied KAboutData object does not "
 "exist.</qt>"
 msgstr ""
-"<qt>Üzgünüm, kullanılabilir bilgi yok.<br />Sağlanan KAboutData nesnesi "
-"bulunmuyor.</qt>"
+"<qt>Kullanılabilir bilgi yok.<br />Sağlanan KAboutData nesnesi bulunmuyor.</"
+"qt>"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:104
 #, kde-format
@@ -90,8 +90,7 @@ msgid ""
 "<qt>No information available.<br />The supplied OcsData object does not "
 "exist.</qt>"
 msgstr ""
-"<qt>Üzgünüm, kullanılabilir bilgi yok.<br />Sağlanan OcsData nesnesi "
-"bulunmuyor.</qt>"
+"<qt>Kullanılabilir bilgi yok.<br />Sağlanan OcsData nesnesi bulunmuyor.</qt>"
 
 #: aboutdialog/ExtendedAboutDialog.cpp:115
 #, kde-format
@@ -547,7 +546,7 @@ msgstr ""
 msgid ""
 "If set, Organize files will replace spaces in filenames with underscores."
 msgstr ""
-"Ayarlanırsa dosyaları organize edilirken, dosya adlarındaki boşluklar alt "
+"Ayarlanırsa dosyalar organize edilirken, dosya adlarındaki boşluklar alt "
 "tireler ile değiştirilir."
 
 #. i18n: ectx: label, entry, group (OrganizeCollectionDialog)
@@ -625,7 +624,7 @@ msgstr ""
 #, kde-format
 msgid "Whether organize files will use a custom file naming scheme."
 msgstr ""
-"Dosyaları organize edilirken özel bir dosya adlandırma şemasının kullanılıp "
+"Dosyalar organize edilirken özel bir dosya adlandırma şemasının kullanılıp "
 "kullanılmayacağı"
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
@@ -703,13 +702,13 @@ msgstr ""
 #: amarokconfig.kcfg:189
 #, kde-format
 msgid "Format Presets"
-msgstr "Biçim Önayarları"
+msgstr "Biçim Hazır Ayarları"
 
 #. i18n: ectx: whatsthis, entry, group (OrganizeCollectionDialog)
 #: amarokconfig.kcfg:190
 #, kde-format
 msgid "A list of preset formats (token schemas)."
-msgstr "Önayar biçimlerinin bir listesi (jeton şemaları)."
+msgstr "Hazır ayar biçimlerinin bir listesi (jeton şemaları)."
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:197
@@ -771,7 +770,7 @@ msgstr "Milisaniye türünden yumuşak geçişin süresi."
 #: amarokconfig.kcfg:225
 #, kde-format
 msgid "Equalizer mode - 0 = off, 1 to n = preset no"
-msgstr "Ekolayzır kipi — 0 = kapalı, 1 ile n arası = önayar numarası"
+msgstr "Ekolayzer kipi — 0 = kapalı, 1 ile n arası = hazır ayar numarası"
 
 #. i18n: ectx: whatsthis, entry, group (Playback)
 #: amarokconfig.kcfg:226
@@ -791,13 +790,13 @@ msgstr ""
 #: amarokconfig.kcfg:234
 #, kde-format
 msgid "List with user equalizer preset names"
-msgstr "Kullanıcı tanımlı ekolayzır önayarı adları listesi"
+msgstr "Kullanıcı tanımlı ekolayzer  hazır ayarı adları listesi"
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:237
 #, kde-format
 msgid "List with user presets values"
-msgstr "Kullanıcı tanımlı kullanıcı önayarları değerleri"
+msgstr "Kullanıcı tanımlı kullanıcı hazır ayarları değerleri"
 
 #. i18n: ectx: label, entry, group (Playback)
 #: amarokconfig.kcfg:241
@@ -1035,7 +1034,7 @@ msgstr ""
 #: amarokconfig.kcfg:355
 #, kde-format
 msgid "OSD screen"
-msgstr "Ekran Üzeri Görüntü"
+msgstr "Ekran Üzeri Görüntü ekranı"
 
 #. i18n: ectx: whatsthis, entry, group (OSD)
 #: amarokconfig.kcfg:356
@@ -1346,7 +1345,7 @@ msgstr ""
 #: amarokconfig.kcfg:500
 #, kde-format
 msgid "Sync stats"
-msgstr "Eşzamanlama istatistikleri"
+msgstr "İstatistikleri eşzamanla"
 
 #. i18n: ectx: whatsthis, entry, group (MediaDevice)
 #: amarokconfig.kcfg:501
@@ -1381,43 +1380,43 @@ msgstr "Sunucu parolaları"
 #: amarokconfig.kcfg:512
 #, kde-format
 msgid "Passwords stored by hostname."
-msgstr "Makinede saklanan parolalar."
+msgstr "Ana bilgisayar adına göre depolanan parolalar."
 
 #. i18n: ectx: label, entry, group (Playlist Search)
 #: amarokconfig.kcfg:518
 #, kde-format
 msgid "Include track names in matching"
-msgstr "Eşleştirmede parça adlarını içer"
+msgstr "Eşleştirmede parça adlarını kullan"
 
 #. i18n: ectx: label, entry, group (Playlist Search)
 #: amarokconfig.kcfg:522
 #, kde-format
 msgid "Include album names in matching"
-msgstr "Eşleştirmede albüm adlarını içer"
+msgstr "Eşleştirmede albüm adlarını kullan"
 
 #. i18n: ectx: label, entry, group (Playlist Search)
 #: amarokconfig.kcfg:526
 #, kde-format
 msgid "Include artist names in matching"
-msgstr "Eşleştirmede sanatçı adlarını içer"
+msgstr "Eşleştirmede sanatçı adlarını kullan"
 
 #. i18n: ectx: label, entry, group (Playlist Search)
 #: amarokconfig.kcfg:530
 #, kde-format
 msgid "Include genre names in matching"
-msgstr "Eşleştirmede tür adlarını içer"
+msgstr "Eşleştirmede tür adlarını kullan"
 
 #. i18n: ectx: label, entry, group (Playlist Search)
 #: amarokconfig.kcfg:534
 #, kde-format
 msgid "Include composer names in matching"
-msgstr "Eşleştirmede besteci adlarını içer"
+msgstr "Eşleştirmede besteci adlarını kullan"
 
 #. i18n: ectx: label, entry, group (Playlist Search)
 #: amarokconfig.kcfg:538 amarokconfig.kcfg:542
 #, kde-format
 msgid "Include years in matching"
-msgstr "Eşleştirmede yılları içer"
+msgstr "Eşleştirmede yılları kullan"
 
 #. i18n: ectx: label, entry, group (Playlist Layout)
 #: amarokconfig.kcfg:549
@@ -1479,13 +1478,13 @@ msgstr ""
 #: amarokconfig.kcfg:587
 #, kde-format
 msgid "Whether to enable Amarok's scripting module."
-msgstr "Amarok’un betik yazım kipinin etkinleştirilip etkinleştirilmeyeceği"
+msgstr "Amarok’un betik yazım modülünün etkinleştirilip etkinleştirilmeyeceği"
 
 #. i18n: ectx: whatsthis, entry, group (ScriptManager)
 #: amarokconfig.kcfg:588
 #, kde-format
 msgid "Enable/Disable Amarok's scripting module."
-msgstr "Amarok’un betik yazım kipini etkinleştirin/devre dışı bırakın."
+msgstr "Amarok’un betik yazım modülünü etkinleştirin/devre dışı bırakın."
 
 #. i18n: ectx: label, entry, group (ScriptManager)
 #: amarokconfig.kcfg:592
@@ -1545,7 +1544,7 @@ msgstr ""
 #: amarokconfig.kcfg:623
 #, kde-format
 msgid "The style to use when painting the moodbar"
-msgstr "Ruh hali çubuğunu boyarken kullanılacak stil"
+msgstr "Ruh hâli çubuğunu çizerken kullanılacak stil"
 
 #. i18n: ectx: label, entry, group (PlaylistGenerator)
 #: amarokconfig.kcfg:630
@@ -1560,9 +1559,8 @@ msgid ""
 "A value between 0 and 10 that controls whether the Automated Playlist "
 "Generator tries to optimize for speed (0) or accuracy (10)."
 msgstr ""
-"Geçerli oturumun çıkışta kaydedilip kaydedilmeyeceği 0 ile 10 arasında bir "
-"değer olup Otomatikleştirilmiş Çalma Listesi Üreteci’nin hız (0) veya "
-"doğruluk (10) açısından eniyilenmeye çalışılıp çalışılmadığını denetler."
+"Otomatikleştirilmiş Çalma Listesi Üreteci’nin hız (0) için mi yoksa doğruluk "
+"(10) için mi eniyileme yapacağını denetleyen, 0 ile 10 arasında bir değer."
 
 #: amarokurls/AmarokUrlHandler.cpp:224
 #, kde-format
@@ -2004,20 +2002,20 @@ msgstr "Çeşitli Sanatçılar için Sanatçıyı Göster"
 #: browsers/collectionbrowser/CollectionWidget.cpp:261
 #, kde-format
 msgid "Show Cover Art"
-msgstr "Kapak Resmini Göster"
+msgstr "Kapak Görselini Göster"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:268
 #: browsers/playlistbrowser/PlaylistBrowserCategory.cpp:85
 #, kde-format
 msgid "Merged View"
-msgstr "Birleştirilmiş görünüm"
+msgstr "Birleştirilmiş Görünüm"
 
 #: browsers/collectionbrowser/CollectionWidget.cpp:275
 #: services/jamendo/JamendoService.cpp:162
 #: services/magnatune/MagnatuneStore.cpp:231
 #, kde-format
 msgid "Sort Options"
-msgstr "Sıralama seçenekleri"
+msgstr "Sıralama Seçenekleri"
 
 #: browsers/CollectionTreeItem.cpp:141
 #, kde-format
@@ -2097,7 +2095,7 @@ msgstr "Besteci"
 #: playlist/ProgressiveSearchWidget.cpp:93
 #, kde-format
 msgid "Genre"
-msgstr "Tarz"
+msgstr "Tür"
 
 #: browsers/CollectionTreeItemModelBase.cpp:1175
 #: musicbrainz/MusicBrainzTagsModel.cpp:40 playlist/PlaylistModel.cpp:934
@@ -2165,7 +2163,7 @@ msgstr "&Çalma Listesine Ekle"
 #, kde-format
 msgctxt "Replace the currently loaded tracks with these"
 msgid "&Replace Playlist"
-msgstr "Çalma Listesini &Sil"
+msgstr "Çalma Listesini &Değiştir"
 
 #: browsers/CollectionTreeView.cpp:1164
 #, kde-format
@@ -2238,7 +2236,7 @@ msgstr[1] "Bu %1 ögeyi çöp kutusuna taşımak istediğinizden emin misiniz?"
 #: browsers/InfoProxy.cpp:168
 #, kde-format
 msgid "Home"
-msgstr "Ana Ekran"
+msgstr "Ev"
 
 #: browsers/playlistbrowser/APGCategory.cpp:38
 #, kde-format
@@ -2254,37 +2252,37 @@ msgstr "Kriterler belirterek çalma listeleri oluştur"
 #: browsers/playlistbrowser/APGCategory.cpp:62
 #, kde-format
 msgid "Add new preset"
-msgstr "Yeni önayar ekle"
+msgstr "Yeni hazır ayar ekle"
 
 #: browsers/playlistbrowser/APGCategory.cpp:65
 #, kde-format
 msgid "Edit selected preset"
-msgstr "Seçili önayarı düzenle"
+msgstr "Seçili hazır ayarı düzenle"
 
 #: browsers/playlistbrowser/APGCategory.cpp:70
 #, kde-format
 msgid "Delete selected preset"
-msgstr "Seçili önayarı sil"
+msgstr "Seçili hazır ayarı sil"
 
 #: browsers/playlistbrowser/APGCategory.cpp:75
 #, kde-format
 msgid "Import a new preset"
-msgstr "Yeni bir önayar içe aktar"
+msgstr "Yeni bir hazır ayar içe aktar"
 
 #: browsers/playlistbrowser/APGCategory.cpp:79
 #, kde-format
 msgid "Export the selected preset"
-msgstr "Seçili önayarı dışa aktar"
+msgstr "Seçili hazır ayarı dışa aktar"
 
 #: browsers/playlistbrowser/APGCategory.cpp:86
 #, kde-format
 msgid "Run APG with selected preset"
-msgstr "Seçili önayarla OÇLÜ’ni çalıştır"
+msgstr "Seçili hazır ayarla OÇLÜ’ni çalıştır"
 
 #: browsers/playlistbrowser/APGCategory.cpp:92
 #, kde-format
 msgid "APG Presets"
-msgstr "OÇLÜ Önayarları"
+msgstr "OÇLÜ Hazır Ayarları"
 
 #: browsers/playlistbrowser/APGCategory.cpp:106
 #, kde-format
@@ -2321,8 +2319,8 @@ msgid ""
 "The original bias name was %1."
 msgstr ""
 "Bu eğilim, şu anda yüklenmemiş veya devre dışı\n"
-"bırakılmamış başka bir eğilimin yerine geçer.\n"
-"Özgün önyargı adı %1 idi."
+"bırakılmış başka bir eğilimin yerine geçer.\n"
+"Özgün eğilim adı %1 idi."
 
 #: browsers/playlistbrowser/DynamicBiasDialog.cpp:195
 #, kde-format
@@ -2337,7 +2335,7 @@ msgstr "Devingen Çalma Listeleri"
 #: browsers/playlistbrowser/DynamicCategory.cpp:45
 #, kde-format
 msgid "Dynamically updating parameter based playlists"
-msgstr "Parametre temelli çalma listeleri devingen bir biçimde güncelleniyor"
+msgstr "Devingen olarak güncellenen, parametre temelli çalma listeleri"
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:48
 #, kde-format
@@ -2345,8 +2343,8 @@ msgid ""
 "With a dynamic playlist, Amarok becomes your own personal dj, automatically "
 "selecting tracks for you, based on a number of parameters that you select."
 msgstr ""
-"Devignen çalma listeleriyle Amarok, seçtiğiniz birçok parametreye göre "
-"parçaları sizin için kendiliğinden seçen, kişisel bir DJ’iniz haline gelir."
+"Devingen çalma listeleriyle Amarok, seçtiğiniz birçok parametreye göre "
+"parçaları sizin için kendiliğinden seçen, kişisel bir DJ’iniz hâline gelir."
 
 #: browsers/playlistbrowser/DynamicCategory.cpp:63
 #, kde-format
@@ -2936,8 +2934,8 @@ msgid ""
 "Whether Amarok should transcode tracks when they are copied or moved to "
 "Local Collection."
 msgstr ""
-"Parçalar kopyalandığında veya yerel koleksiyona taşındığında Amarok’un "
-"kodunu dönüştürmesi gerekip gerekmediği."
+"Parçalar yerel koleksiyona kopyalandığında veya taşındığında Amarok’un "
+"onları arakodlayıp arakodlamayacağı."
 
 #. i18n: ectx: property (text), widget (QLabel, transcodeLabel)
 #: configdialog/dialogs/CollectionConfig.ui:70
@@ -3037,8 +3035,7 @@ msgstr "K&apı:"
 #, kde-format
 msgid "Enter the port number to access the server. Default is port 3306.\n"
 msgstr ""
-"Sunucuya erişmek için kapı numarasını girin. Varsayılan bağlantı noktası "
-"3306’dır.\n"
+"Sunucuya erişmek için kapı numarasını girin. Varsayılan kapı 3306’dır.\n"
 
 #. i18n: ectx: property (text), widget (QLabel, labelUsername)
 #. i18n: ectx: property (text), widget (QLabel, label_User)
@@ -3081,7 +3078,7 @@ msgstr "&Veri tabanı:"
 #: configdialog/dialogs/DatabaseConfig.ui:178
 #, kde-format
 msgid "Enter the name of the database. Default preset is amarokdb.\n"
-msgstr "Veri tabanının adını girin. Varsayılan önayar amarokdb’dir.\n"
+msgstr "Veri tabanının adını girin. Varsayılan hazır ayar, amarokdb’dir.\n"
 
 #. i18n: ectx: property (text), widget (QPushButton, button_Test)
 #: configdialog/dialogs/DatabaseConfig.ui:188
@@ -3178,8 +3175,8 @@ msgstr "Albüm kapaklarını kendiliğinden al"
 #, kde-format
 msgid "Check to enable animations when context applets collapse."
 msgstr ""
-"Bağlam uygulamacıkları çöktüğünde canlandırmaları etkinleştirmek için "
-"işaretleyin."
+"Bağlam uygulamacıkları daraltılırken canlandırmaları etkinleştirmek için "
+"imleyin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowBrowserBackgroundImage)
 #: configdialog/dialogs/GeneralConfig.ui:68
@@ -3372,7 +3369,7 @@ msgid ""
 "This might be a good idea if you are currently\n"
 "sharing those files via the Internet."
 msgstr ""
-"Üst veri değişikliklerini (“yıldız” derecelendirmeleri dahil) özgün dosyaya "
+"Üst veri değişikliklerini (“yıldız” derecelendirmeleri dâhil) özgün dosyaya "
 "geri yazın.\n"
 "Dosyayı yazmaya karşı koruyarak da geri yazmayı önleyebilirsiniz.\n"
 "\n"
@@ -3744,7 +3741,7 @@ msgstr "Koleksiyonlar"
 #: configdialog/dialogs/PluginsConfig.cpp:47
 #, kde-format
 msgid "Internet Services"
-msgstr "İnternet hizmetleri"
+msgstr "İnternet Hizmetleri"
 
 #: configdialog/dialogs/PluginsConfig.cpp:50
 #, kde-format
@@ -4165,7 +4162,7 @@ msgid ""
 msgstr ""
 "Bu, indirilen etiketleri tercihlerinize göre değiştirerek etiket "
 "koleksiyonunuzu temiz tutmanıza yardımcı olacaktır.\n"
-"Örneğin: “hip hop” → “hip hop”"
+"Örneğin: “hip hop” → “hip-hop”"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, replacementTreeWidget)
 #: context/applets/labels/labelsReplacementSettings.ui:98
@@ -4322,13 +4319,13 @@ msgstr "Bu parça için bulunan bilgi yok"
 #: context/applets/tabs/ReloadEditDialog.ui:32
 #, kde-format
 msgid "Reload tabs"
-msgstr "Sekmeleri Yeniden Yükle"
+msgstr "Akorları Yeniden Yükle"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: context/applets/tabs/ReloadEditDialog.ui:61
 #, kde-format
 msgid "Reload tabs with the following title and artist"
-msgstr "Aşağıdaki başlığa ve sanatçıya sahip sekmeleri yeniden yükle"
+msgstr "Aşağıdaki başlığa ve sanatçıya ait akorları yeniden yükle"
 
 #. i18n: ectx: property (text), widget (QLabel, artistLabel)
 #: context/applets/tabs/ReloadEditDialog.ui:73
@@ -4795,7 +4792,7 @@ msgstr "iTunes veri tabanı %1 içine başarıyla yazıldı."
 msgctxt "%1: iPod collection name"
 msgid "Writing iTunes database to %1 failed without an indication of error"
 msgstr ""
-"iTunes veri tabanını %1 içine yazma, bir hata vermediği halde başarısız oldu."
+"iTunes veri tabanını %1 içine yazma, bir hata vermediği hâlde başarısız oldu."
 
 #: core-impl/collections/ipodcollection/IpodCollection.cpp:720
 #, kde-format
@@ -5229,7 +5226,7 @@ msgid ""
 msgstr ""
 "<b>%1</b><br><br>Yukarıdaki sorun, Amarok’un iPod’unuzu kullanmasını "
 "engelliyor. Aşağıdaki <b>%2</b> düğmesini kullanarak kritik iPod "
-"klasörlerini ve dosyalarını (iTunes veri tabanı dahil) yeniden oluşturmayı "
+"klasörlerini ve dosyalarını (iTunes veri tabanı dâhil) yeniden oluşturmayı "
 "deneyebilirsiniz.<br><br>iPod’un ilklendirilmesi <b>iPod parçalarını ve "
 "fotoğraf veri tabanını yok eder</b>; ancak hiçbir parçayı silmemelidir. "
 "Parçalar ayrık olarak imlenir."
@@ -5361,7 +5358,7 @@ msgstr "Bilinmeyen Albüm"
 #: core/meta/Meta.cpp:330
 #, kde-format
 msgid "Unknown Genre"
-msgstr "Bilinmeyen Tarz"
+msgstr "Bilinmeyen Tür"
 
 #: core-impl/collections/mtpcollection/handler/MtpHandler.cpp:587
 #: core-impl/collections/mtpcollection/handler/MtpHandler.cpp:719
@@ -5808,7 +5805,7 @@ msgstr "Güncellemeleri kendiliğinden tara"
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:112
 #, kde-format
 msgid "Media Download"
-msgstr "Ortam İndir"
+msgstr "Ortam İndirme"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, m_downloadRadio)
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, m_downloadRadio)
@@ -5840,7 +5837,7 @@ msgstr ""
 #: core-impl/podcasts/sql/PodcastSettingsBase.ui:140
 #, kde-format
 msgid "Stream or download on re&quest"
-msgstr "Uzaktan aktar veya açıkça istendiğinde ind&ir"
+msgstr "İstendiğinde akış olarak çal veya ind&ir"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_purgeCheck)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_purgeCheck)
@@ -7810,9 +7807,8 @@ msgid ""
 "If selected, the collection folders will be watched for changes.\n"
 "The watcher will not notice changes behind symbolic links."
 msgstr ""
-"Seçilirse Amarok tüm alt klasörleri okuyacaktır. Seçilirse koleksiyon "
-"klasörlerindeki değişiklikler izlenecektir.\n"
-"İzleyici sembolik bağlantıların ardındaki değişiklikleri fark etmeyecektir."
+"Seçilirse koleksiyon klasörlerindeki değişiklikler izlenir.\n"
+"İzleyici, sembolik bağlantıların ardındaki değişiklikleri fark etmez."
 
 #: dialogs/CollectionSetup.cpp:190
 #, kde-format
@@ -8059,7 +8055,7 @@ msgstr "Etkin"
 #: dialogs/EqualizerDialog.ui:29
 #, kde-format
 msgid "Presets"
-msgstr "Önayarlar"
+msgstr "Hazır Ayarlar"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, eqPresets)
 #: dialogs/EqualizerDialog.ui:41
@@ -8071,7 +8067,7 @@ msgstr "Kullanılabilir varsayılan ekolayzır ayarlarının listesi."
 #: dialogs/EqualizerDialog.ui:57
 #, kde-format
 msgid "Save changes of currently selected preset"
-msgstr "Seçili önayarın değişikliklerini kaydet"
+msgstr "Seçili hazır ayarın değişikliklerini kaydet"
 
 #. i18n: ectx: property (text), widget (QPushButton, eqPresetSaveBtn)
 #: dialogs/EqualizerDialog.ui:60
@@ -8084,13 +8080,15 @@ msgstr "Kaydet"
 #, kde-format
 msgid "Delete currently selected preset. Not available for built-in presets."
 msgstr ""
-"Şu anda seçili olan önayarı silin. Yerleşik önayarlar için kullanılamaz."
+"Şu anda seçili olan hazır ayarı silin. Yerleşik hazır ayarlar için "
+"kullanılamaz."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, eqPresetResetBtn)
 #: dialogs/EqualizerDialog.ui:89
 #, kde-format
 msgid "Reset selected preset setting to default or to the last saved change."
-msgstr "Seçili önayarı varsayılana veya son kaydedilen değişikliğe sıfırlayın."
+msgstr ""
+"Seçili hazır ayarı varsayılana veya son kaydedilen değişikliğe sıfırlayın."
 
 #. i18n: ectx: property (text), widget (QPushButton, eqPresetResetBtn)
 #: dialogs/EqualizerDialog.ui:92
@@ -8377,7 +8375,7 @@ msgstr ""
 #: dialogs/OrganizeCollectionDialogBase.ui:169
 #, kde-format
 msgid "Overwrite &Destination"
-msgstr "Üzerine Yazma &Hedefi"
+msgstr "&Hedefin Üzerine Yaz"
 
 #. i18n: ectx: property (title), widget (QGroupBox, OrganizeCollectionsOptions)
 #: dialogs/OrganizeCollectionOptions.ui:20
@@ -8926,7 +8924,7 @@ msgstr ""
 #: dialogs/TagGuesserDialog.cpp:224
 #, kde-format
 msgid "Guess Tags from Filename"
-msgstr "Dosya Adından Etiketleri Tahmin Et"
+msgstr "Dosya Adından Künyeleri Tahmin Et"
 
 #: dialogs/TagGuesserDialog.cpp:313
 #, kde-format
@@ -9126,7 +9124,7 @@ msgstr "Çalma listesi oluşturuluyor…"
 #, kde-format
 msgctxt "Name of the \"AlbumPlay\" bias"
 msgid "Album play"
-msgstr "AlbumPlay"
+msgstr "Albüm Çalma"
 
 #: dynamic/biases/AlbumPlayBias.cpp:44
 #, kde-format
@@ -9221,7 +9219,7 @@ msgstr ""
 #, kde-format
 msgctxt "Name of the \"IfElse\" bias"
 msgid "If Else"
-msgstr "If Else"
+msgstr "Eğer Yoksa"
 
 #: dynamic/biases/IfElseBias.cpp:44
 #, kde-format
@@ -9246,13 +9244,13 @@ msgstr "Tümünü sırayla eşleştir"
 msgctxt ""
 "Prefix for IfElseBias. Shown in front of a bias in the dynamic playlist view"
 msgid "else"
-msgstr "else"
+msgstr "yoksa"
 
 #: dynamic/biases/PartBias.cpp:43
 #, kde-format
 msgctxt "Name of the \"Part\" bias"
 msgid "Partition"
-msgstr "Part"
+msgstr "Bölme"
 
 #: dynamic/biases/PartBias.cpp:52
 #, kde-format
@@ -9260,7 +9258,7 @@ msgctxt "Description of the \"Part\" bias"
 msgid ""
 "The \"Part\" bias fills parts of the playlist from different sub-biases."
 msgstr ""
-"“Part” eğilimi , çalma listesinin bölümlerini farklı eğilimler ile doldurur."
+"“Bölme” eğilimi, çalma listesinin bölümlerini farklı eğilimler ile doldurur."
 
 #: dynamic/biases/PartBias.cpp:255
 #, kde-format
@@ -9272,13 +9270,13 @@ msgstr ""
 #, kde-format
 msgctxt "Part bias representation"
 msgid "Partition"
-msgstr "Partition"
+msgstr "Bölme"
 
 #: dynamic/biases/QuizPlayBias.cpp:42
 #, kde-format
 msgctxt "Name of the \"QuizPlay\" bias"
 msgid "Quiz play"
-msgstr "Quiz Play"
+msgstr "Bilmece Çalma"
 
 #: dynamic/biases/QuizPlayBias.cpp:51
 #, kde-format
@@ -9348,7 +9346,7 @@ msgstr "(albüm adının — albüm adı testi)"
 #, kde-format
 msgctxt "Name of the \"SearchQuery\" bias"
 msgid "Search"
-msgstr "SearchQuery"
+msgstr "Ara"
 
 #: dynamic/biases/SearchQueryBias.cpp:49
 #, kde-format
@@ -9372,7 +9370,7 @@ msgstr "Şunu ara: %1"
 #, kde-format
 msgctxt "Name of the \"TagMatch\" bias"
 msgid "Match meta tag"
-msgstr "TagMatch"
+msgstr "Üst Künye Eşleştir"
 
 #: dynamic/biases/TagMatchBias.cpp:51
 #, kde-format
@@ -9399,7 +9397,7 @@ msgstr "%1 değil"
 #, kde-format
 msgctxt "Name of the random bias"
 msgid "Random"
-msgstr "Random"
+msgstr "Rastgele"
 
 #: dynamic/BiasFactory.cpp:56
 #, kde-format
@@ -9415,7 +9413,7 @@ msgstr ""
 #, kde-format
 msgctxt "Name of the \"And\" bias"
 msgid "And"
-msgstr "And"
+msgstr "Ve"
 
 #: dynamic/BiasFactory.cpp:74
 #, kde-format
@@ -9431,7 +9429,7 @@ msgstr ""
 #, kde-format
 msgctxt "Name of the \"Or\" bias"
 msgid "Or"
-msgstr "Or"
+msgstr "Veya"
 
 #: dynamic/BiasFactory.cpp:92
 #, kde-format
@@ -9472,7 +9470,7 @@ msgstr "Pop"
 #: dynamic/DynamicModel.cpp:925
 #, kde-format
 msgid "Album play"
-msgstr "AlbumPlay"
+msgstr "Albüm Çalma"
 
 #: dynamic/DynamicModel.cpp:935
 #, kde-format
@@ -10586,7 +10584,7 @@ msgstr "Roman Becker"
 #: main.cpp:275
 #, kde-format
 msgid "Former Amarok logo, former splash screen, former icons"
-msgstr "Resmî Amarok logosu, eski açılış görseli, eski simgeler"
+msgstr "Eski Amarok logosu, eski açılış görseli, eski simgeler"
 
 #: main.cpp:277
 #, kde-format
@@ -10766,12 +10764,12 @@ msgstr "Ekolayzır"
 #: MainWindow.cpp:798 playlist/PlaylistViewUrlGenerator.cpp:102
 #, kde-format
 msgid "Bookmark Playlist Setup"
-msgstr "Çalma Listesi Düzenini Yer İmlerine Ekle"
+msgstr "Çalma Listesi Düzenine Yer İmi Koy"
 
 #: MainWindow.cpp:802
 #, kde-format
 msgid "Bookmark Context Applets"
-msgstr "Bağlam Uygulamacıklarını Yer İmlerine Ekle"
+msgstr "Bağlam Uygulamacıklarına Yer İmi Koy"
 
 #: MainWindow.cpp:810
 #, kde-format
@@ -10832,7 +10830,7 @@ msgstr "Çalma Listesini Yeniden Doldur"
 #: MainWindow.cpp:904
 #, kde-format
 msgid "Disable Dynamic Playlist"
-msgstr "Değişken Çalma Listesini Devre Dışı Bırak"
+msgstr "Devingen Çalma Listesini Devre Dışı Bırak"
 
 #: MainWindow.cpp:908
 #, kde-format
@@ -11073,7 +11071,7 @@ msgstr "Bilgi"
 #: network/NetworkRequests.ui:74
 #, kde-format
 msgid "Request Details"
-msgstr "Ayrıntı İste"
+msgstr "İstek Ayrıntıları"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: network/NetworkRequests.ui:81
@@ -11426,7 +11424,7 @@ msgstr "Ön İzle"
 #: playlist/navigators/NavigatorConfigAction.cpp:34
 #, kde-format
 msgid "Track Progression"
-msgstr "Parça ilerlemesi"
+msgstr "Parça İlerlemesi"
 
 #: playlist/navigators/NavigatorConfigAction.cpp:39
 #, kde-format
@@ -11456,12 +11454,12 @@ msgstr "Çalma Listesini Yinele"
 #: playlist/navigators/NavigatorConfigAction.cpp:68
 #, kde-format
 msgid "Random Tracks"
-msgstr "Rastgele Parça"
+msgstr "Rastgele Parçalar"
 
 #: playlist/navigators/NavigatorConfigAction.cpp:72
 #, kde-format
 msgid "Random Albums"
-msgstr "Rastgele Albüm"
+msgstr "Rastgele Albümler"
 
 #: playlist/navigators/NavigatorConfigAction.cpp:78
 #, kde-format
@@ -11761,25 +11759,25 @@ msgstr "Kuyruk Düzenleyicisi"
 #: playlist/PlaylistQueueEditor.ui:32
 #, kde-format
 msgid "Move Up"
-msgstr "Yukarı taşı"
+msgstr "Yukarı Taşı"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, downButton)
 #: playlist/PlaylistQueueEditor.ui:48
 #, kde-format
 msgid "Move Down"
-msgstr "Aşağı taşı"
+msgstr "Aşağı Taşı"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dequeueTrackButton)
 #: playlist/PlaylistQueueEditor.ui:61 playlist/view/PlaylistViewCommon.cpp:118
 #, kde-format
 msgid "Dequeue Track"
-msgstr "Parçayı kuyruktan kaldır"
+msgstr "Parçayı Kuyruktan Kaldır"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, clearButton)
 #: playlist/PlaylistQueueEditor.ui:74
 #, kde-format
 msgid "Clear Queue"
-msgstr "Kuyruğu temizle"
+msgstr "Kuyruğu Temizle"
 
 #: playlist/PlaylistSortWidget.cpp:44
 #, kde-format
@@ -11842,7 +11840,7 @@ msgstr "Besteciler"
 #: playlist/ProgressiveSearchWidget.cpp:114
 #, kde-format
 msgid "Years"
-msgstr "Yıl"
+msgstr "Yıllar"
 
 #: playlist/ProgressiveSearchWidget.cpp:123
 #, kde-format
@@ -11852,7 +11850,7 @@ msgstr "Yalnızca Eşleşenleri Göster"
 #: playlist/ProgressiveSearchWidget.cpp:135
 #, kde-format
 msgid "Search Preferences"
-msgstr "Arama tercihleri"
+msgstr "Arama Tercihleri"
 
 #: playlist/UndoCommands.cpp:31
 #, kde-format
@@ -11991,8 +11989,8 @@ msgstr "Denetim Noktası"
 #, kde-format
 msgid "Fixes a track, album, or artist to a certain position in the playlist"
 msgstr ""
-"Bir parçayı, albümü veya çalma listesindeki geçerli konumdaki sanatçıyı "
-"düzeltir."
+"Bir parçayı, albümü veya sanatçıyı çalma listesinde belirli bir konuma "
+"sabitler"
 
 #: playlistgenerator/constraints/Checkpoint.cpp:170
 #, kde-format
@@ -12396,7 +12394,7 @@ msgstr ""
 #: playlistgenerator/constraints/PlaylistLength.cpp:51
 #, kde-format
 msgid "Playlist Length"
-msgstr "Çalma Listesi Süresi"
+msgstr "Çalma Listesi Uzunluğu"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:52
 #, kde-format
@@ -12408,35 +12406,35 @@ msgstr "Çalma listesinde tercih edilen parça sayısını ayarlar"
 msgctxt "%1 is a number"
 msgid "Playlist length: 1 track"
 msgid_plural "Playlist length: %1 tracks"
-msgstr[0] "Çalma listesi süresi: 1 parça"
-msgstr[1] "Çalma listesi süresi: %1 parça"
+msgstr[0] "Çalma listesi uzunluğu: 1 parça"
+msgstr[1] "Çalma listesi uzunluğu: %1 parça"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:120
 #, kde-format
 msgctxt "%1 is a number"
 msgid "Playlist length: more than 1 track"
 msgid_plural "Playlist length: more than %1 tracks"
-msgstr[0] "Çalma listesi süresi: 1 parçadan fazla"
-msgstr[1] "Çalma listesi süresi: %1 parçadan fazla"
+msgstr[0] "Çalma listesi uzunluğu: 1 parçadan fazla"
+msgstr[1] "Çalma listesi uzunluğu: %1 parçadan fazla"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:123
 #, kde-format
 msgctxt "%1 is a number"
 msgid "Playlist length: less than 1 track"
 msgid_plural "Playlist length: less than %1 tracks"
-msgstr[0] "Çalma listesi süresi: 1 parçadan az"
-msgstr[1] "Çalma listesi süresi: %1 parçadan az"
+msgstr[0] "Çalma listesi uzunluğu: 1 parçadan az"
+msgstr[1] "Çalma listesi uzunluğu: %1 parçadan az"
 
 #: playlistgenerator/constraints/PlaylistLength.cpp:126
 #, kde-format
 msgid "Playlist length: unknown"
-msgstr "Çalma listesi süresi: Bilinmiyor"
+msgstr "Çalma listesi uzunluğu: Bilinmiyor"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:21
 #, kde-format
 msgid "Playlist Length Constraint Settings"
-msgstr "Çalma Listesi Süresi Kısıtlaması Ayarları"
+msgstr "Çalma Listesi Uzunluğu Kısıtlaması Ayarları"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, comboBox_Comparison)
 #: playlistgenerator/constraints/PlaylistLengthEditWidget.ui:32
@@ -13068,12 +13066,12 @@ msgstr ""
 #: playlistgenerator/Preset.cpp:44 playlistgenerator/Preset.cpp:57
 #, kde-format
 msgid "New playlist preset"
-msgstr "Yeni çalma listesi önayarı"
+msgstr "Yeni çalma listesi hazır ayarı"
 
 #: playlistgenerator/Preset.cpp:47 playlistgenerator/Preset.cpp:69
 #, kde-format
 msgid "Unnamed playlist preset"
-msgstr "Adsız çalma listesi önayarı"
+msgstr "Adsız çalma listesi hazır ayarı"
 
 #: playlistgenerator/Preset.cpp:131
 #, kde-format
@@ -13107,7 +13105,7 @@ msgstr "Kısıtlama Grubu"
 #: playlistgenerator/PresetEditDialog.ui:15
 #, kde-format
 msgid "APG Preset Editor"
-msgstr "OÇLÜ Önayarı Düzenleyicisi"
+msgstr "OÇLÜ Hazır Ayarı Düzenleyicisi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_Tree)
 #: playlistgenerator/PresetEditDialog.ui:23
@@ -13119,37 +13117,37 @@ msgstr "Kısıtlama Ağacı"
 #: playlistgenerator/PresetEditDialog.ui:41
 #, kde-format
 msgid "APG Preset Name"
-msgstr "OÇLÜ Önayarı Adı"
+msgstr "OÇLÜ Hazır Ayarı Adı"
 
 #: playlistgenerator/PresetModel.cpp:151
 #, kde-format
 msgid "Import preset"
-msgstr "Önayar İçe Aktar"
+msgstr "Hazır Ayar İçe Aktar"
 
 #: playlistgenerator/PresetModel.cpp:153
 #, kde-format
 msgid "Preset files"
-msgstr "Önayar dosyaları"
+msgstr "Hazır Ayar dosyaları"
 
 #: playlistgenerator/PresetModel.cpp:212
 #, kde-format
 msgid "Preset exported to %1"
-msgstr "Önayar %1 konumuna dışa aktarıldı"
+msgstr "Hazır ayar, %1 konumuna dışa aktarıldı"
 
 #: playlistgenerator/PresetModel.cpp:219
 #, kde-format
 msgid "Preset could not be exported to %1"
-msgstr "Önayar %1 konumuna dışa aktarılamadı"
+msgstr "Hazır ayar, %1 konumuna dışa aktarılamadı"
 
 #: playlistgenerator/PresetModel.cpp:237
 #, kde-format
 msgid "Presets could not be imported from %1"
-msgstr "Önayarlar %1 dosyasından içe aktarılamadı"
+msgstr "Hazır ayarlar, %1 dosyasından içe aktarılamadı"
 
 #: playlistgenerator/PresetModel.cpp:244
 #, kde-format
 msgid "%1 could not be opened for preset import"
-msgstr "%1, önayar içe aktarımı için açılamadı"
+msgstr "%1, hazır ayar içe aktarımı için açılamadı"
 
 #: playlistgenerator/PresetModel.cpp:249
 #, kde-format
@@ -13179,12 +13177,12 @@ msgstr "Örnek 5: Rock, metal veya endüstriyel türden 80 dakikalık bir CD"
 #: playlistgenerator/PresetModel.cpp:293
 #, kde-format
 msgid "Export \"%1\" preset"
-msgstr "“%1” Önayarını Dışa Aktar"
+msgstr "“%1” Hazır Ayarını Dışa Aktar"
 
 #: playlistgenerator/PresetModel.cpp:295
 #, kde-format
 msgid "Preset files (*.xml)"
-msgstr "Önayar dosyaları (*.xml)"
+msgstr "Hazır ayar dosyaları (*.xml)"
 
 #: playlistmanager/file/PlaylistFileProvider.cpp:92
 #, kde-format
@@ -14060,7 +14058,7 @@ msgstr "Amarok’u %1 Last.fm hesabınızdan çıkarmak istiyor musunuz?"
 #: services/lastfm/LastFmServiceSettings.cpp:92
 #, kde-format
 msgid "Disconnect Last.fm account?"
-msgstr "Last.fm Hesabını Kaldır?"
+msgstr "Last.fm hesabının bağlantısı kesilsin mi?"
 
 #: services/lastfm/LastFmServiceSettings.cpp:92
 #, kde-format
@@ -14181,7 +14179,7 @@ msgstr "Bu parçayı atla"
 #: services/lastfm/meta/LastFmMeta.cpp:267
 #, kde-format
 msgid "Global Tag Radio: \"%1\""
-msgstr "Global künye radyosu:“%1”"
+msgstr "Global künye radyosu: “%1”"
 
 #: services/lastfm/meta/LastFmMeta.cpp:272
 #, kde-format
@@ -14697,7 +14695,7 @@ msgstr "Sanatçı — Albüm"
 #: services/magnatune/MagnatuneRedownloadHandler.cpp:148
 #, kde-format
 msgid "Getting list of previous Magnatune.com purchases"
-msgstr "Önceki Magnatune.com satın alımlarının listesini alınıyor…"
+msgstr "Önceki Magnatune.com satın alımlarının listesi alınıyor…"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, SignupDialog)
 #: services/magnatune/MagnatuneSignupDialogBase.ui:14
@@ -14872,8 +14870,8 @@ msgstr ""
 "Magnatune.com hizmeti aşağıdaki iletileri kabul eder:\n"
 "\n"
 "\taddMoodyTracks ruh hali sayısı: Belirtilen ruh haline sahip bir dizi "
-"rastgele parçayı çalma listesine ekler. Ruh hali argümanında &#37;20 ile "
-"kaçırılan boşluklar bulunmalıdır"
+"rastgele parçayı çalma listesine ekler. Ruh hali bağımsız değişkeninde "
+"&#37;20 ile kaçırılan boşluklar bulunmalıdır"
 
 #: services/magnatune/MagnatuneStore.cpp:631
 #, kde-format
@@ -14898,7 +14896,7 @@ msgstr "Tamam"
 #: services/magnatune/MagnatuneStore.cpp:653
 #, kde-format
 msgid "ERROR: Unknown argument."
-msgstr "HATA: Bilinmeyen argüman."
+msgstr "HATA: Bilinmeyen argüman"
 
 #: services/magnatune/MagnatuneUrlRunner.cpp:38
 #, kde-format
@@ -15347,7 +15345,7 @@ msgstr ""
 #: statsyncing/Process.cpp:48
 #, kde-format
 msgid "Synchronize Statistics"
-msgstr "Eşzamanlama İstatistikleri"
+msgstr "İstatistikleri Eşzamanla"
 
 #: statsyncing/Process.cpp:113
 #, kde-format
@@ -15689,7 +15687,7 @@ msgstr "Müziğinizi Yeniden Keşfedin"
 #: toolbar/SlimToolbar.cpp:36
 #, kde-format
 msgid "Slim Toolbar"
-msgstr "Araç Çubuğunu İncelt"
+msgstr "İnce Araç Çubuğu"
 
 #: toolbar/VolumePopupButton.cpp:104 toolbar/VolumePopupButton.cpp:115
 #: widgets/Osd.cpp:209
@@ -15927,42 +15925,42 @@ msgstr "Şema"
 #: widgets/FilenameLayoutWidget.cpp:84
 #, kde-format
 msgid "Preset:"
-msgstr "Önayar:"
+msgstr "Hazır ayar:"
 
 #: widgets/FilenameLayoutWidget.cpp:88
 #, kde-format
 msgid "A list of selectable filename scheme/format presets."
-msgstr "Seçilebilir dosya adı şeması/biçimi önayarlarının listesi."
+msgstr "Seçilebilir dosya adı şeması/biçimi hazır ayarlarının listesi."
 
 #: widgets/FilenameLayoutWidget.cpp:92
 #, kde-format
 msgid "Add preset"
-msgstr "Önayar Ekle"
+msgstr "Hazır Ayar Ekle"
 
 #: widgets/FilenameLayoutWidget.cpp:93
 #, kde-format
 msgid "Saves the current scheme/format as new preset."
-msgstr "Geçerli şemayı/biçimi bir önayar olarak kaydeder."
+msgstr "Geçerli şemayı/biçimi bir hazır ayar olarak kaydeder."
 
 #: widgets/FilenameLayoutWidget.cpp:96
 #, kde-format
 msgid "Update preset"
-msgstr "Önayarı Güncelle"
+msgstr "Hazır Ayarı Güncelle"
 
 #: widgets/FilenameLayoutWidget.cpp:97
 #, kde-format
 msgid "Updates the preset with the current scheme/format."
-msgstr "Önayarı geçerli şema/biçim ile günceller."
+msgstr "Hazır ayarı, geçerli şema/biçim ile günceller."
 
 #: widgets/FilenameLayoutWidget.cpp:100
 #, kde-format
 msgid "Remove preset"
-msgstr "Önayarı Kaldır"
+msgstr "Hazır Ayarı Kaldır"
 
 #: widgets/FilenameLayoutWidget.cpp:101
 #, kde-format
 msgid "Removes the currently selected preset."
-msgstr "Seçili önayarı kaldırır."
+msgstr "Seçili hazır ayarı kaldırır."
 
 #: widgets/FilenameLayoutWidget.cpp:198
 #, kde-format
@@ -15998,12 +15996,12 @@ msgstr "Geliş&miş…"
 #: widgets/FilenameLayoutWidget.cpp:434
 #, kde-format
 msgid "New Preset"
-msgstr "Yeni Ayar"
+msgstr "Yeni Hazır Ayar"
 
 #: widgets/FilenameLayoutWidget.cpp:434
 #, kde-format
 msgid "Preset Name"
-msgstr "Önayar Adı"
+msgstr "Hazır Ayar Adı"
 
 #: widgets/MetaQueryWidget.cpp:130
 #, kde-format
