@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: amarok\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -15214,7 +15214,7 @@ msgstr "Augšupielādē celiņu %1/%2"
 #: services/opmldirectory/AddOpmlWidget.ui:37
 #, kde-format
 msgid "Add a local or remote OPML file to be included in the list."
-msgstr "Pievienot vietējo vai attālināto OPML datni, ko iekļaut sarakstā."
+msgstr "Pievienot vietējo vai attālo OPML datni, ko iekļaut sarakstā."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, titleEdit)
 #: services/opmldirectory/AddOpmlWidget.ui:88
