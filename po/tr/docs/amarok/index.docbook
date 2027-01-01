@@ -6332,7 +6332,7 @@
 ></listitem>
 <listitem
 ><para
->Koleksiyon klasörleri çok yavaş bir bölüntüdeyse tüm değiştirilme zamanlarını denetleme süreci biraz zaman alabilir. Bu bilgi genellikle işletim sistemi tarafından önbelleğe alınır; ancak büyük koleksiyonlarda bu olanaklı olmayabilir. Böyle bir durumda tarayıcı sürekli tarıyor gibi görünebilir. Binlerce dizini aşan koleksiyonlarda veya koleksiyonlar bir ağ sürücüsünde ya da NTFS bölüntüsünde depolandığında <guilabel
+>Koleksiyon klasörleri çok yavaş bir bölüntüdeyse tüm değiştirilme zamanlarını denetleme süreci biraz zaman alabilir. Bu bilgi genellikle işletim sistemi tarafından ön belleğe alınır; ancak büyük koleksiyonlarda bu olanaklı olmayabilir. Böyle bir durumda tarayıcı sürekli tarıyor gibi görünebilir. Binlerce dizini aşan koleksiyonlarda veya koleksiyonlar bir ağ sürücüsünde ya da NTFS bölüntüsünde depolandığında <guilabel
 >Klasörlerdeki değişiklikleri izle</guilabel
 > seçeneğini kapatmak önerilir.</para
 ></listitem>
@@ -6371,7 +6371,7 @@
 <para
 >Tarama zamanı, disk hızınıza ve diğer etmenlere bağlıdır. </para>
 <para
->İlk tarama genellikle, dosyaların işletim sistemi tarafından önbelleğe alındığı sonraki taramalardan çok daha yavaştır. </para>
+>İlk tarama genellikle, dosyaların işletim sistemi tarafından ön belleğe alındığı sonraki taramalardan çok daha yavaştır. </para>
 <para
 >10.000 dosyanın taranması, çağdaş bir bilgisayarda yaklaşık üç dakika sürmelidir. 50.000 dosya ise yaklaşık 13 dakika sürmelidir. Elbette bir SSD (katı durum sürücüsü) ile bu çok daha hızlı olur. </para>
 </sect3>
@@ -7762,7 +7762,7 @@
 <para
 >Bu, <guilabel
 >MySQL</guilabel
-> tarafından kullanılan çeşitli iç önbellekleri yeniden yükler. Son olarak şu komut </para>
+> tarafından kullanılan çeşitli iç ön bellekleri yeniden yükler. Son olarak şu komut </para>
 <para
 ><userinput
 >exit</userinput>
@@ -8404,7 +8404,7 @@
     </entry>
     <entry>
     <para
->Parçanın türü. Bu özel bir tür olabilir; ancak genellikle öntanımlı olanlardan biri kullanılır.</para>
+>Parçanın türü. Bu özel bir tür olabilir; ancak genellikle önden tanımlı olanlardan biri kullanılır.</para>
     </entry>
   </row>
   <row>
